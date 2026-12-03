@@ -1,0 +1,36 @@
+# Micro Modpack server - runs on the OptiPlex Micro (Debian 13 + Docker).
+# Start:   docker compose up -d        Logs:    docker compose logs -f mc
+# Restart (picks up pack changes):            docker compose restart mc
+# Console: docker exec -it mc rcon-cli   (type commands without the slash)
+
+services:
+  mc:
+    image: itzg/minecraft-server:java21
+    container_name: mc
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    ports:
+      - "25565:25565"        # Minecraft
+      - "24454:24454/udp"    # Simple Voice Chat
+      # RCON (25575) stays inside Docker on purpose: only scripts on the Micro use it.
+    environment:
+      EULA: "TRUE"
+      TYPE: NEOFORGE
+      VERSION: "1.21.1"
+      NEOFORGE_VERSION: "21.1.200"     # keep in step with pack.toml
+      # Pulls the server side of the pack (skips client-only mods) on every start.
+      PACKWIZ_URL: "https://raw.githubusercontent.com/Ronisens/micro-modpack/main/pack.toml"
+      # 12G with 16 GB of RAM in the Micro. Use about 5G if it ever runs on 8 GB.
+      MEMORY: "12G"
+      USE_AIKAR_FLAGS: "true"
+      TZ: "America/Puerto_Rico"
+      MOTD: "Micro Modpack"
+      MAX_PLAYERS: "20"
+      # Optional, decide later:
+      # ENABLE_WHITELIST: "true"
+      # WHITELIST: "Name1,Name2"
+      # VIEW_DISTANCE: "10"
+      # SIMULATION_DISTANCE: "8"
+    volumes:
+      - ./data:/data     # world, server.properties, logs, mods - all on the NVMe

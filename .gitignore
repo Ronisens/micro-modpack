@@ -1,0 +1,4 @@
+# Server secrets and runtime files (only on the Micro)
+server/.env
+server/data/
+server/.mc-status.state

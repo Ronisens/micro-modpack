@@ -4,3 +4,5 @@ scripts/
 *.mrpack
 # raw jar served through its .pw.toml (client-only)
 mods/client-only/
+# Server setup files, not part of the pack itself
+server/
