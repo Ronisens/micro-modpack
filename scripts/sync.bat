@@ -77,8 +77,8 @@ if not exist "packwiz-installer.jar" (
 rem ---- 4) Sync the pack. A failure here stops the launch.
 "%JAVA%" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client "%PACK_URL%"
 if errorlevel 1 (
-  echo [sync] ERROR: modpack sync failed
+  echo [sync] ERROR: modpack sync failed %time%
   exit /b 1
 )
-echo [sync] Done
+echo [sync] Done %date% %time%
 exit /b 0
