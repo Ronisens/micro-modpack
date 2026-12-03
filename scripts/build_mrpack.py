@@ -90,20 +90,23 @@ mrindex = {
 # trips when the pre-launch hook never ran. It's only in the .mrpack,
 # never in the packwiz index (or packwiz would put it back).
 HOOK_CHECK = "mods/micro-modpack-hook-check.jar"
-HOOK_MSG = ("The pre-launch hook isn't set up. In the Modrinth App open this instance's "
-            "Settings > Launch hooks > Pre-launch and enter:  wscript //nologo sync.js")
+# No apostrophes: NeoForge formats this with MessageFormat, which eats them.
+# \u00a7 codes are Minecraft colors: c = red, l = bold, r = reset.
+HOOK_MSG = ("\u00a7c\u00a7lThe pre-launch hook is not set up.\u00a7r In the Modrinth App, open this "
+            "instance: Settings > Launch hooks > Pre-launch, and enter:  wscript //nologo sync.js")
+HOOK_MSG_PLAIN = HOOK_MSG.replace("\u00a7c", "").replace("\u00a7l", "").replace("\u00a7r", "")
 MODS_TOML = "\n".join([
     'modLoader = "lowcodefml"',
     'loaderVersion = "[1,)"',
     'license = "MIT"',
     '',
     '[[mods]]',
-    'modId = "micro_hook_check"',
+    'modId = "pre_launch_hook_missing"',
     'version = "1.0.0"',
     'displayName = "MICRO MODPACK: PRE-LAUNCH HOOK MISSING"',
-    f'description = "{HOOK_MSG}"',
+    f'description = "{HOOK_MSG_PLAIN}"',
     '',
-    '[[dependencies.micro_hook_check]]',
+    '[[dependencies.pre_launch_hook_missing]]',
     'modId = "minecraft"',
     'type = "incompatible"',
     'versionRange = "[0,)"',
@@ -119,8 +122,8 @@ def hook_check_jar() -> bytes:
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as j:
         j.writestr("META-INF/MANIFEST.MF", "Manifest-Version: 1.0\r\n\r\n")
-        j.writestr("META-INF/neoforge.mods.toml", MODS_TOML)
-        j.writestr("README.txt", HOOK_MSG + "\n")
+        j.writestr("META-INF/neoforge.mods.toml", MODS_TOML.encode("utf-8"))
+        j.writestr("README.txt", HOOK_MSG_PLAIN + "\n")
     return buf.getvalue()
 
 
