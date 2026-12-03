@@ -47,7 +47,16 @@ if not defined JAVA (
 )
 echo [sync] Java: %JAVA%
 
-rem ---- 3) Get the packwiz bootstrap once.
+rem ---- 3) Get the packwiz jars once, straight from GitHub release downloads.
+rem      (The bootstrap's own update check uses the GitHub API, which is
+rem       rate-limited to 60 requests/hour per internet connection, so we skip it.)
+set "INSTALLER_URL=https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar"
+for %%F in (packwiz-installer-bootstrap.jar packwiz-installer.jar) do (
+  if exist "%%F" if %%~zF LSS 10000 (
+    echo [sync] Removing broken %%F
+    del "%%F"
+  )
+)
 if not exist "packwiz-installer-bootstrap.jar" (
   echo [sync] Downloading packwiz-installer-bootstrap.jar
   curl -fsSL -o packwiz-installer-bootstrap.jar "%BOOTSTRAP_URL%"
@@ -56,9 +65,17 @@ if not exist "packwiz-installer-bootstrap.jar" (
     exit /b 1
   )
 )
+if not exist "packwiz-installer.jar" (
+  echo [sync] Downloading packwiz-installer.jar
+  curl -fsSL -o packwiz-installer.jar "%INSTALLER_URL%"
+  if errorlevel 1 (
+    echo [sync] ERROR: could not download packwiz-installer
+    exit /b 1
+  )
+)
 
 rem ---- 4) Sync the pack. A failure here stops the launch.
-"%JAVA%" -jar packwiz-installer-bootstrap.jar -s client "%PACK_URL%"
+"%JAVA%" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client "%PACK_URL%"
 if errorlevel 1 (
   echo [sync] ERROR: modpack sync failed
   exit /b 1
