@@ -2,7 +2,8 @@
 setlocal
 rem ============================================================
 rem  Micro Modpack sync  -  runs before Minecraft launches
-rem  (Modrinth App pre-launch hook). Lives in the instance folder.
+rem  (Modrinth App pre-launch hook: wscript //nologo sync.js, which runs
+rem  this file with no window). Lives in the instance folder.
 rem  Output goes to sync.log next to this file.
 rem ============================================================
 cd /d "%~dp0"
@@ -20,7 +21,9 @@ set "TS="
 where tailscale >nul 2>nul && set "TS=tailscale"
 if not defined TS if exist "%ProgramFiles%\Tailscale\tailscale.exe" set "TS=%ProgramFiles%\Tailscale\tailscale.exe"
 if not defined TS (
-  echo [sync] Tailscale not installed - continuing
+  echo [sync] Tailscale not installed - showing the warning popup
+  if exist "tailscale-missing.ps1" powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "tailscale-missing.ps1"
+  echo [sync] Continuing without Tailscale
 ) else (
   "%TS%" status >nul 2>nul
   if errorlevel 1 (
