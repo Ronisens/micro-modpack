@@ -19,6 +19,12 @@ set "POPUP=powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Fi
 echo [sync] %date% %time%
 echo [sync] Instance folder: %CD%
 
+rem ---- 0) The hook ran, so remove the "hook missing" tripwire mod that
+rem      ships in the .mrpack (it stops the game if this script never runs).
+if exist "mods\micro-modpack-hook-check.jar" (
+  del "mods\micro-modpack-hook-check.jar" && echo [sync] Removed the hook-check tripwire
+)
+
 rem ---- 1) Tailscale. Missing: popup (download / continue / cancel).
 rem      Installed but off: tailscale up. Never fails the launch by itself.
 call :find_tailscale

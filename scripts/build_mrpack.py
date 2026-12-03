@@ -85,7 +85,47 @@ mrindex = {
                      "neoforge": pack["versions"]["neoforge"]},
 }
 
+# Tripwire: a code-free mod NeoForge refuses to load, with a message that
+# says the hook is missing. sync.bat deletes it on every run, so it only
+# trips when the pre-launch hook never ran. It's only in the .mrpack,
+# never in the packwiz index (or packwiz would put it back).
+HOOK_CHECK = "mods/micro-modpack-hook-check.jar"
+HOOK_MSG = ("The pre-launch hook isn't set up. In the Modrinth App open this instance's "
+            "Settings > Launch hooks > Pre-launch and enter:  wscript //nologo sync.js")
+MODS_TOML = "\n".join([
+    'modLoader = "lowcodefml"',
+    'loaderVersion = "[1,)"',
+    'license = "MIT"',
+    '',
+    '[[mods]]',
+    'modId = "micro_hook_check"',
+    'version = "1.0.0"',
+    'displayName = "MICRO MODPACK: PRE-LAUNCH HOOK MISSING"',
+    f'description = "{HOOK_MSG}"',
+    '',
+    '[[dependencies.micro_hook_check]]',
+    'modId = "minecraft"',
+    'type = "incompatible"',
+    'versionRange = "[0,)"',
+    f'reason = "{HOOK_MSG}"',
+    'ordering = "NONE"',
+    'side = "BOTH"',
+    '',
+])
+
+
+def hook_check_jar() -> bytes:
+    import io
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as j:
+        j.writestr("META-INF/MANIFEST.MF", "Manifest-Version: 1.0\r\n\r\n")
+        j.writestr("META-INF/neoforge.mods.toml", MODS_TOML)
+        j.writestr("README.txt", HOOK_MSG + "\n")
+    return buf.getvalue()
+
+
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+    z.writestr("overrides/" + HOOK_CHECK, hook_check_jar())
     z.writestr("modrinth.index.json", json.dumps(mrindex, indent=1, ensure_ascii=False))
     for rel in overrides:
         z.write(repo / rel, "overrides/" + rel)
