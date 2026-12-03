@@ -1,9 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"create:copycat_panel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:birch_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:weathered_iron_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:cooked_chicken"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"minecraft:beehive","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":{"registryName":"minecraft:enchantment.","ingredient":{"ingredient":{"id":"create_sa:netherite_jetpack_chestplate","components":{"minecraft:enchantments":{"levels":{"create:capacity":1}}}},"type":"item_stack"},"ingredient_role":"OUTPUT"},"recipeType":"minecraft:anvil","bookmarkType":"RECIPE"}
-]

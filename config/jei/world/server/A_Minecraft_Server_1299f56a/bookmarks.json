@@ -1,7 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"minecraft:water_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"sophisticatedbackpacks:gold_backpack","components":{"sophisticatedcore:render_info_tag":{"upgradeItems":[{},{},{}]},"sophisticatedcore:storage_uuid":[841846654,50481327,-1820312113,56507060],"sophisticatedcore:number_of_inventory_slots":81,"sophisticatedcore:number_of_upgrade_slots":3,"sophisticatedcore:open_tab_id":3}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:tree_fertilizer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"createfood:minecraft/crafting/rich_soil_from_crafting","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

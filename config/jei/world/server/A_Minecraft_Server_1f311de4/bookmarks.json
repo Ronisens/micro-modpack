@@ -1,9 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"minecraft:diamond"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"create:crafting/kinetics/metal_bracket","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"tfmg:sequenced_assembly/generator","recipeType":"create:sequenced_assembly","bookmarkType":"RECIPE"},
-  {"recipe":"tfmg:mixing/magnetic_alloy","recipeType":"create:mixing","bookmarkType":"RECIPE"},
-  {"recipe":"tfmg:crafting/materials/winding_machine","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"mekanism:antiprotonic_nucleosynthesizer","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

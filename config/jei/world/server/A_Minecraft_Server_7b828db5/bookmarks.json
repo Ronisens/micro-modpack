@@ -1,5 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"create:item_hatch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:wand_of_symmetry","components":{"create:symmetry_wand_enable":false,"create:symmetry_wand_simulate":false,"create:symmetry_wand":{"orientation_index":1,"position":[342.0,40.0,1443.0],"type":"plane","enable":true}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

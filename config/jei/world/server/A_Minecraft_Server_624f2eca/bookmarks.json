@@ -1,9 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"minecraft:diamond_pickaxe","components":{"minecraft:enchantments":{"levels":{"minecraft:unbreaking":3,"minecraft:efficiency":4,"minecraft:fortune":2}},"minecraft:damage":85,"minecraft:custom_name":"\"Fortune Cookie II\"","minecraft:repair_cost":1}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:andesite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:sand"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"create:crafting/kinetics/elevator_pulley","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"minecraft:copper_grate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"create:crafting/logistics/redstone_contact","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

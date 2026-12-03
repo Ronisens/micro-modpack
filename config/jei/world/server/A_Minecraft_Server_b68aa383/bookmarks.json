@@ -1,6 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"projecte:conversions/diamond_to_emerald","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"createrailwaysnavigator:advanced_display_panel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"createrailwaysnavigator:advanced_display","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

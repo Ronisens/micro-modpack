@@ -1,4 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"sophisticatedbackpacks:backpack","components":{"sophisticatedcore:accent_color":-16777216,"sophisticatedcore:main_color":-15882485,"sophisticatedcore:number_of_inventory_slots":27,"sophisticatedcore:open_tab_id":0,"sophisticatedcore:storage_uuid":[-1980100168,-2144254063,-1969123122,-550302420],"sophisticatedcore:number_of_upgrade_slots":1,"sophisticatedcore:render_info_tag":{"upgrades":{},"upgradeItems":[{"components":{"sophisticatedcore:disc_finish_time":4878762,"sophisticatedcore:is_playing":0,"sophisticatedcore:disc_slot_active":-1,"minecraft:container":[]},"count":1,"id":"sophisticatedbackpacks:jukebox_upgrade"}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

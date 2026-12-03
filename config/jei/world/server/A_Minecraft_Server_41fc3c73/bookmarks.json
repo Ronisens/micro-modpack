@@ -1,8 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"framedblocks:framed_corner_slope"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"sophisticatedbackpacks:backpack","components":{"sophisticatedcore:accent_color":-16777216,"sophisticatedcore:number_of_inventory_slots":27,"sophisticatedcore:main_color":-15882485,"sophisticatedcore:storage_uuid":[-1549193817,-714979217,-1682475785,2099016135],"sophisticatedcore:number_of_upgrade_slots":1,"sophisticatedcore:render_info_tag":{"upgrades":{},"upgradeItems":[{}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:andesite_scaffolding"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create_sa:netherite_jetpack_chestplate","components":{"minecraft:enchantments":{"levels":{"minecraft:unbreaking":3,"minecraft:protection":5,"create_sa:above_the_clouds":1}},"minecraft:custom_data":{"tagCooldown":4.0,"tagFuel":700.0,"tagWater":700.0,"isFlying":0}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

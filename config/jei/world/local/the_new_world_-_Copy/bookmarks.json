@@ -1,5 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"minecraft:torch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"create:crafting/kinetics/encased_fan","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

@@ -3,6 +3,7 @@ hash-format = "sha256"
 [[files]]
 file = "config/AdvancedBackups-client.properties"
 hash = "0ccf7084062f696c9c2c8255dc74994327a71512cb290f9e2e2b7ff502850b5e"
+preserve = true
 
 [[files]]
 file = "config/AdvancedBackups.properties"
@@ -19,6 +20,7 @@ hash = "75c836e05e69c9edf17d310999cf5db938566e32a2e35a7c8a6f7c41ebf098a1"
 [[files]]
 file = "config/Mekanism/additions-client.toml"
 hash = "ea58e4998b6ad79626af3758814fc8e784b7a2f9047051c03a2f2d05cc888540"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/additions.toml"
@@ -27,6 +29,7 @@ hash = "167317f50212fd80d2557ee1d560a796f2a99c827c979c6ca68e32e960cf3a1c"
 [[files]]
 file = "config/Mekanism/client.toml"
 hash = "6564e808db86704c331efd6e0160c0f4c96cfadc7e97d47e0e277c293101e893"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -71,6 +74,7 @@ hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
 [[files]]
 file = "config/Mekanism/tools-client.toml"
 hash = "35d13264e852fee60462bbf0aa0ce3de3684906e479d4df3519b6626bc8d2fe7"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/tools-materials-startup.toml"
@@ -87,10 +91,12 @@ hash = "e4f20adff1bedc918445de3d149e5275b7cf642a49ca8bdd3480cf54f6a455a1"
 [[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+preserve = true
 
 [[files]]
 file = "config/ProjectE/client.toml"
 hash = "d04bcbaa6c364dde41da4cd2b159f9d5c79c55838df2d2ac9ade7c8dc2b35a99"
+preserve = true
 
 [[files]]
 file = "config/ProjectE/common.toml"
@@ -119,6 +125,7 @@ hash = "fccc5bab6156c4c38bcdebf4b21c22488536da5631ba8d8d94e41fd5baaa7cad"
 [[files]]
 file = "config/ae2-client.toml"
 hash = "c003fb3ac64c789cea15fd44a8f19d1f4f0c925758d376406472294f16a5b52d"
+preserve = true
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -131,10 +138,12 @@ hash = "8405fa1f1820cf98d772dad0a86e67a8d57d40c51a496af5356bed91899d6e9b"
 [[files]]
 file = "config/ambientsounds-client.json"
 hash = "d002319f21f057d57ab1e6a018877d57e687b2e3cd6a5479164ec66d98cd0f78"
+preserve = true
 
 [[files]]
 file = "config/amendments-client.toml"
 hash = "14003563150e4d9b89aae97d086143ab89fba17032fe551ec01f07ab9e10619d"
+preserve = true
 
 [[files]]
 file = "config/amendments-common.toml"
@@ -147,10 +156,12 @@ hash = "a52430615d5666bb7b23256799b3669666196eaa91061c9b0734e100cfcddef0"
 [[files]]
 file = "config/appleskin-client.toml"
 hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
+preserve = true
 
 [[files]]
 file = "config/appliede-client.toml"
 hash = "ff5824e4bafeccaf9a9d23f152be01995a9cb00637e8b1607043062bdbea4082"
+preserve = true
 
 [[files]]
 file = "config/appliede-common.toml"
@@ -165,28 +176,9 @@ file = "config/ars_nouveau/doc_data.json"
 hash = "770908584ee54afa1e5a81c699828c2f1b39805fcba74802292b20326bbbf75f"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_2.cfe"
-hash = "2fe1fec078990110ad77e215d87dacfae5963e4a43b109cb5876ffc032985039"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_2.cfs"
-hash = "9443a7316b379c18f3e839502ef8630fc92f85a18ae228fa6a0e07603bfc720f"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_2.si"
-hash = "29b8120f786613540816ffb45223ce388ad9418756c82b73a0a54bcee6b044ef"
-
-[[files]]
-file = "config/ars_nouveau/search_index/segments_3"
-hash = "53d93035604e0cc0ac89947657f092033a5e0b38b6c28fa1b6532885f5a5feed"
-
-[[files]]
-file = "config/ars_nouveau/search_index/write.lock"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/ars_nouveau-client.toml"
 hash = "2a65d462b4f248c6b3bb69a660c46423573e2ee9a5bdfde0418fe53cefff0801"
+preserve = true
 
 [[files]]
 file = "config/ars_nouveau-common.toml"
@@ -199,6 +191,7 @@ hash = "9fcf962fcc72ec8fbb25e6cb2a6abb87942acd502496225487065c02e3ab4dd3"
 [[files]]
 file = "config/artifacts/client.toml"
 hash = "1d603b6c32ae2e08fb3e9ee4b2545f1e22b6e209a4bc8d38c78f5fb77cd40215"
+preserve = true
 
 [[files]]
 file = "config/artifacts/general.toml"
@@ -219,10 +212,12 @@ hash = "9f56bd826fea6a8c6d68db34b09218e9c66154b82854150f954ddf56ec80f439"
 [[files]]
 file = "config/betterclouds-v1.json"
 hash = "c21dfbc7bd7b14a4c206e2aacfa837176673c1b9fb256114ed068b5ab4f3cdfe"
+preserve = true
 
 [[files]]
 file = "config/bettergrass.json5"
 hash = "5a0594b9c7161ede509618b17ab8805fc3f259e103cc5c5edd6dca14a0af4cee"
+preserve = true
 
 [[files]]
 file = "config/betterthirdperson-common.toml"
@@ -235,6 +230,7 @@ hash = "709220346acaead27e240ebadacf04172a34173840c13ae99c99c372baffca8e"
 [[files]]
 file = "config/carryon-client.toml"
 hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
+preserve = true
 
 [[files]]
 file = "config/carryon-common.toml"
@@ -243,6 +239,7 @@ hash = "6253656541e046d5bee8015127245ec35ae0072d3aa4481ba69ac14448f193a5"
 [[files]]
 file = "config/chat_heads.json5"
 hash = "744e6977b53f264ff47a1925451f7bd7083eb6bd7bff2505980cc3e9ca4ca0e2"
+preserve = true
 
 [[files]]
 file = "config/chunky/config.json"
@@ -255,6 +252,7 @@ hash = "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f"
 [[files]]
 file = "config/colorwheel-client.toml"
 hash = "3cb43d65a1c4aa8a62fc1bf76661c065f9e886e44932ed584a5dffe97fb2e67b"
+preserve = true
 
 [[files]]
 file = "config/connector.json"
@@ -267,10 +265,12 @@ hash = "1a8628d4efc30484c97bd3ead202fcf8acbdf6e31daa4651ec9bc69cd6c05d4b"
 [[files]]
 file = "config/controlify.json"
 hash = "d9839a43cde48df044ba93cdf9d4d9c44d6b9031f3a47d3087c76676fa8b9888"
+preserve = true
 
 [[files]]
 file = "config/copycats-client.toml"
 hash = "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598"
+preserve = true
 
 [[files]]
 file = "config/copycats-common.toml"
@@ -283,6 +283,7 @@ hash = "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646"
 [[files]]
 file = "config/cosmeticarmorreworked-client.toml"
 hash = "4f9577e9c8002872f5f3382f9892a38cbeefb6e2772b2ca248beab44859068fc"
+preserve = true
 
 [[files]]
 file = "config/cosmeticarmorreworked-common.toml"
@@ -291,10 +292,12 @@ hash = "687143b4844094f166ff875447d139941970649475924d47ce8982e04ef1cf5d"
 [[files]]
 file = "config/crackerslib-client.toml"
 hash = "57abb887ff2a966709d694edbf3fada58f21888eab9e2ee02f188c69d9793cf0"
+preserve = true
 
 [[files]]
 file = "config/create-client.toml"
 hash = "e20f6769fd946b918f24cfd54a422a599faa43394ee9a33012e645102a366da3"
+preserve = true
 
 [[files]]
 file = "config/create-common.toml"
@@ -311,6 +314,7 @@ hash = "cb55f2b01d3025831c8c12dd802dcb753a23cbf39ae040d850f279a9b8420606"
 [[files]]
 file = "config/create_central_kitchen-client.toml"
 hash = "0a1393aff89a803f574fcdb72a6c39c7fcdc95fae4e9ccf3d53cbd155c405c9d"
+preserve = true
 
 [[files]]
 file = "config/create_central_kitchen-common.toml"
@@ -331,6 +335,7 @@ hash = "25f46fd2fb526aa32a10cfd8dfb9d9ce75543926dbe57b82f6244fb90e322a0c"
 [[files]]
 file = "config/create_d2d-client.toml"
 hash = "666e22f40b14a3cd5291236b4bcce0499242f5ceeb91ccc752765f5f83f20eac"
+preserve = true
 
 [[files]]
 file = "config/create_d2d-server.toml"
@@ -339,6 +344,7 @@ hash = "4bb6f7c66fb07eade6aa9a05a2ef90720a16855dd93162af0aed8bad9d0d51ab"
 [[files]]
 file = "config/create_dragons_plus-client.toml"
 hash = "cf30f0e99ef65fe80e80481bf9aaafefdbbf97adb84c0c3611ac2d9ca3cf8a28"
+preserve = true
 
 [[files]]
 file = "config/create_dragons_plus-common.toml"
@@ -351,6 +357,7 @@ hash = "06c232854b6d18ea18bd9bbbed7a0317c0113aad12734066a46a1d9d28278520"
 [[files]]
 file = "config/create_enchantment_industry-client.toml"
 hash = "f1c6a25f81ec0f112e431b9064088e641c37b33a1aa16eed2bc4d03884c2b39c"
+preserve = true
 
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
@@ -363,6 +370,7 @@ hash = "8719b1d8a34a3592241be0359061ac2a1a1420c5fa5a042bee74d6db5567f4d4"
 [[files]]
 file = "config/create_jetpack-client.toml"
 hash = "89094f05746ba946d303ca7fd7888094c34165b4af507317e081b6c9b5f7ecc3"
+preserve = true
 
 [[files]]
 file = "config/create_jetpack-common.toml"
@@ -395,6 +403,7 @@ hash = "b451c49bd35017bb115265d7c398c16ccd9d0e246ada115a587208d1cc085dd5"
 [[files]]
 file = "config/createdieselgenerators-client.toml"
 hash = "2f1d8f05b215da49383ae8a04ffadcb12202830a6cb2fbada26caaed9ce35dec"
+preserve = true
 
 [[files]]
 file = "config/createdieselgenerators-common.toml"
@@ -423,6 +432,7 @@ hash = "2c51e07416eee0783db1decb5309e0d7a886f6e4f41749122aa007f3da6b36e5"
 [[files]]
 file = "config/createrailwaysnavigator-client.toml"
 hash = "3d427c421a954918192be874fb4c39b373c6c9ec7de24c2a534297e7875acb90"
+preserve = true
 
 [[files]]
 file = "config/createrailwaysnavigator-common.toml"
@@ -431,14 +441,17 @@ hash = "e115e13beede97b7e0630964f3e3adbcdcc98971217ddde77a5cde0dfe67d226"
 [[files]]
 file = "config/cubes_without_borders.json"
 hash = "a4aee6e8a5d70b99ff27b14f9093c519909d96e54e1e1a06caff60b186696786"
+preserve = true
 
 [[files]]
 file = "config/cullleaves.json"
 hash = "6596cbe9453cc9cf69b4addfb02fe9d1501ffc9254ac047d9cd7a23bc6ce7dcc"
+preserve = true
 
 [[files]]
 file = "config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+preserve = true
 
 [[files]]
 file = "config/curios-common.toml"
@@ -455,6 +468,7 @@ hash = "465f0a07bdf500cf267bb220c8d00264b4002567e3b6789292436912abe0f8a2"
 [[files]]
 file = "config/dndesires-client.toml"
 hash = "4e031d691b0ba66366b0cdecc34925f540feec7f3b4617c572f0a0dee63e172f"
+preserve = true
 
 [[files]]
 file = "config/dndesires-server.toml"
@@ -467,6 +481,7 @@ hash = "6f2cca6bfa2e2d510305dca525ef8f52882b62bde2c91a2665fa503b88a8bfcd"
 [[files]]
 file = "config/dynamic_fps.json"
 hash = "5f47105f55c8b7468cdbe1709ac26db106fe322ad93168d4befc6a4fc46ebc3c"
+preserve = true
 
 [[files]]
 file = "config/e4mc/e4mc.toml"
@@ -479,6 +494,7 @@ hash = "b401e5121def73efb6d3fa5706d00fda6de87a9cb411f887cbd8f9db532f1639"
 [[files]]
 file = "config/easy_villagers-client.toml"
 hash = "8708d36676467146df200eb77edec4b322d744ae0a2269ed999af2f024ead9c6"
+preserve = true
 
 [[files]]
 file = "config/easy_villagers-server.toml"
@@ -487,6 +503,7 @@ hash = "0b105ac9c24eaf2b5493d09837158b8ac3d72c35b23f5fcb9d5fdb6d67390b9e"
 [[files]]
 file = "config/easyanvils-client.toml"
 hash = "e7f75aee2a53eee492917c12e6ee3f7f69808877e59e6b2e8024408e961d8754"
+preserve = true
 
 [[files]]
 file = "config/easyanvils-common.toml"
@@ -499,6 +516,7 @@ hash = "a5ccc7c1080a0f8a33d45ebb941b38dc607597ade1d128cba504a9cc1a873766"
 [[files]]
 file = "config/easymagic-client.toml"
 hash = "2ad457c78882a34057f2fb5748398e9614a7fb5e491e8a868534de40cd2c1c6d"
+preserve = true
 
 [[files]]
 file = "config/easymagic-common.toml"
@@ -519,10 +537,12 @@ hash = "7116b95a9b6797af8db84e410a2ca2fdf6f813461e37cd04bff5af933f31567b"
 [[files]]
 file = "config/entity_model_features.json"
 hash = "d0fc40ba86b8af64f5c27c8c5b3284a5021cd97131e65ca645d64f2421529656"
+preserve = true
 
 [[files]]
 file = "config/entity_texture_features.json"
 hash = "0554c0e7816266477c65c18d2ada9fdddf1c6750787efd329056223ca4a073b2"
+preserve = true
 
 [[files]]
 file = "config/entityculling.json"
@@ -535,6 +555,7 @@ hash = "1601cca18190ea48cb33303a654133a1475f9aed370da5f2120f2b850aa4d740"
 [[files]]
 file = "config/etched-client.toml"
 hash = "7fad6fe5cea17e1ac4e2276796d3a32c2a8c36d8efbe45d01a21e45cd05b8aa8"
+preserve = true
 
 [[files]]
 file = "config/etf_warnings.json"
@@ -547,6 +568,7 @@ hash = "bea1c3a8108edbce2f2effc71fab2f7eda4de371b69c8f61f4aa5272e20f6304"
 [[files]]
 file = "config/farmersdelight-client.toml"
 hash = "0aef81f57e2afd3906cf175407fa0725c3186eae76f0708a87454eaa57c9d72c"
+preserve = true
 
 [[files]]
 file = "config/farmersdelight-common.toml"
@@ -555,6 +577,7 @@ hash = "c834c382b3f43f6cc98e1bdcd9d96ed8a83984653215c4e4c45a44098a4a738e"
 [[files]]
 file = "config/fasterladderclimbing-client.toml"
 hash = "127b6f4053f111f5c45f2fc301a5d369c80b6959d73054c630b93145bba652b1"
+preserve = true
 
 [[files]]
 file = "config/ferritecore-mixin.toml"
@@ -567,6 +590,7 @@ hash = "566a6c273c8d4854691a6829f20c433215e8a1b8f8fa01fd2ee394d5a54c9a24"
 [[files]]
 file = "config/flywheel-client.toml"
 hash = "4f60afafe27bd7e7098605e5468e89a651b89ffeda1698a06f81bd7161cef767"
+preserve = true
 
 [[files]]
 file = "config/fml.toml"
@@ -575,10 +599,12 @@ hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 [[files]]
 file = "config/fog/config.json"
 hash = "4efd4e12a2e11d564458eb2b4bd4fbb81b2f451e87487577041353b7fa34ca9a"
+preserve = true
 
 [[files]]
 file = "config/framedblocks-client.toml"
 hash = "ee1ab3c47d63d0564427748ceeb699ed2e0f803c903bb55c58a31fcc102bf285"
+preserve = true
 
 [[files]]
 file = "config/framedblocks-server.toml"
@@ -587,10 +613,7 @@ hash = "d7758765c46e7dcceb15b7534aa42afc0e104c90a8fabcf961395d668ee16035"
 [[files]]
 file = "config/freecam.json5"
 hash = "442d3c73c8d0c64a2445ef0c31b618db0034a2f452bf15751ec337287f34ef0c"
-
-[[files]]
-file = "config/fullbrightnesstoggle/laststate.txt"
-hash = "35ac0deb17d43034adfb1cc9995a0f1e5a0bc1a5ff3ff7870ca2dbb779d4d0aa"
+preserve = true
 
 [[files]]
 file = "config/furnitury-common.toml"
@@ -599,6 +622,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 [[files]]
 file = "config/fxntstorage-client.toml"
 hash = "ffcbd3cf85835789db0f3db342489e7fd14030adf320c9b3b747677f3f33e169"
+preserve = true
 
 [[files]]
 file = "config/fxntstorage-common.toml"
@@ -743,6 +767,7 @@ hash = "b57bbfc0803df3c1a10194ea423c593b61824c5f3dea865ac5b87cf1f5855966"
 [[files]]
 file = "config/hordes-client.toml"
 hash = "ef8f3e637db2c3ce8c45d52adb931936c8f4a451734d87f471eb06fbd1cc7f8e"
+preserve = true
 
 [[files]]
 file = "config/hordes-common.toml"
@@ -759,6 +784,7 @@ hash = "4c0f91b18020e16a800d34f51eaa475dd4fbec7dc114ee661aca9944b3d37d98"
 [[files]]
 file = "config/immersiveengineering-client.toml"
 hash = "aeb224c318fdb3543240f124cd10e7ea5aaaa7fc922aaecf876ecfbf7468b180"
+preserve = true
 
 [[files]]
 file = "config/immersiveengineering-server.toml"
@@ -775,26 +801,32 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "f82c8f223b1452520c93e92352cc1b79e9943efae904a62ab0ccc2748d236d08"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-entities.json"
 hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+preserve = true
 
 [[files]]
 file = "config/jade/jade.json"
 hash = "182c9b8d485293275db556104d4bbd123accb8549c117f50d0891fa551dca708"
+preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
 hash = "7b7cadfa5ba9dba1ee7caadae25bcb901fbfe4fe96a024c9d4f6f4457929c39a"
+preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
 hash = "238895d0010f62402bf55042effeaac87de63371640588ebccfa7c656b80a83b"
+preserve = true
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -811,6 +843,7 @@ hash = "3e9eee68d4887c014a77188881c18fbbabccf47408e99ab67a3160616d2231f0"
 [[files]]
 file = "config/jei/jei-client.ini"
 hash = "fb4a72fb97b3c936fb5d7dae5c1e8e18a3ee8e2748bb4c14af77816e066a2e43"
+preserve = true
 
 [[files]]
 file = "config/jei/jei-colors.ini"
@@ -827,318 +860,6 @@ hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "19ced618a34a6dd8798164b37c4999407cf57666b8e0970a1fa4b39a70c6ed1c"
-
-[[files]]
-file = "config/jei/world/local/Memesville_S_X_Out_of_Time_2025-07-23_6-17-06_PM_copy/bookmarks.json"
-hash = "cd182a6d8c651a4a1e0490f377d2ddfbaecb4d2280895cd5da677e8441f33d39"
-
-[[files]]
-file = "config/jei/world/local/New_World/bookmarks.json"
-hash = "32115ba8a606ba14efc4e3f838122cf4db5884dd8dc151d248302ff23e974bf9"
-
-[[files]]
-file = "config/jei/world/local/New_World__1/bookmarks.json"
-hash = "1448e467a1b485b7ab149caaab0f2b14d2aa5634f99927bdb978c33ed5e9f7cf"
-
-[[files]]
-file = "config/jei/world/local/New_World__2/bookmarks.json"
-hash = "83ef46acda846388ded82d088725c7360c8171dd98f7e945ecf38d6d2b1383bb"
-
-[[files]]
-file = "config/jei/world/local/New_World__3/bookmarks.json"
-hash = "ff1417db47a8488dcbc6fdd001258d8f29f2d614ad2f82419aa1155ee3c23d20"
-
-[[files]]
-file = "config/jei/world/local/the_new_world/bookmarks.json"
-hash = "59561be2a11c6d14ba70af387b9c6c4c2533f7b9c555b575e78008ed39e62a3f"
-
-[[files]]
-file = "config/jei/world/local/the_new_world_-_Copy/bookmarks.json"
-hash = "07641446b0aec1d4ef1e0bfa5779ca97d21b4d2b12c6603145f7685f5932cf07"
-
-[[files]]
-file = "config/jei/world/local/world/bookmarks.json"
-hash = "c63b9c4658299d454e6f5b123230671485ff926b974761261634cbe220363394"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1299f56a/bookmarks.json"
-hash = "6b2cbb8625908bd43ac490567b9c25385343776317747bf686f444912b8bdb65"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_137ba437/bookmarks.json"
-hash = "455293f07a48b7edb9f3ea30f76f6dfbeece5f0e753f23fbc399a92d184c09e3"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1439c11f/bookmarks.json"
-hash = "c5f7ba58f0b06fd6141860b40fde11d9b1b3226c3b51697adf60466df2b6ca9c"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1830b8de/bookmarks.json"
-hash = "e30bed8ab6bdf079f5c50255123afe0dafb15d5f27f6ac3254a9b02d5f23fdb4"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1839c810/bookmarks.json"
-hash = "950c47b0769596d87b0e4e5a06e17889e1fdfecafd1a75fe88e4e902499427b1"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1c48671b/bookmarks.json"
-hash = "bfeeb6725d96a459c35c6c1df3f884d3df593c1fe4bf2e591409b73a097610a9"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_1f311de4/bookmarks.json"
-hash = "1d1d028fc1845772bf6aebdbea11f8180c07130d20e79719fda4d736f12ee6fd"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_231d1740/bookmarks.json"
-hash = "7e3d0e068d8cb261a9ddf197c095192ee7ef4eb6c29452ab1762084e9b9ba300"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_261859ae/bookmarks.json"
-hash = "5b7a056ed4bdb08686f779e4a2cbcf24ae364076bfb5c4e690d87decfc6be7de"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_26ee67b4/bookmarks.json"
-hash = "ed86d693db684d338e5685702d646f117da4dae6bd26ea29088bdfdd9416d0af"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_2a58b253/bookmarks.json"
-hash = "950c47b0769596d87b0e4e5a06e17889e1fdfecafd1a75fe88e4e902499427b1"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_2c5b62e0/bookmarks.json"
-hash = "add965e68472993cf252c93433d210ff37c044996c9e934b74501f4f9bbe01f6"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_2d7f49ff/bookmarks.json"
-hash = "d70fdb6d08ff657f4f0b69e7c343507b6984ad23de0d5977171a37bfe00365a2"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_333df8/bookmarks.json"
-hash = "e3d1e67b49e4008edacdc71f23519c73f969d4b965e349378eba813475b787d1"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_37febcc2/bookmarks.json"
-hash = "bbd326d7e48472c3be6c95338d0888f58037ba801651ec8659492ea4e1862823"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_3d42b47c/bookmarks.json"
-hash = "b80deb03a796a908017e94fec18acce00b27fdebaf571ad8412988f5d6607570"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_41fc3c73/bookmarks.json"
-hash = "2ee75a8071d04e6837ee6eb37f83d503543894e1d9668d46528b28069bd05c89"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_4236cc7b/bookmarks.json"
-hash = "285392a2e6391377c397521d667dbeaf2f0d6ba2efd285a62b4d7090c18825fd"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_45e3a8ec/bookmarks.json"
-hash = "a1efba0f659be8b1ddc33eca3e2d66e064d8e60a0250780fa6cbff08466d669f"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_470de01b/bookmarks.json"
-hash = "843e1bed14f25b9b6ecb2aef45ed6bb67783cd95e10714a7687d618c79d9af84"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_4917012e/bookmarks.json"
-hash = "b8bef48eeab0fb1e4867df4c840cf707dc4affea3a1a9dc5d35e36d3f55a1c6f"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_4c54b41c/bookmarks.json"
-hash = "5aec5a4485a61d37587f11dbf06b8b85f3cc27bdb402a88e073a71da839d6f81"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_5e893f7f/bookmarks.json"
-hash = "43c6524782d81b823efe9861680a5d8602906b6796d6f2ebd19b8c70f63c7c16"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_624f2eca/bookmarks.json"
-hash = "89318ca6a65beb4757cf5a2dda701c1b1de4375d73152f184101d08868e2c2ac"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_62e0baa4/bookmarks.json"
-hash = "949b3d219c824964d8cc5627fda3b64fc6d2158f4a5aa4e646620afb16d9b7c8"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_6507e665/bookmarks.json"
-hash = "02224f14c2e1b7f8a3fd460ccafb40966aec5af686061400f57f268cd29fbcc4"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_6aeb7e2d/bookmarks.json"
-hash = "9c1ab1c7aa8cbed3caded7cf16fe06e65a581639d4350e765b2480bcc7844548"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_6ca312c1/bookmarks.json"
-hash = "d2d7ef8ef7037c52ff5c2da9590c5176f0715bc596dc4811118d6a8dae55e551"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_72f185b8/bookmarks.json"
-hash = "35550145421fb8ede4f295aad31c171fb08032dbd901c48b9d4daa06bc698c31"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_752f3c11/bookmarks.json"
-hash = "c122f975ef962103f82793ff3a4bb1565dcd3558079b4f0d840caec7872c801d"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_7a6d3654/bookmarks.json"
-hash = "a5065d14e60d5ca8d680ae558a933b6408b85197f0297f2305841298cd2406fe"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_7b828db5/bookmarks.json"
-hash = "cdec2811b703bb5a10905d432dc62f1ce19a18e804f2f8fcb25d19df449f3ff5"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_80ab658d/bookmarks.json"
-hash = "44d4adb8c82399cca27fa0891c35ddac658edb0730b9511fea9cb922d8b28e5e"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_81899e58/bookmarks.json"
-hash = "a80e4eb02550bd840793d76897e6298a980665f9f792dc8a0843cdcb61bb413f"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_829bf320/bookmarks.json"
-hash = "5db0e6c7b6ff92e4c9617a81e46a578a389911d18c7688cf369aee61da31ae03"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_86c58511/bookmarks.json"
-hash = "86ddcbeaf8469bb795352eab5b316ef9dd20e091d2d94f1f96687d9d611079a9"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_873893f9/bookmarks.json"
-hash = "a43fb16d94289a2eaafecdc71f27f613f2c7e9288b76a92529e31c9ba4d33669"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_899d2371/bookmarks.json"
-hash = "b50915ac7bd446c4d2c0fbee6ab3e3c773ae70d0a474e32d3eca72d816af6a54"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_8b0bee5e/bookmarks.json"
-hash = "532fb0c5ab0ceaa4383d8b2b2695f07a7fe5bd8731d5870555729d9ae7c62631"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_a2ffd6ef/bookmarks.json"
-hash = "c570fba459be68621e7527471531077738b0743173b62880a28901c602f8ba8e"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_a3710f1b/bookmarks.json"
-hash = "ab5275d59dc8f3da33792a728dceec0f4c9be72858ceedd97da7fcb95a68ec79"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_a3a994f8/bookmarks.json"
-hash = "9915d1e72063be1c510574a88bc904380501b4240462dd324e6eedf4d307d39e"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_ad69c810/bookmarks.json"
-hash = "27e1f806f5d5d7ead91e9b6dc44857b76acd97f8497be338c837a6caace213a8"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_ade3664d/bookmarks.json"
-hash = "da48c7b6bdb21c97ee25b25210bd2cb51203c93c9b76e730eaa78ff2aa86e0cd"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_ae1a5a43/bookmarks.json"
-hash = "9a25db5d097b6d77c4ff5ca55bb738b6ef72181a46a1792881b5e94a33d894ac"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_b146f4a6/bookmarks.json"
-hash = "ad9f13873875ffb6e00992d4f65b305df74a82d3bc2fbd146e0871ef02468f71"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_b1a2809f/bookmarks.json"
-hash = "93ae698288fd7acd114a31348caae6225d05ece49a8d7a551a22fb29b0cf39c1"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_b33dfaeb/bookmarks.json"
-hash = "ca06f9e8dbd3ebebf6af796cd664419183c2a431fc524d8f883c4b7a28ccbe0d"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_b68aa383/bookmarks.json"
-hash = "d0075e5c19b01bf892cbbc39b202f0b4989c48b2c5f7e7a90b741fc9756ad2f3"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_b7fa3403/bookmarks.json"
-hash = "c2168c30341ff966f76593209d53f4c275cd77c723b7f4047f81fcf6c8648ed8"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_bbb7f82a/bookmarks.json"
-hash = "0d5a2e68797f8c8461a98d0d0749113a533c2c0e566ad05d40db80d4dfcecf8e"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_c4bca428/bookmarks.json"
-hash = "f29b764a14150e0c55583fc620e8230c4418efc1c6fd45511f35322b43064f58"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_c7a48565/bookmarks.json"
-hash = "632ba3af62beaff4d4e5e9eb4cadc62d4da4248307ab0c800b993d752793f812"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_c88b1f31/bookmarks.json"
-hash = "8276a8f092f687793c331dbb1137c365718494e83b92e3a5b3bfed6f80058387"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_cd2c73fd/bookmarks.json"
-hash = "bba9bb0b3e55b7b94c62b36b2f51cf19072cc6d268339b07945307be4caedbdb"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_d3541647/bookmarks.json"
-hash = "ad59432960e821bfb145411df3606e02e96da62600b7f6776ad4b53fb79a0592"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_d666c173/bookmarks.json"
-hash = "79f6727160d8617d94672bb06ea38f8b833caf8bcc9eaaf118e29a7b41cd1ee9"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_d9ba1095/bookmarks.json"
-hash = "5ebbf2a68300d7e0fcc6f9e884a92b9aca074da6b4178f757a787a5140d650bf"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_dd2710cf/bookmarks.json"
-hash = "791697e11f9a593e0c029338fb79fa6c48715a7488267cbc889331a7af3815ce"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_e0640664/bookmarks.json"
-hash = "b8e49a6898d584c14803e96af2fae63ba727a9119b2bc26570015e8d1d056508"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_e4b07b9f/bookmarks.json"
-hash = "8cd0e42bb43d3d4d7072de54ecfa7f8db63bfabcf57c1e79cdde48031b9a53f0"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_e8605770/bookmarks.json"
-hash = "2410038b267e4ae22c451a816cdfb4cf59dc39d5fcf07b86eef010c859d030a3"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_e9537b24/bookmarks.json"
-hash = "35f7e13c572b40e1f73f74f3d93a6c9a71d529f910db312b74aa992ed673f3a6"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_eeadefb8/bookmarks.json"
-hash = "5731b899c62f1782f881887b16aa085d3d1269f1754905dc1ad83dc49f8af4a7"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_f6c27e2d/bookmarks.json"
-hash = "b3612e10da7d72f3e01c0aae4d5a86c4c12c1186a5b8b6127f1cc27b8a855476"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_f6f94fce/bookmarks.json"
-hash = "6f781484803f450529128de7177dbfda0c27bde9da388ec5828db2d3a28745ac"
-
-[[files]]
-file = "config/jei/world/server/A_Minecraft_Server_f9357aa0/bookmarks.json"
-hash = "0da26721efd7df7b6dadb5c78018c72309794535cdf0497d9979b654fa21c9e9"
-
-[[files]]
-file = "config/jei/world/server/Mechanical_Mayhem_Season_3_861eb2b9/bookmarks.json"
-hash = "0bce5cc04665661e26f2bd125b8dcd65fe32892cb263ae4eabd37aca1b38fa3b"
-
-[[files]]
-file = "config/jei/world/server/Mechanical_Mayhem_Season_3_861eb2ba/bookmarks.json"
-hash = "0fdf878300303c29b8e181f749abdf746a86478a785b98ec0018ca27633d922a"
-
-[[files]]
-file = "config/jei/world/server/Wemmbuclient_a96c7858/bookmarks.json"
-hash = "cf509640cd596feefadaf0fb81fea65d551a0e6d0b724a7ef0da86aee2a0fdc6"
 
 [[files]]
 file = "config/jei-server.toml"
@@ -1167,6 +888,7 @@ hash = "dbbbaf1653ea24277ad44c214ce3d1fa1936c66f1730fb33e34e294fe8869ed4"
 [[files]]
 file = "config/lootr-client.toml"
 hash = "d196b5c4f46f5ea21ff38a78bcda94834b48ef5554473bcab1fd3bb9effe3220"
+preserve = true
 
 [[files]]
 file = "config/lootr-common.toml"
@@ -1191,6 +913,7 @@ hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 [[files]]
 file = "config/minecolonies-client.toml"
 hash = "7da5dea39484cb510be57fe2fd44255a2c9ce4a32918e0521743803d642a55c4"
+preserve = true
 
 [[files]]
 file = "config/minecolonies-common.toml"
@@ -1203,10 +926,12 @@ hash = "dc444b0adf04f439b553004523dcf8eedae42e52ac73db730e5c023be4d70b86"
 [[files]]
 file = "config/minecraft-cursor.json"
 hash = "5335dc59b0efdaf7a340ffd0bb91bf143e1e9d6195bed5b339521a33695565d4"
+preserve = true
 
 [[files]]
 file = "config/modelfix-client.toml"
 hash = "ae36e7199d4138e363e1565fbb8059984ca0b4f037a3cda7cfc4c15443862db0"
+preserve = true
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -1221,16 +946,9 @@ file = "config/mods_optimizer/config.toml"
 hash = "169ce66b628826bcb814eba6e4aa771bb693c4229ecfc1cc14e76c838877b7f0"
 
 [[files]]
-file = "config/mods_optimizer/mods-database.json"
-hash = "b60ae5f131279b8acde5ecee0a5b03d11d878abf530ecaa138ab259a09a5839e"
-
-[[files]]
-file = "config/mods_optimizer/mods-database.json.sha256"
-hash = "b3691c8a4926636c3359e666f7b285b37d04609d890204938cff348994cfd203"
-
-[[files]]
 file = "config/moonlight-client.toml"
 hash = "6504dc07b5028b68d3e7a2680b0c188f12b794fc6eee8053d572e9640dd13472"
+preserve = true
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -1239,14 +957,17 @@ hash = "6ae9ec9348bd85d9d67c401536fc13dd0ae72760438ec915a0c18c0627dcae07"
 [[files]]
 file = "config/moreculling.toml"
 hash = "2f1d9d8733050e49de00b4acad474110959147146d6c0e55a04b4d04d62b8bbd"
+preserve = true
 
 [[files]]
 file = "config/musicnotification.json"
 hash = "aaf7ef3c314f726d8376e0bfa530e282db333cf20895614451c2f28f0c7eb2c2"
+preserve = true
 
 [[files]]
 file = "config/musicplayer-client.toml"
 hash = "a64c0155443477edbbc61ab8f08a294e27e264afd0700c2e3325a185133ec607"
+preserve = true
 
 [[files]]
 file = "config/natures_spirit-common.toml"
@@ -1255,6 +976,7 @@ hash = "49fe724c77d5e7caf4fe75f9644d8dcd865ada8ef0e695905bbe38432c3ffa00"
 [[files]]
 file = "config/naturescompass-client.toml"
 hash = "a5d664ed8aeecd77bd09611cba93d5f8e3194da8140666d3e97a0c4973dd0981"
+preserve = true
 
 [[files]]
 file = "config/naturescompass-common.toml"
@@ -1263,6 +985,7 @@ hash = "a48da137411293b525a07b42e4f355484c990f7f7e29cf7dff3e3deebf5af051"
 [[files]]
 file = "config/neoforge-client.toml"
 hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+preserve = true
 
 [[files]]
 file = "config/neoforge-common.toml"
@@ -1275,6 +998,7 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 [[files]]
 file = "config/notenoughanimations.json"
 hash = "ed5963ab9132632e89ea83f63f992f793f102d114b77938514d89d255a5754f7"
+preserve = true
 
 [[files]]
 file = "config/observable.json"
@@ -1295,134 +1019,20 @@ hash = "555603afc42e8a7dd9d9f3414b0420b99d84e2bab2b0a4bf39933784a5ba5929"
 [[files]]
 file = "config/pickupnotifier/pickupnotifier-client.toml"
 hash = "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e"
+preserve = true
 
 [[files]]
 file = "config/pickupnotifier/pickupnotifier-server.toml"
 hash = "f307605d2e9622fcb9290a02a28c37febfe87676faebe600899c339c1f9453e4"
 
 [[files]]
-file = "config/plasmovoice/.crowdin/de_de.json"
-hash = "1fe30625fb96f11e1513d848a04bc4fbad707f4ad0ba61849a388a9e7a33ca9d"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/es_es.json"
-hash = "bcd62f8b59b77ed388231cbd6cd479f58aa82309788ba2a26410cb21e514adfa"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/fr_fr.json"
-hash = "6c2e91b1a964e5dd4511702fd554ac8094c4f862ab4679b7dbd54af18c128db0"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/he_il.json"
-hash = "81af917b226159198f9a76cb9caa4ffa5ba108684106d0a7d7a46a0e756f4a29"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/ja_jp.json"
-hash = "4a078a0f89c4d8eddce0fbd9931d5c6945c4fec38da311fe6a06f876f786abe8"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/ko_kr.json"
-hash = "8e0d47316caee0b490f6bedabb5532da30567094b6438deead1f3f0f85e66346"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/pl_pl.json"
-hash = "e283d029a09dd394c76ef9a905c2bb629df5155dd3277124342d499dc0ae1683"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/pt_br.json"
-hash = "b0e75ebd3798bdbe416ffb3ea3ac0bda766e3bcf92864821bab5a1f34e434a18"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/ru_ru.json"
-hash = "06d6da4d4bfc2f9e1d528373f8d9cdc6d3e05432392c00978a27d5e0c4c5104c"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/timestamp"
-hash = "f65f3914474f1b50ee7571a27357dccbf62958d126d1969b377bc8f69471d4a0"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/tt_ru.json"
-hash = "4437e99ad9a5a3c95a7522a149c97d83ed5755228e1a2ce6478cc6c447351157"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/uk_ua.json"
-hash = "3348f1728d61f8a274f99a73d03a6dbd3b43fa47662cce41035a8cad6cb36b60"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/zh_cn.json"
-hash = "b92d52b8ffbc46de6da360f5a785bc920cfc3c3885de6f373257110fc3ebc94c"
-
-[[files]]
-file = "config/plasmovoice/.crowdin/zh_tw.json"
-hash = "2800e6b4b1c3a9bb5179f1aeeb0093ff4ce6e5d751930285ccdf20067cb5e92b"
-
-[[files]]
 file = "config/plasmovoice/client.toml"
 hash = "d74732ac828ea8016239d5f118fdb3b341d2ca2c1a263126423a36e23e3e03c2"
-
-[[files]]
-file = "config/plasmovoice/meta_cache.json"
-hash = "0843c6845bf95db5a5a9ae9f67eb41beb3e6d973f33f64d256b07df38441c7df"
+preserve = true
 
 [[files]]
 file = "config/plasmovoice/server/config.toml"
 hash = "0bc414c47e45016a237ad0cc71a3b49118f29a1138458a3b007c35838914ca06"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/de_de.toml"
-hash = "29fab82d4a3280d63e9df7a0f02473b0098f3b5312979ea61aaf8f4b187eaa19"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/es_es.toml"
-hash = "f434de429907bd810d018ba0db4584eb63f3a1dfbd8fa0d374ca8342416a0017"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/fr_fr.toml"
-hash = "59931182a23c8691011180014ab5cdf8d676a64d129b55175a8521e24d67ffb7"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/he_il.toml"
-hash = "fa6fded3bbb26f21f9e7ef521370c6d4ce368529cbe927eee741467e75e04817"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/ko_kr.toml"
-hash = "df06537abcd1e218d48357beec47441cc43c3dcf2c318bfd22b921244d81fa0d"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/pl_pl.toml"
-hash = "06196ef2e05c14f360d561e08ac5ebf9ef89272161b6ce382c312bece82196af"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/pt_br.toml"
-hash = "a3931d10e96140e381350850744c702cc9d7c1a4aac264dd996e2a21a8144aee"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/ru_ru.toml"
-hash = "c0c45c94a604050a478cbb63a77ab1167122a5b52f53564da1165243cfacf643"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/timestamp"
-hash = "fa886aa7e24976a5492ac8ad4b9d0fd847d6b63bc12f59ef4f3db8b3be3bfd94"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/tr_tr.toml"
-hash = "912de4e7a4cc3224eccb6eb5e72314c3ce0b71c7b90ba0465c14bd716202e943"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/tt_ru.toml"
-hash = "4381a87ef626fa46045c8322e8431d902eb8bb9ff4f4fbbbc546e65a17975844"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/uk_ua.toml"
-hash = "1f9cafc386ca07036f9dc4cb84175fe0d222111db44a74dd9043981dbe02a102"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/zh_cn.toml"
-hash = "503c383b6921681dbc7c2896cea946ded969d4d62ab2f439bd7ffb33f1d24310"
-
-[[files]]
-file = "config/plasmovoice/server/languages/.crowdin/zh_tw.toml"
-hash = "cb5ad0855fe3bf0a298de8d02e6e91d76c9c4e3a21ab206297c71b745eb1cfc7"
 
 [[files]]
 file = "config/plasmovoice/server/languages/de_de.toml"
@@ -1481,10 +1091,6 @@ file = "config/plasmovoice/server/languages/zh_tw.toml"
 hash = "3bd383cba134a2baffe26afcf93866259e2b4b1338887cf77495efbcbf0d78d5"
 
 [[files]]
-file = "config/plasmovoice/server/voice_mutes.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-
-[[files]]
 file = "config/pointblank-common.toml"
 hash = "1e77839a5c7ff04f04d0fd74b2bd3f566d02f320b42ff9700773764ef2360c0b"
 
@@ -1495,10 +1101,12 @@ hash = "87f198d1d61589d3bb322823e659d012f3406b40b543c43fa7952db6403da9ee"
 [[files]]
 file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+preserve = true
 
 [[files]]
 file = "config/prettyrain-client.toml"
 hash = "74414adc993726b0dcb4e853d7a80ef1ffda35aa2ef1b1dc78585776b2f2fa86"
+preserve = true
 
 [[files]]
 file = "config/projectatmosphere-common.toml"
@@ -1511,42 +1119,6 @@ hash = "9bd77dc308443e3f532c43beb71a5f7c94a6f9a8ecea7159308431f2b7e806f8"
 [[files]]
 file = "config/pv-addon-groups/groups.toml"
 hash = "fe1f708f7cc7154b10ad60eb38ed205ad7cff5e17f47c45ac06a12d4b9e4ca31"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/es_es.toml"
-hash = "37df092137357c05f1244961b3f55f6f1a7d10e17fcdba98628714e6d3429aab"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/ko_kr.toml"
-hash = "30aa8bed8d8c6c2a7c94d920820ea8aa32662921e01a530e9c8682db497641e2"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/pl_pl.toml"
-hash = "b7fc7e0b16e6a04cc21980285834e6f3f81b2c0ebd177c0ca2c8d7beda1ed6ff"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/pt_br.toml"
-hash = "50f0c350638d28c93f512adeb8510e67a9dc91b235d106fa0141bb6d7aee95fb"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/ru_ru.toml"
-hash = "af10e5323d9d46bfb1b791a036f633c692dd2581a1bafd9b3851410d50c1b9d2"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/timestamp"
-hash = "ff64e0db809ba43d1c5c8554810c2c54670feebe10dcbd83cd96ad135a10f6af"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/tt_ru.toml"
-hash = "f34e15df5f80bead59ed1b90f9b09a5c8f9f185c4a7cbaa42acc0b2a37d93569"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/zh_cn.toml"
-hash = "f7487f66cce2b94dc976ef760ff16c675882f095885e98862de1323e22090cff"
-
-[[files]]
-file = "config/pv-addon-groups/languages/.crowdin/zh_tw.toml"
-hash = "79fe5df663324312cb2216f4f7022690ac2c3dfda745c9e4057cb604d50e5451"
 
 [[files]]
 file = "config/pv-addon-groups/languages/en_us.toml"
@@ -1623,6 +1195,7 @@ hash = "2886a218f9ca1a3eafa04e20e2eaaa7b6211b43da86728e37dbb80cacacef0ea"
 [[files]]
 file = "config/simpleclouds-client.toml"
 hash = "5c7fc3b63e7666320643e0adf28cc29f81ffbfe8d664cf280efaeadc1ddac7a4"
+preserve = true
 
 [[files]]
 file = "config/simpleclouds-common.toml"
@@ -1635,10 +1208,12 @@ hash = "65f0867637e1c6697c0cf4926dd016d943a7519ab4b5fa72551d8f6a179dd77b"
 [[files]]
 file = "config/simplefog.json"
 hash = "89ec5d68748955fcb62cbd8172a572afc109d2f19c2cff303bd33c92c5c55084"
+preserve = true
 
 [[files]]
 file = "config/skinlayers.json"
 hash = "6938dedbced0a6bb0ef345264f8df432b6db8b759f6614b32bae655ca72e131d"
+preserve = true
 
 [[files]]
 file = "config/sky-aesthetics.json"
@@ -1647,14 +1222,12 @@ hash = "8e1b6d5088e373f8b9d0a5b734b2b17c6e01d42f3e63da5637a3e8c0da7a0c48"
 [[files]]
 file = "config/sodium-extra-options.json"
 hash = "c8252fa2e8670bb9fa278c8ce5c455b97076e1a01c589234b1e5f86c6286533d"
+preserve = true
 
 [[files]]
 file = "config/sodium-extra.properties"
 hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
-
-[[files]]
-file = "config/sodium-fingerprint.json"
-hash = "be29a3137177599742518ca342893157452cabc2d79ba6b714e2cde01454dbcc"
+preserve = true
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -1663,14 +1236,17 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "ed5efc07525a030444071dcf8db545827f4f4c051c4516294449ec3b3c4c4d7d"
+preserve = true
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
 hash = "9a439ebfe79ce34cd5ae800207fd2db3ca9740e969b580d788d4080b23b98dab"
+preserve = true
 
 [[files]]
 file = "config/sodiumextras-client.toml"
 hash = "eaa1dd286378c78d4e62bdb127ce50a6668a73f79161fd3aa95e40c787e29c8a"
+preserve = true
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -1683,6 +1259,7 @@ hash = "011f2f6099b720b6173b74da38ece45696db95e7d3b0e1086f69b9dea1a777d1"
 [[files]]
 file = "config/sophisticatedcore-client.toml"
 hash = "c298f506a9243beba0f3a3ca52199dc8058ac6d1e5357a533549bfd18fbdc63e"
+preserve = true
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
@@ -1705,24 +1282,13 @@ file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "068ccd6b0985f7ba643fb7ccd6e8149378b4679891a90aa2c787f8ba278330c6"
 
 [[files]]
-file = "config/spark/activity.json"
-hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-
-[[files]]
 file = "config/spark/config.json"
 hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
 
 [[files]]
-file = "config/spark/tmp/about.txt"
-hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
-
-[[files]]
-file = "config/spark/tmp-client/about.txt"
-hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
-
-[[files]]
 file = "config/staaaaaaaaaaaack-client.toml"
 hash = "9ea52983f1462b70537aed6f114cc41e2adf3bddcec07d367d7a3e844daab7b1"
+preserve = true
 
 [[files]]
 file = "config/staaaaaaaaaaaack-common.toml"
@@ -1735,6 +1301,7 @@ hash = "74912e75abbbfe7e251fb3bd8052c55c8d9328d215302ee84be1c98b5e13e4a1"
 [[files]]
 file = "config/structurize-client.toml"
 hash = "09975add8e831533120c7c0fe5fc309be46ecbc2e7a111c728b8b9f14e0da7ef"
+preserve = true
 
 [[files]]
 file = "config/structurize-server.toml"
@@ -1743,6 +1310,7 @@ hash = "5f78df4438e8a664da1ac348991f61a138acdaf8e43c9d17daf86cc9e179aa89"
 [[files]]
 file = "config/supplementaries-client.toml"
 hash = "465902b57cbacc464bf3b2abcfb1e8db84601c516c4902c5bb641c6bf6dae423"
+preserve = true
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -1755,6 +1323,7 @@ hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
 [[files]]
 file = "config/tacz-client.toml"
 hash = "e861bf465d0098687d0cde3b6588f804b08f927b4e4de5bc53a26c85fc39ec2e"
+preserve = true
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -1799,6 +1368,7 @@ hash = "17af3c052409bf958254f826e34ea65e9679a568744147a55e6feccf41b3a2c4"
 [[files]]
 file = "config/vanillabackport-client.toml"
 hash = "49fe6d92a49bb88f4d3dfb14a63e60595ae8c028b4abd671302d759f4373dba4"
+preserve = true
 
 [[files]]
 file = "config/vanillabackport-common.toml"
@@ -1807,30 +1377,25 @@ hash = "102161aa6a555a6e2931d2372404b0902d2fe9a3c2364c84029510204f3c77f6"
 [[files]]
 file = "config/vanillin-client.toml"
 hash = "2d08f93c023881565ee9dc30e19c0707dbf22c1823dbc9da8a9226475a0d0784"
+preserve = true
 
 [[files]]
 file = "config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 
 [[files]]
-file = "config/voicechat/username-cache.json"
-hash = "d37ee70f0369de4118651b638b112f1d04d942df54cc7c104572513141a97011"
-
-[[files]]
 file = "config/voicechat/voicechat-client.properties"
 hash = "64ab9f5b609094dbfb01530678f462e060ed017170c65a9710d9105b3a438981"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "1739a554fd597b0924840d50f68d7bcc7921b42383abbd234e2235ba2d28b7b9"
 
 [[files]]
-file = "config/voicechat/voicechat-volumes.properties"
-hash = "b18d0e2213d4f7ec47a3b13c98d1450a181731560a39d7252138dcfb9fc60f87"
-
-[[files]]
 file = "config/wakes-client.toml"
 hash = "89ac3237377933a468d363cd555b40307ff0fad094c4438aa9c65ce7fc7a5f53"
+preserve = true
 
 [[files]]
 file = "config/wands.json"
@@ -1839,6 +1404,7 @@ hash = "73b3a4d3f8c0fb2d1dfaf361bc184c68ca78e6943d54f334d71527cbaf881255"
 [[files]]
 file = "config/watut-client.toml"
 hash = "cc750724e261c94be36d2cea4a5e4f9466192e9ff7cf01546cb1efcea918282b"
+preserve = true
 
 [[files]]
 file = "config/watut-common.toml"
@@ -1859,14 +1425,12 @@ hash = "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f"
 [[files]]
 file = "config/xaerominimap.txt"
 hash = "014ecb6e158ed6386a93f3db08ec102f9c91c693aa937d5c7fa2aa0f62b76abc"
+preserve = true
 
 [[files]]
 file = "config/xaerominimap_entities.json"
 hash = "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8"
-
-[[files]]
-file = "config/xaeropatreon.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+preserve = true
 
 [[files]]
 file = "config/xaeroworldmap-common.txt"
@@ -1875,6 +1439,7 @@ hash = "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f"
 [[files]]
 file = "config/xaeroworldmap.txt"
 hash = "647a1e6550880c73a1c00b0cf08bea1cb500a346109283bd7c5f83a676fc39cc"
+preserve = true
 
 [[files]]
 file = "config/yacl.json5"

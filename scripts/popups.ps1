@@ -1,0 +1,118 @@
+# Micro Modpack popups, shown by sync.bat.
+#   -Kind tailscale   Tailscale isn't installed. Exit 0 = launch, 1 = cancel.
+#   -Kind syncfailed  The launch was cancelled; explains Modrinth's error.
+param([string]$Kind = 'tailscale')
+
+Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Drawing
+[System.Windows.Forms.Application]::EnableVisualStyles()
+
+$downloadUrl = 'https://tailscale.com/download/windows'
+
+function New-Dialog([string]$message, $icon) {
+    $form = New-Object System.Windows.Forms.Form
+    $form.Text = 'Micro Modpack'
+    $form.FormBorderStyle = 'FixedDialog'
+    $form.MaximizeBox = $false
+    $form.MinimizeBox = $false
+    $form.StartPosition = 'CenterScreen'
+    $form.TopMost = $true
+    $form.AutoScaleMode = 'Dpi'
+    $form.AutoSize = $true
+    $form.AutoSizeMode = 'GrowAndShrink'
+    $form.Padding = New-Object System.Windows.Forms.Padding(14)
+    $form.Icon = $icon
+
+    $layout = New-Object System.Windows.Forms.TableLayoutPanel
+    $layout.AutoSize = $true
+    $layout.ColumnCount = 2
+    $layout.RowCount = 2
+
+    $pic = New-Object System.Windows.Forms.PictureBox
+    $pic.Image = $icon.ToBitmap()
+    $pic.SizeMode = 'AutoSize'
+    $pic.Margin = New-Object System.Windows.Forms.Padding(0, 0, 12, 0)
+
+    $label = New-Object System.Windows.Forms.Label
+    $label.AutoSize = $true
+    $label.MaximumSize = New-Object System.Drawing.Size(440, 0)
+    $label.Font = New-Object System.Drawing.Font('Segoe UI', 10)
+    $label.Text = $message
+
+    $buttons = New-Object System.Windows.Forms.FlowLayoutPanel
+    $buttons.AutoSize = $true
+    $buttons.FlowDirection = 'LeftToRight'
+    $buttons.Anchor = 'Right'
+    $buttons.Margin = New-Object System.Windows.Forms.Padding(0, 16, 0, 0)
+
+    $layout.Controls.Add($pic, 0, 0)
+    $layout.Controls.Add($label, 1, 0)
+    $layout.Controls.Add($buttons, 0, 1)
+    $layout.SetColumnSpan($buttons, 2)
+    $form.Controls.Add($layout)
+
+    return @{ Form = $form; Label = $label; Buttons = $buttons }
+}
+
+function New-Button([string]$text) {
+    $b = New-Object System.Windows.Forms.Button
+    $b.Text = $text
+    $b.AutoSize = $true
+    $b.Padding = New-Object System.Windows.Forms.Padding(8, 2, 8, 2)
+    return $b
+}
+
+if ($Kind -eq 'syncfailed') {
+    $d = New-Dialog ("Launch cancelled: the modpack wasn't updated.`r`n`r`n" +
+        "This usually means there's no internet, or you clicked Quit.`r`n`r`n" +
+        "Modrinth will now show an error about a ""pre-launch hook"". That's expected; just close it.") `
+        ([System.Drawing.SystemIcons]::Information)
+    $ok = New-Button 'OK'
+    $ok.Add_Click({ $d.Form.Close() })
+    $d.Buttons.Controls.Add($ok)
+    $d.Form.AcceptButton = $ok
+    $d.Form.Add_Shown({ $d.Form.Activate(); $ok.Focus() })
+    [void]$d.Form.ShowDialog()
+    exit 0
+}
+
+# --- Tailscale missing ---
+$script:stage = 1
+$script:result = 0   # 0 = launch, 1 = cancel. Closing with X launches.
+
+$d = New-Dialog ("Tailscale is NOT installed.`r`nTailscale is NEEDED to connect to the server.`r`n`r`n" +
+    "The game will still start, but you won't be able to join the server until Tailscale is installed and you're signed in.") `
+    ([System.Drawing.SystemIcons]::Warning)
+
+$primary = New-Button 'Download Tailscale'
+$secondary = New-Button 'I understand, continue anyways'
+$primary.TabIndex = 0
+$secondary.TabIndex = 1
+
+$primary.Add_Click({
+    if ($script:stage -eq 1) {
+        Start-Process $downloadUrl
+        $script:stage = 2
+        $d.Label.Text = "The Tailscale download page is open in your browser.`r`n`r`n" +
+            "1. Install Tailscale and sign in.`r`n" +
+            "2. Come back here and click Launch game.`r`n`r`n" +
+            "The game won't start until you choose. (Cancel launch makes Modrinth show a ""pre-launch hook"" error; that's normal.)"
+        $primary.Text = 'Launch game'
+        $secondary.Text = 'Cancel launch'
+        $primary.Focus()
+    } else {
+        $script:result = 0
+        $d.Form.Close()
+    }
+})
+$secondary.Add_Click({
+    $script:result = if ($script:stage -eq 1) { 0 } else { 1 }
+    $d.Form.Close()
+})
+
+$d.Buttons.Controls.Add($primary)
+$d.Buttons.Controls.Add($secondary)
+$d.Form.AcceptButton = $primary
+$d.Form.Add_Shown({ $d.Form.Activate(); $primary.Focus() })
+[void]$d.Form.ShowDialog()
+exit $script:result

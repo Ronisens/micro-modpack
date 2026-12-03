@@ -1,5 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"create:mechanical_saw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"pointblank:ak12"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

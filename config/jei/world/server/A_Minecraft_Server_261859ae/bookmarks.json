@@ -1,5 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"create:brass_funnel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:dried_kelp"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

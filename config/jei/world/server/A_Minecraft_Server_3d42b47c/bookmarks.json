@@ -1,9 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"create:crafting/logistics/package_frogport","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"minecraft:lever"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:elytra","components":{"minecraft:enchantments":{"levels":{"minecraft:mending":1,"minecraft:unbreaking":3}},"minecraft:damage":19}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:netherite_diving_boots","components":{"minecraft:enchantments":{"levels":{"minecraft:protection":4,"minecraft:unbreaking":3,"minecraft:mending":1}},"minecraft:repair_cost":3}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:schedule"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:limestone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

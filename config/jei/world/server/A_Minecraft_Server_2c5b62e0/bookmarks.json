@@ -1,5 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"create:crafting/kinetics/rose_quartz_lamp","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"mekanism:transmitter/logistical_transporter/basic","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
-]

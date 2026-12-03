@@ -1,7 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"dndesires:crafting/diamond_from_diamond_shard","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"toms_storage:storage_terminal","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"recipe":"create:mixing/chocolate","recipeType":"create:mixing","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"minecraft:smooth_stone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

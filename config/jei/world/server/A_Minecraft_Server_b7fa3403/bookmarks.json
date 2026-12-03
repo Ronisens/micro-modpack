@@ -1,6 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"minecraft:netherite_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:brass_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:copycat_panel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

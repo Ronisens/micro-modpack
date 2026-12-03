@@ -1,6 +1,0 @@
-[
-  {"version":2},
-  {"recipe":"create_connected:crafting/kinetics/empty_fan_catalyst","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"create:vertical_gearbox"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:packager"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]
