@@ -1,0 +1,13 @@
+name = "Create Chromatic Return"
+filename = "createchromaticreturn-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UU0LIJAN/versions/k7YhXkuw/createchromaticreturn-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "4b6239b5623c59d633d70398343fa25e4c706b780ff2151a5f0103007c668c5e364c87f56d63b4be2c31147c64f59b7358e17b3a656d52b00a4027511c0fcded"
+
+[update]
+[update.modrinth]
+mod-id = "UU0LIJAN"
+version = "k7YhXkuw"

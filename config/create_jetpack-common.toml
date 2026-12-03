@@ -1,0 +1,33 @@
+[air]
+	# Default: 450
+	# Range: > 1
+	seconds_per_tank = 6000
+	# Default: 900
+	# Range: > 1
+	seconds_per_tank_hover = 12000
+
+[speed]
+	# Default: 0.02
+	# Range: 0.01 ~ 100.0
+	horizontal = 100.0
+	# Default: 0.4
+	# Range: 0.01 ~ 100.0
+	vertical = 100.0
+	# Default: 0.6
+	# Range: 0.01 ~ 100.0
+	acceleration = 100.0
+	# Default: -0.03
+	# Range: -100.0 ~ 0.0
+	hover_descend = -100.0
+	# Default: 1.8
+	# Range: 0.0 ~ 100.0
+	swim_modifier = 100.0
+
+[features]
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	elytra_boost = 100.0
+
+[enchantments]
+	list = []
+	is_blacklist = true

@@ -1,0 +1,13 @@
+name = "Killer Head"
+filename = "Killer Head 1.1.1 (1.14-1.21.7).jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/I7bAUQBi/versions/mNqw34Xj/Killer%20Head%201.1.1%20%281.14-1.21.7%29.jar"
+hash-format = "sha512"
+hash = "405bff35bc18c9841c91614ce535d3d24201aa6485e015f3f343ff2ca622b78c573552213edf238a5adcf78e3c597f6a2417e1e5bf63ae3aae4b1cbc6f12648f"
+
+[update]
+[update.modrinth]
+mod-id = "I7bAUQBi"
+version = "mNqw34Xj"

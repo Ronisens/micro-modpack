@@ -1,0 +1,13 @@
+name = "Simply Glowing TFMG ores [Create]"
+filename = "Simply glowing TFMG ores [Create].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xy1oICWV/versions/WwXAxyzu/Simply%20glowing%20TFMG%20ores%20%5BCreate%5D.zip"
+hash-format = "sha512"
+hash = "0b8f5226d022178741621aeb6541ba971669c114164245878a0b205753fd98e6e4fcaaee985a321511538fba48c411b8fdfadac654dabc989a4d0701d58c9855"
+
+[update]
+[update.modrinth]
+mod-id = "Xy1oICWV"
+version = "WwXAxyzu"

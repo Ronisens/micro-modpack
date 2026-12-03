@@ -1,0 +1,13 @@
+name = "Furnitury - Vanilla Styled Furniture"
+filename = "furnitury-2.2606-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sNpla5PF/versions/8Q93lwcv/furnitury-2.2606-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "792744d0000f9863e6f6dae9c675534813d623bd19f7f39483037b11bb74223749b2bf0ecf7b685ce21f01ca90983f61b0c2d92167a41f4f152f57ab279ca94f"
+
+[update]
+[update.modrinth]
+mod-id = "sNpla5PF"
+version = "8Q93lwcv"

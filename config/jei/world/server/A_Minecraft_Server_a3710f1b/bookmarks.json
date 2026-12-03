@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/elevator_pulley","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"tfmg:brick_smokestack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/logistics/redstone_contact","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

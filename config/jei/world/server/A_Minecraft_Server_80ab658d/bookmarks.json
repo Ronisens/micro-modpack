@@ -1,0 +1,4 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"sophisticatedbackpacks:copper_backpack","components":{"sophisticatedcore:accent_color":-11974327,"sophisticatedcore:main_color":-4079167,"sophisticatedcore:number_of_inventory_slots":45,"sophisticatedcore:storage_uuid":[-1313467627,-157792796,-1782869430,-1163357760],"sophisticatedcore:number_of_upgrade_slots":1,"sophisticatedcore:render_info_tag":{"upgradeItems":[{}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

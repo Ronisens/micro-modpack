@@ -1,0 +1,13 @@
+name = "1.21.6 Panorama with Shaders"
+filename = "1.21.6 PwS [1.21.x].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YMkHXwcC/versions/x21IoEN0/1.21.6%20PwS%20%5B1.21.x%5D.zip"
+hash-format = "sha512"
+hash = "f37aabe9b8b57093d4b1cd4ccb55df2ebc41d4eaedf8aa43f1a03708b2a62549d5901163880403259232eb99ada50c5536d6d4d76e73ddf979923dcf1011383c"
+
+[update]
+[update.modrinth]
+mod-id = "YMkHXwcC"
+version = "x21IoEN0"

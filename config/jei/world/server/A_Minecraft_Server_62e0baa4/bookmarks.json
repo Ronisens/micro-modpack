@@ -1,0 +1,21 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:stripped_birch_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create_sa:brass_drill_head_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:green_table_cloth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"mekanism:energy_cube/basic","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:enrichment_chamber","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:crusher","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:energy_cube/advanced","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"createaddition:crafting/redstone_relay","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:steel_casing","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:upgrade_base","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanismgenerators:generator/solar","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanismgenerators:solar_panel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanismgenerators:generator/heat","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"mekanism:configurator"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:track"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/logistics/pulse_timer","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/gearshift","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"createfood:minecraft/crafting/crafting/breakfast_plate_from_crafting_alt","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

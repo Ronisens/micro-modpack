@@ -1,0 +1,8 @@
+#Max width for map art in item frame size
+# Default: 32
+# Range: 1 ~ 320
+maxWidth = 32
+#Max height for map art in item frame size
+# Default: 32
+# Range: 1 ~ 320
+maxHeight = 32

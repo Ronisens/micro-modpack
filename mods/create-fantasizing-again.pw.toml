@@ -1,0 +1,13 @@
+name = "Create: Fantasizing Again"
+filename = "create_fantasizing-1.0.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UvrmqS41/versions/5NItXldE/create_fantasizing-1.0.1-1.21.1.jar"
+hash-format = "sha512"
+hash = "4c6371dc0888498837f6acfcffebc5e9845123d4f5f49a7107d1ff42b30ad7db11b2074c3202becda6aa84383ee4a85bafec64b591b3e25049453a86d9042284"
+
+[update]
+[update.modrinth]
+mod-id = "UvrmqS41"
+version = "5NItXldE"

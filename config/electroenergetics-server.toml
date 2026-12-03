@@ -1,0 +1,62 @@
+#.
+#[in Amps]
+# Default: 0.5
+# Range: 0.0 ~ 3.4028234663852886E38
+bulbBreakAmperage = 0.5
+#.
+#[in Meters]
+# Default: 128
+# Range: > 8
+wireLength = 128
+#.
+#[in Meters]
+# Default: 64
+# Range: > 8
+catenaryLength = 64
+#.
+# Default: 4
+# Range: 1 ~ 8
+wireItemsPerSpool = 4
+#.
+#Wires break when overloaded
+wiresBreak = true
+#.
+#Components get damaged when overloaded
+componentDamage = true
+#.
+optimizeGraph = true
+
+#.
+#Resistance Values
+[Resistances]
+	#.
+	#.
+	#[in Ohms]
+	# Default: 30.0
+	# Range: 0.1 ~ 1.7976931348623157E308
+	motorResistance = 30.0
+	#.
+	#[in Ohms]
+	# Default: 200.0
+	# Range: 0.1 ~ 1.7976931348623157E308
+	pumpResistance = 200.0
+	#.
+	#[in Ohms]
+	# Default: 1000.0
+	# Range: 0.1 ~ 1.7976931348623157E308
+	bulbResistance = 1000.0
+	#.
+	#[in Ohms / Meter]
+	# Default: 0.01
+	# Range: 1.0E-4 ~ 1.7976931348623157E308
+	wireResistance = 0.01
+	#.
+	#[in Ohms]
+	# Default: 150.0
+	# Range: 0.1 ~ 1.7976931348623157E308
+	electricTrainAccelerationResistance = 150.0
+	#.
+	#[in Ohms]
+	# Default: 300.0
+	# Range: 0.1 ~ 1.7976931348623157E308
+	electricTrainCruiseResistance = 300.0

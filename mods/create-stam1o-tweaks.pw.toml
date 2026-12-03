@@ -1,0 +1,13 @@
+name = "Create: Stam1o Tweaks"
+filename = "Stam1oCreateTweaks-1.0.7+1.21.1-Neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/46RgF8H2/versions/IALX3IHG/Stam1oCreateTweaks-1.0.7%2B1.21.1-Neo.jar"
+hash-format = "sha512"
+hash = "c5f19b99f13fef048aef6d51f19ad9bab4b394653d7760cbb52d9f2e450743a27db38d9dc249044d6fd45126e56b0ca4bf749ebb93fdea5b18a4ed373a267a21"
+
+[update]
+[update.modrinth]
+mod-id = "46RgF8H2"
+version = "IALX3IHG"

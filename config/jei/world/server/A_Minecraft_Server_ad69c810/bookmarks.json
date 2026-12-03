@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:diamond_chestplate","components":{"minecraft:enchantments":{"levels":{"minecraft:unbreaking":3,"minecraft:protection":3}},"minecraft:damage":440}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:diamond_backpack","components":{"sophisticatedcore:number_of_inventory_slots":108,"sophisticatedcore:sort_by":"name","sophisticatedcore:open_tab_id":0,"sophisticatedcore:storage_uuid":[1216714784,1261846960,-1988299879,-594781774],"sophisticatedcore:number_of_upgrade_slots":5,"sophisticatedcore:render_info_tag":{"upgrades":{},"upgradeItems":[{"components":{"sophisticatedcore:disc_finish_time":12783994,"sophisticatedcore:is_playing":0,"sophisticatedcore:disc_slot_active":-1,"minecraft:container":[{"item":{"count":1,"id":"minecraft:music_disc_creator_music_box"},"slot":0}]},"count":1,"id":"sophisticatedbackpacks:jukebox_upgrade"},{"count":1,"id":"sophisticatedbackpacks:stack_upgrade_tier_3"},{},{},{}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

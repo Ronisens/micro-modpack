@@ -9,4 +9,4 @@ Managed with [packwiz](https://packwiz.infra.link/); the server and every client
 3. Connect over Tailscale.
 
 ## Status
-Setting up — mod list coming soon.
+NeoForge 21.1.200 for Minecraft 1.21.1. 204 mods and resource packs from Modrinth plus 11 jars that aren't on Modrinth, and the configs. Shaders aren't included; add your own.

@@ -1,0 +1,242 @@
+# LambDynamicLights configuration.
+# The dynamic lights mode
+mode = "fancy"
+
+# Light sources settings.
+[light_sources]
+	# Enable entities light source.
+	entities = true
+	# Enable first-person player light source.
+	self = true
+	# Enables water-sensitive light sources check. This means that water-sensitive items will not light up when submerged in water.
+	water_sensitive_check = true
+	# Creeper lighting mode. May be off, simple or fancy.
+	creeper = "simple"
+	# TNT lighting mode. May be off, simple or fancy.
+	tnt = "off"
+
+			[light_sources.settings.entities.minecraft]
+				glow_item_frame = false
+				player = true
+				cat = true
+				bat = true
+				rabbit = true
+				glow_squid = true
+				squid = true
+				salmon = true
+				iron_golem = true
+				sheep = true
+				villager = true
+				pig = true
+				item = true
+				chest_minecart = true
+				falling_block = true
+				experience_orb = true
+				chicken = true
+				creeper = true
+				zombie = true
+				stray = true
+				enderman = true
+				spider = true
+				zombie_villager = true
+				skeleton = true
+				arrow = true
+				wolf = true
+				fox = true
+				polar_bear = true
+				cow = true
+				boat = true
+				axolotl = true
+				drowned = true
+				cod = true
+				dolphin = true
+				turtle = true
+				slime = true
+				witch = true
+				bee = true
+				horse = true
+				tropical_fish = true
+				pufferfish = true
+				armadillo = true
+				chest_boat = true
+				allay = true
+				area_effect_cloud = true
+				armor_stand = true
+				blaze = true
+				block_display = true
+				bogged = true
+				breeze = true
+				breeze_wind_charge = true
+				camel = true
+				cave_spider = true
+				command_block_minecart = true
+				donkey = true
+				dragon_fireball = true
+				egg = true
+				elder_guardian = true
+				end_crystal = true
+				ender_dragon = true
+				ender_pearl = true
+				endermite = true
+				evoker = true
+				evoker_fangs = true
+				experience_bottle = true
+				eye_of_ender = true
+				firework_rocket = true
+				frog = true
+				furnace_minecart = true
+				ghast = true
+				giant = true
+				goat = true
+				guardian = true
+				hoglin = true
+				hopper_minecart = true
+				husk = true
+				illusioner = true
+				interaction = true
+				item_display = true
+				item_frame = true
+				ominous_item_spawner = true
+				fireball = true
+				leash_knot = true
+				lightning_bolt = true
+				llama = true
+				llama_spit = true
+				magma_cube = true
+				marker = true
+				minecart = true
+				mooshroom = true
+				mule = true
+				ocelot = true
+				painting = true
+				panda = true
+				parrot = true
+				phantom = true
+				piglin = true
+				piglin_brute = true
+				pillager = true
+				potion = true
+				ravager = true
+				shulker = true
+				shulker_bullet = true
+				silverfish = true
+				skeleton_horse = true
+				small_fireball = true
+				sniffer = true
+				snow_golem = true
+				snowball = true
+				spawner_minecart = true
+				spectral_arrow = true
+				strider = true
+				tadpole = true
+				text_display = true
+				tnt = true
+				tnt_minecart = true
+				trader_llama = true
+				trident = true
+				vex = true
+				vindicator = true
+				wandering_trader = true
+				warden = true
+				wind_charge = true
+				wither = true
+				wither_skeleton = true
+				wither_skull = true
+				zoglin = true
+				zombie_horse = true
+				zombified_piglin = true
+				fishing_bobber = true
+
+			[light_sources.settings.entities.immersive_aircraft]
+				gyrodyne = true
+				biplane = true
+				airship = true
+				cargo_airship = true
+				warship = true
+				quadrocopter = true
+				bullet = true
+				tiny_tnt = true
+
+			[light_sources.settings.entities.man_of_many_planes]
+				scarlet_biplane = true
+				economy_plane = true
+
+			[light_sources.settings.entities.sophisticatedbackpacks]
+				everlasting_backpack_item = true
+
+			[light_sources.settings.entities.farmersdelight]
+				rotten_tomato = true
+
+			[light_sources.settings.entities.create]
+				contraption = true
+				stationary_contraption = true
+				gantry_contraption = true
+				carriage_contraption = true
+				super_glue = true
+				crafting_blueprint = true
+				potato_projectile = true
+				seat = true
+				package = true
+
+			[light_sources.settings.entities.create_sa]
+				brass_drone = true
+				drill_module = true
+				magnet_module = true
+				fan_module = true
+				vault_module = true
+				brass_cube_r = true
+				flamethrower_pr = true
+				flamethrower_pr_2 = true
+
+			[light_sources.settings.entities.mekanismadditions]
+				baby_enderman = true
+				baby_skeleton = true
+				baby_creeper = true
+				baby_bogged = true
+				baby_wither_skeleton = true
+				baby_stray = true
+				balloon = true
+				obsidian_tnt = true
+
+			[light_sources.settings.entities.mekanism]
+				flame = true
+				robit = true
+
+			[light_sources.settings.entities.lootr]
+				lootr_minecart = true
+
+			[light_sources.settings.entities.artifacts]
+				mimic = true
+
+			[light_sources.settings.entities.vanillabackport]
+				happy_ghast = true
+				creaking = true
+
+			[light_sources.settings.entities.create_mobile_packages]
+				robo_bee = true
+
+			[light_sources.settings.entities.furnitury]
+				sit_entity = true
+
+			[light_sources.settings.entities.immersiveengineering]
+				revolver_shot = true
+				railgun_shot = true
+				revolver_shot_wolfpack = true
+				revolver_shot_homing = true
+
+			[light_sources.settings.entities.automobility]
+				hitbox = true
+				automobile = true
+
+			[light_sources.settings.entities.amendments]
+				falling_lantern = true
+
+			[light_sources.settings.entities.supplementaries]
+				red_merchant = true
+				falling_ash = true
+
+			[light_sources.settings.entities.minecolonies]
+				citizen = true
+
+			[light_sources.settings.entities.tfmg]
+				pipe_bomb = true

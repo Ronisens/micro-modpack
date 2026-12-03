@@ -1,0 +1,13 @@
+name = "datapack function library"
+filename = "datapackets-functions-lib-v4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xfcXTP3W/versions/br90WwHR/datapackets-functions-lib-v4.3.jar"
+hash-format = "sha512"
+hash = "2061fe06edb5e5564152bf36c9b5b4e92f9a0f9ee1765ab66117f80b3cf5de1ee31cc3bab32674b27dba7d3c3e82c20e9d49a6427436eb902c5ec567c0fb0fb7"
+
+[update]
+[update.modrinth]
+mod-id = "xfcXTP3W"
+version = "br90WwHR"

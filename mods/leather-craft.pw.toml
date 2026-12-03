@@ -1,0 +1,13 @@
+name = "Leather Craft"
+filename = "leathercraft-2.0.0-neoforge-1.21.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/etWvIXet/versions/AjHryN0c/leathercraft-2.0.0-neoforge-1.21.x.jar"
+hash-format = "sha512"
+hash = "d35b824686cbb7fd2d2688767585b2eda0fa4ba07d7dc92843a20d038cb8d14ffd23fe93ddce56ddcf0331b43f016fd025498f8469560b846bcf5fab7d15ddd0"
+
+[update]
+[update.modrinth]
+mod-id = "etWvIXet"
+version = "AjHryN0c"

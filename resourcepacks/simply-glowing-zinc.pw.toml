@@ -1,0 +1,13 @@
+name = "Simply Glowing Zinc [Create]"
+filename = "Simply Glowing Zinc [Create].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HMu5tLuQ/versions/lG9ooQW5/Simply%20Glowing%20Zinc%20%5BCreate%5D.zip"
+hash-format = "sha512"
+hash = "71bbc82d7abd5cab33bf0343aa70e0ac398464540e54ed0ca1ae2ea6e0a39d567231e403957cdee561aea4a3f092105aef3e4fb28c4a1c8b3df4b0a431db0140"
+
+[update]
+[update.modrinth]
+mod-id = "HMu5tLuQ"
+version = "lG9ooQW5"

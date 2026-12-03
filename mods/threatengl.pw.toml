@@ -1,0 +1,13 @@
+name = "ThreatenGL"
+filename = "threatengl-neoforge-2.0.4-release.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RSFrpoou/versions/kzxrTLJK/threatengl-neoforge-2.0.4-release.9.jar"
+hash-format = "sha512"
+hash = "e68aa0d811d4300669165a77f8f1d1ecb4982bcf69ca6be7be025660cb1bfe450651073f8da115ba4eb33380e15edefc0072c84cdabcdc1f8dba18ea8ae76106"
+
+[update]
+[update.modrinth]
+mod-id = "RSFrpoou"
+version = "kzxrTLJK"

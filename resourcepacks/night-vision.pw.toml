@@ -1,0 +1,13 @@
+name = "Night Vision"
+filename = "Night Vision v1.13.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sA6eDnQN/versions/dsnQoQt5/Night%20Vision%20v1.13.zip"
+hash-format = "sha512"
+hash = "663959b40df35e4ba78d2e7e7d4ebcb24be63b93e702b91bb43eb89ea1ab9b033fcdd4a28a7fe9a121faa7c44d68862c6a56d9b0315e3ee15eb48fb0519f5cb0"
+
+[update]
+[update.modrinth]
+mod-id = "sA6eDnQN"
+version = "dsnQoQt5"

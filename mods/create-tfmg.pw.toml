@@ -1,0 +1,13 @@
+name = "Create: The Factory Must Grow"
+filename = "tfmg-1.0.2e.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/USgVjXsk/versions/6ZIIaQ0c/tfmg-1.0.2e.jar"
+hash-format = "sha512"
+hash = "a45aa22c22ccbe998595862a673a9e52b1be5d096a2f6c28bcc78c8c1e8dd7d521cc34153d7f663561b2cd854ec0196d8ffd534ff48ea330f543087a34779dfb"
+
+[update]
+[update.modrinth]
+mod-id = "USgVjXsk"
+version = "6ZIIaQ0c"

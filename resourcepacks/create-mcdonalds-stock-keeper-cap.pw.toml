@@ -1,0 +1,13 @@
+name = "Create: McDonalds Stock Keeper Cap"
+filename = "Create.McDonaldsStockKeeper.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/VyL7yEPM/versions/IDqCKIhV/Create.McDonaldsStockKeeper.zip"
+hash-format = "sha512"
+hash = "9253bb08df9c40a2069687baa5a2e3df43b40c528e7052b3075974e8a7a435ac524b5a86a0209d72259c02adbe217197e4f25625480dcfb367b123be2c13845d"
+
+[update]
+[update.modrinth]
+mod-id = "VyL7yEPM"
+version = "IDqCKIhV"

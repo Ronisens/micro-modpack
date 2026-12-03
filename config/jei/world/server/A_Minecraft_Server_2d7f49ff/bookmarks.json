@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"sophisticatedbackpacks:diamond_backpack","components":{"sophisticatedcore:number_of_inventory_slots":108,"sophisticatedcore:sort_by":"mod","sophisticatedcore:open_tab_id":3,"sophisticatedcore:storage_uuid":[1216714784,1261846960,-1988299879,-594781774],"sophisticatedcore:number_of_upgrade_slots":5,"sophisticatedcore:render_info_tag":{"upgrades":{},"upgradeItems":[{"count":1,"id":"sophisticatedbackpacks:stack_upgrade_tier_1"},{"count":1,"id":"sophisticatedbackpacks:stack_upgrade_tier_3"},{"count":1,"id":"sophisticatedbackpacks:stack_upgrade_tier_2"},{"components":{"sophisticatedcore:is_playing":0,"sophisticatedcore:disc_slot_active":-1,"minecraft:container":[{"item":{"count":1,"id":"minecraft:music_disc_relic"},"slot":0}],"sophisticatedcore:repeat_mode":"all"},"count":1,"id":"sophisticatedbackpacks:advanced_jukebox_upgrade"},{"count":1,"id":"sophisticatedbackpacks:feeding_upgrade"}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:cogwheel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

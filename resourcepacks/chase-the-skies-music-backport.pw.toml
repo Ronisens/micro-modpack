@@ -1,0 +1,13 @@
+name = "1.21.6 Music Backport"
+filename = "v1.21.6 Music Backport v1.2.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SzJuaBHO/versions/YvucvpJP/v1.21.6%20Music%20Backport%20v1.2.1.zip"
+hash-format = "sha512"
+hash = "aaaf6a7327dd910791344d45d496fafddcad325643da1f86228943460de44304e304cece312d5547dc96e05b0c8e6f5d62ae48a483e2c656b797960e69972ac4"
+
+[update]
+[update.modrinth]
+mod-id = "SzJuaBHO"
+version = "YvucvpJP"

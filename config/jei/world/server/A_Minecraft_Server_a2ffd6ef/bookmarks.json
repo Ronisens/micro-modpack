@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/appliances/netherite_diving_helmet","recipeType":"minecraft:smithing","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/appliances/netherite_diving_boots","recipeType":"minecraft:smithing","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/hose_pulley","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

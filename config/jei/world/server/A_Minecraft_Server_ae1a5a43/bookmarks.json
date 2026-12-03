@@ -1,0 +1,11 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"tfmg:synthetic_string"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"mekanism:qio_importer","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:teleportation_core","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:portable_qio_dashboard","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:qio_dashboard","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:qio_exporter","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:qio_drive_array","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:qio_drive_supermassive","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

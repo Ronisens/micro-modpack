@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:oak_sapling"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/kinetics/steam_whistle","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

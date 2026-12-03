@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"recipe":"create:contraptions_table_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:workshop_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

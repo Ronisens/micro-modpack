@@ -1,0 +1,13 @@
+name = "[UNOFFICIAL] TaCZ 1.21.1 NeoForge Port"
+filename = "tacz-neoforge-1.21.1-1.1.6-hotfix-r7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OypNE65K/versions/XKOMIg4a/tacz-neoforge-1.21.1-1.1.6-hotfix-r7.jar"
+hash-format = "sha512"
+hash = "c9ab1460be48cd6099459f87705f9699be05477156927479902a9925656f68ef150bcf37d165518b179eda43c73e2aab3277d7ca2ad4072f9f1a68f4dc011ac0"
+
+[update]
+[update.modrinth]
+mod-id = "OypNE65K"
+version = "XKOMIg4a"

@@ -1,0 +1,13 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"create:mechanical_drill"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"projecte:dark_matter","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"projecte:aeternalis_fuel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"projecte:mobius_fuel","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"projecte:alchemical_coal","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"sophisticatedbackpacks:gold_backpack","components":{"sophisticatedcore:render_info_tag":{"upgradeItems":[{},{},{}]},"sophisticatedcore:storage_uuid":[-1884726661,863715426,-1986881457,1242747141],"sophisticatedcore:number_of_inventory_slots":81,"sophisticatedcore:number_of_upgrade_slots":3}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:shaft"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"tfmg:crafting/materials/pipe_bomb","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:security_desk","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:network_reader","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

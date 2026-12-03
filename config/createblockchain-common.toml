@@ -1,0 +1,22 @@
+#The base amount of Forge Energy (FE) required to mine one coin. Default value is around 1 coin per min with two max speed alternators.
+# Default: 830000
+# Range: > 1
+baseEnergyPerCoin = 830000
+#How much additional FE is added to the mining cost each time the difficulty increases.
+# Default: 10000
+# Range: > 1
+difficultyBonus = 10000
+#How many coins must be mined globally before the mining cost increases by the difficulty bonus.
+# Default: 110
+# Range: > 1
+difficultyInterval = 110
+#The maximum amount of FE the miner can consume per tick.
+# Default: 4096
+# Range: > 1
+maxEnergyConsumption = 4096
+#The total amount of FE the miner can store internally.
+# Default: 100000
+# Range: > 1
+energyCapacity = 100000
+#The type of coin to generate when mining. Can be SPUR, BEVEL, SPROCKET, COG, CROWN, or SUN.
+coinToGenerate = "SPUR"

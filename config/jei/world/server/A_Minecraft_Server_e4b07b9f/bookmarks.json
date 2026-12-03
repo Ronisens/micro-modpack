@@ -1,0 +1,9 @@
+[
+  {"version":2},
+  {"recipe":"tfmg:crafting/materials/coke_oven","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:crafting/materials/brick_smokestack","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:crafting/materials/casting_basin","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:crafting/materials/blast_furnace_hatch","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:casting/steel","recipeType":"create:casting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:industrial_blasting/steel_from_dust","recipeType":"create:industrial_blasting","bookmarkType":"RECIPE"}
+]

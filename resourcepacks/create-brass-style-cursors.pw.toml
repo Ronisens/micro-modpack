@@ -1,0 +1,13 @@
+name = "Create Brass Cursors"
+filename = "Create brass cursor.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/M1lkKD8r/versions/xEI9fLTj/Create%20brass%20cursor.zip"
+hash-format = "sha512"
+hash = "5aaf3ecb7c9af0c460b00a6af0a5af217aa5293fd9af51cfcfc704ff8bdf1fe8d92760c4e5f7fddce7bbd9faa09f3724fbcbb84d4e96ddcc6e3ed9aebb52cb34"
+
+[update]
+[update.modrinth]
+mod-id = "M1lkKD8r"
+version = "xEI9fLTj"

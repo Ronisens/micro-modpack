@@ -1,0 +1,14 @@
+[
+  {"version":2},
+  {"recipe":"tfmg:crafting/materials/fireproof_chemical_vat","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:sequenced_assembly/unfinished_circuit_board","recipeType":"create:sequenced_assembly","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:vat_machine_recipe/etched_circuit_board","recipeType":"create:chemical_vat","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:deploying/coated_circuit_board","recipeType":"create:deploying","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:crafting/materials/empty_circuit_board","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:vat_machine_recipe/naphtha","recipeType":"create:chemical_vat","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:distillation/crude_oil","recipeType":"create:advanced_distillation","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:vat_machine_recipe/arc_furnace_steel","recipeType":"create:chemical_vat","bookmarkType":"RECIPE"},
+  {"recipe":"tfmg:crafting/materials/flarestack","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:light_gray_dye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:cornflower"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

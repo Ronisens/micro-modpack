@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/appliances/clipboard","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:barrel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,13 @@
+name = "Staaaaaaaaaaaack (Stxck)"
+filename = "staaaaaaaaaaaack-neoforge-1.21.1-1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/myL7fuqp/versions/1nJSkktV/staaaaaaaaaaaack-neoforge-1.21.1-1.7.jar"
+hash-format = "sha512"
+hash = "79cb29b8438b4b0465cd38949af84f530a3c49668e8748a549c1b976e80a23cd337e55e45260c9972a4d1decabdab9f5a86fc596c34a6d6c79122b5e2edbbd98"
+
+[update]
+[update.modrinth]
+mod-id = "myL7fuqp"
+version = "1nJSkktV"

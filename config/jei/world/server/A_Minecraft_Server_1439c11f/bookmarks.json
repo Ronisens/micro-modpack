@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/mechanical_drill","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"farmersdelight:spruce_cabinet","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

@@ -1,0 +1,13 @@
+name = "MC: The Glowing Ores"
+filename = "CreateGlowingOres.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X9D0qBAi/versions/QG7FANe4/CreateGlowingOres.zip"
+hash-format = "sha512"
+hash = "2ade883fe43309630ff50571e4b8155382de00744955210fea39e8189d3944cf8b28fb133803f8baf1731b8c672e4c324244002b757a9099db6b92e658602cad"
+
+[update]
+[update.modrinth]
+mod-id = "X9D0qBAi"
+version = "QG7FANe4"

@@ -1,0 +1,13 @@
+name = "Cursors Extended"
+filename = "minecraft-cursor-neoforge-3.10.0+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/o5fhgLeQ/versions/rFa2bX3V/minecraft-cursor-neoforge-3.10.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "013bb241f409e9068cd75543b6778771c99c0cb2c8595798b84d84e0b67cfca9d84995accb29b6d18513f1c2e737e530de650b8538bcfbd6802fb6c61c2a627a"
+
+[update]
+[update.modrinth]
+mod-id = "o5fhgLeQ"
+version = "rFa2bX3V"

@@ -1,0 +1,7 @@
+[
+  {"version":2},
+  {"recipe":"createaddition:mechanical_crafting/electric_motor","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"},
+  {"recipe":"createchromaticreturn:radiant_glow_saber_recipe","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"},
+  {"recipe":"createchromaticreturn:multiplite_tube_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"createchromaticreturn:radiant_glow_claws_recipe","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"}
+]

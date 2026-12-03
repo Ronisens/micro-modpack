@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"create:light_gray_seat"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"minecraft:gray_concrete_powder","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:light_gray_concrete_powder","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:white_concrete_powder","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:black_concrete_powder","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

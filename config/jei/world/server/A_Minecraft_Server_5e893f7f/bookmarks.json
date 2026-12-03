@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/elevator_pulley","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:feeding_upgrade","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:cut_andesite_bricks"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

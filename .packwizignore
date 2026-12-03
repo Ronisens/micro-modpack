@@ -2,3 +2,5 @@
 README.md
 scripts/
 *.mrpack
+# raw jar served through its .pw.toml (client-only)
+mods/client-only/

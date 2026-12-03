@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/cart_assembler","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:placard"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

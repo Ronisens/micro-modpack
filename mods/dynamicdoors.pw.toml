@@ -1,0 +1,13 @@
+name = "Dynamic Doors"
+filename = "DoubleDoors_1.0.0_NeoForge_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oDb7Vx1y/versions/M3mejVzq/DoubleDoors_1.0.0_NeoForge_1.21.1.jar"
+hash-format = "sha512"
+hash = "b105b21de4604a302932637ee3081e610c62dba2be7766d9e8495ecd5e75d4323ff53545a2823cb61eb478926c9b60013c2399281de4dd4c4be8f59a129bf964"
+
+[update]
+[update.modrinth]
+mod-id = "oDb7Vx1y"
+version = "M3mejVzq"
