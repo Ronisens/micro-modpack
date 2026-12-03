@@ -80,8 +80,19 @@ function New-Button([string]$text) {
     return $b
 }
 
-function Show-Notice([string]$heading, [string]$message, $icon) {
+function Show-Notice([string]$heading, [string]$message, $icon, [int]$autoCloseMs = 0) {
     $d = New-Dialog $message $icon $heading
+    if ($autoCloseMs -gt 0) {
+        # No buttons: closes by itself, or right away with the X.
+        $d.Buttons.Visible = $false
+        $timer = New-Object System.Windows.Forms.Timer
+        $timer.Interval = $autoCloseMs
+        $timer.Add_Tick({ $timer.Stop(); $d.Form.Close() })
+        $d.Form.Add_Shown({ $d.Form.Activate(); $timer.Start() })
+        [void]$d.Form.ShowDialog()
+        $timer.Dispose()
+        return
+    }
     $ok = New-Button 'OK'
     $ok.Add_Click({ $d.Form.Close() })
     $d.Buttons.Controls.Add($ok)
@@ -91,7 +102,7 @@ function Show-Notice([string]$heading, [string]$message, $icon) {
 }
 
 if ($Kind -eq 'cancelled') {
-    Show-Notice 'Launch canceled by user' 'An error message is normal.' ([System.Drawing.SystemIcons]::Information)
+    Show-Notice 'Launch canceled by user' 'An error message is normal.' ([System.Drawing.SystemIcons]::Information) 3000
     exit 0
 }
 if ($Kind -eq 'syncfailed') {
