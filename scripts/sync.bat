@@ -26,7 +26,8 @@ if not defined TS (
   echo [sync] Tailscale not installed - showing the popup
   %POPUP% -Kind tailscale
   if errorlevel 1 (
-    echo [sync] Player cancelled the launch from the Tailscale popup
+    echo [sync] Player canceled the launch from the Tailscale popup
+    %POPUP% -Kind cancelled
     exit /b 1
   )
   call :find_tailscale
@@ -88,8 +89,11 @@ if not exist "packwiz-installer.jar" (
 rem ---- 4) Sync the pack. A failure here stops the launch.
 "%JAVA%" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client "%PACK_URL%"
 if errorlevel 1 (
-  echo [sync] ERROR: modpack sync failed or the player clicked Quit
-  goto :failed
+  rem packwiz always asks Quit / Continue on a failure, so exit 1 here
+  rem means the player chose Quit.
+  echo [sync] Player clicked Quit in packwiz - launch canceled %time%
+  %POPUP% -Kind cancelled
+  exit /b 1
 )
 echo [sync] Done %date% %time%
 exit /b 0

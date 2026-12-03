@@ -1,6 +1,7 @@
 # Micro Modpack popups, shown by sync.bat.
 #   -Kind tailscale   Tailscale isn't installed. Exit 0 = launch, 1 = cancel.
-#   -Kind syncfailed  The launch was cancelled; explains Modrinth's error.
+#   -Kind cancelled   Player clicked Quit in packwiz; explains Modrinth's error.
+#   -Kind syncfailed  Sync broke for another reason (download, Java).
 param([string]$Kind = 'tailscale')
 
 Add-Type -AssemblyName System.Windows.Forms
@@ -9,7 +10,7 @@ Add-Type -AssemblyName System.Drawing
 
 $downloadUrl = 'https://tailscale.com/download/windows'
 
-function New-Dialog([string]$message, $icon) {
+function New-Dialog([string]$message, $icon, [string]$heading = '') {
     $form = New-Object System.Windows.Forms.Form
     $form.Text = 'Micro Modpack'
     $form.FormBorderStyle = 'FixedDialog'
@@ -39,6 +40,23 @@ function New-Dialog([string]$message, $icon) {
     $label.Font = New-Object System.Drawing.Font('Segoe UI', 10)
     $label.Text = $message
 
+    $textBox = $label
+    if ($heading) {
+        $title = New-Object System.Windows.Forms.Label
+        $title.AutoSize = $true
+        $title.Font = New-Object System.Drawing.Font('Segoe UI Semibold', 14)
+        $title.Text = $heading
+        $title.Margin = New-Object System.Windows.Forms.Padding(0, 0, 0, 6)
+        $label.ForeColor = [System.Drawing.SystemColors]::GrayText
+        $label.Font = New-Object System.Drawing.Font('Segoe UI', 9)
+        $textBox = New-Object System.Windows.Forms.FlowLayoutPanel
+        $textBox.FlowDirection = 'TopDown'
+        $textBox.AutoSize = $true
+        $textBox.WrapContents = $false
+        $textBox.Controls.Add($title)
+        $textBox.Controls.Add($label)
+    }
+
     $buttons = New-Object System.Windows.Forms.FlowLayoutPanel
     $buttons.AutoSize = $true
     $buttons.FlowDirection = 'LeftToRight'
@@ -46,7 +64,7 @@ function New-Dialog([string]$message, $icon) {
     $buttons.Margin = New-Object System.Windows.Forms.Padding(0, 16, 0, 0)
 
     $layout.Controls.Add($pic, 0, 0)
-    $layout.Controls.Add($label, 1, 0)
+    $layout.Controls.Add($textBox, 1, 0)
     $layout.Controls.Add($buttons, 0, 1)
     $layout.SetColumnSpan($buttons, 2)
     $form.Controls.Add($layout)
@@ -62,17 +80,23 @@ function New-Button([string]$text) {
     return $b
 }
 
-if ($Kind -eq 'syncfailed') {
-    $d = New-Dialog ("Launch cancelled: the modpack wasn't updated.`r`n`r`n" +
-        "This usually means there's no internet, or you clicked Quit.`r`n`r`n" +
-        "Modrinth will now show an error about a ""pre-launch hook"". That's expected; just close it.") `
-        ([System.Drawing.SystemIcons]::Information)
+function Show-Notice([string]$heading, [string]$message, $icon) {
+    $d = New-Dialog $message $icon $heading
     $ok = New-Button 'OK'
     $ok.Add_Click({ $d.Form.Close() })
     $d.Buttons.Controls.Add($ok)
     $d.Form.AcceptButton = $ok
     $d.Form.Add_Shown({ $d.Form.Activate(); $ok.Focus() })
     [void]$d.Form.ShowDialog()
+}
+
+if ($Kind -eq 'cancelled') {
+    Show-Notice 'Launch canceled by user' 'An error message is normal.' ([System.Drawing.SystemIcons]::Information)
+    exit 0
+}
+if ($Kind -eq 'syncfailed') {
+    Show-Notice 'Launch canceled: the modpack couldn''t update' ("Check your internet and try again. Details are in sync.log in the instance folder.`r`n`r`n" +
+        'An error message is normal.') ([System.Drawing.SystemIcons]::Warning)
     exit 0
 }
 
@@ -96,7 +120,7 @@ $primary.Add_Click({
         $d.Label.Text = "The Tailscale download page is open in your browser.`r`n`r`n" +
             "1. Install Tailscale and sign in.`r`n" +
             "2. Come back here and click Launch game.`r`n`r`n" +
-            "The game won't start until you choose. (Cancel launch makes Modrinth show a ""pre-launch hook"" error; that's normal.)"
+            "The game won't start until you choose."
         $primary.Text = 'Launch game'
         $secondary.Text = 'Cancel launch'
         $primary.Focus()
