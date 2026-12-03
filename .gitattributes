@@ -1,0 +1,2 @@
+# Keep files byte-for-byte identical so packwiz hashes match on every machine
+* -text

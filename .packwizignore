@@ -1,0 +1,4 @@
+# Files in the repo that should NOT be sent to the server or clients
+README.md
+scripts/
+*.mrpack
