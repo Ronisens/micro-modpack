@@ -3,6 +3,17 @@
 Everything here runs on the Micro. Nothing secret is in the repo: the
 Discord webhook URL goes in `server/.env`, which git ignores.
 
+## 0. Before the Micro arrives (on your PC)
+Everything in Discord can be set up now (step 4 below), and the `.env` can
+be filled in ahead of time:
+1. Copy `.env.example` to a private folder on your PC (not inside the repo
+   or anything synced to GitHub), rename it to `.env`, and fill it in.
+2. Check it: `powershell -ExecutionPolicy Bypass -File test-discord.ps1 -EnvFile "C:\path\to\.env"`
+   It posts a test message to each webhook and to the console channel, and
+   checks the bot token, Message Content Intent, channel and user IDs.
+3. On setup day, copy it over:
+   `scp "C:\path\to\.env" USER@MICRO:/opt/micro-modpack/server/.env`
+
 ## 1. Install Docker, git and Tailscale
 ```
 sudo apt update && sudo apt install -y git curl
@@ -18,7 +29,7 @@ Don't tag the Micro in Tailscale: tagged machines can't be shared.
 sudo git clone https://github.com/Ronisens/micro-modpack /opt/micro-modpack
 sudo chown -R $USER: /opt/micro-modpack
 cd /opt/micro-modpack/server
-cp .env.example .env && nano .env   # fill in everything (see step 4)
+cp .env.example .env && nano .env   # or copy the .env you made in step 0
 ```
 
 ## 3. Start the server
