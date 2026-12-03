@@ -2,3 +2,4 @@
 server/.env
 server/data/
 server/.mc-status.state
+__pycache__/
