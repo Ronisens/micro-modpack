@@ -2,6 +2,8 @@
 # Start:   docker compose up -d        Logs:    docker compose logs -f mc
 # Restart (picks up pack changes):            docker compose restart mc
 # Console: docker exec -it mc rcon-cli   (type commands without the slash)
+#          or the Discord console channel (console-bot below)
+# Needs server/.env (copy .env.example): RCON password, Discord bot settings.
 
 services:
   mc:
@@ -27,6 +29,8 @@ services:
       TZ: "America/Puerto_Rico"
       MOTD: "Micro Modpack"
       MAX_PLAYERS: "20"
+      # Shared with console-bot; set it in .env. Compose stops if it's missing.
+      RCON_PASSWORD: "${RCON_PASSWORD:?Set RCON_PASSWORD in server/.env}"
       # Optional, decide later:
       # ENABLE_WHITELIST: "true"
       # WHITELIST: "Name1,Name2"
@@ -34,3 +38,15 @@ services:
       # SIMULATION_DISTANCE: "8"
     volumes:
       - ./data:/data     # world, server.properties, logs, mods - all on the NVMe
+
+  # Discord channel -> server console. Only CONSOLE_USER_IDS can use it.
+  console-bot:
+    build: ./bot
+    container_name: mc-console-bot
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      RCON_HOST: mc
+      RCON_PORT: "25575"
+    depends_on:
+      - mc

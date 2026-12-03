@@ -10,6 +10,7 @@ changed: server starting / online / offline, or a player joining or
 leaving. Nothing stays running between checks.
 
 Needs DISCORD_WEBHOOK_URL in server/.env (never commit that file).
+Optional DISCORD_LOG_WEBHOOK_URL sends joins/leaves to a separate channel.
 Standard library only.
 """
 import json
@@ -99,7 +100,9 @@ def post(webhook: str, msgs: list[tuple[str, int]]) -> bool:
 
 
 def main() -> None:
-    webhook = load_env().get("DISCORD_WEBHOOK_URL", "")
+    env = load_env()
+    webhook = env.get("DISCORD_WEBHOOK_URL", "")
+    log_webhook = env.get("DISCORD_LOG_WEBHOOK_URL", "") or webhook
     new = current_status()
     try:
         old = json.loads(STATE_FILE.read_text())
@@ -116,7 +119,15 @@ def main() -> None:
         print("No DISCORD_WEBHOOK_URL in .env; would have posted:\n" + "\n".join(t for t, _ in msgs))
         ok = True
     else:
-        ok = post(webhook, msgs)
+        # Status (online/offline/starting) to the main channel; joins and
+        # leaves to the logs channel when DISCORD_LOG_WEBHOOK_URL is set.
+        status = [m for m in msgs if m[1] != COLORS["players"]]
+        players = [m for m in msgs if m[1] == COLORS["players"]]
+        ok = True
+        if status:
+            ok = post(webhook, status) and ok
+        if players:
+            ok = post(log_webhook, players) and ok
     if ok:  # only remember the new state once Discord has it
         STATE_FILE.write_text(json.dumps(new))
 
