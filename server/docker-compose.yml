@@ -31,11 +31,20 @@ services:
       MAX_PLAYERS: "20"
       # Shared with console-bot; set it in .env. Compose stops if it's missing.
       RCON_PASSWORD: "${RCON_PASSWORD:?Set RCON_PASSWORD in server/.env}"
+      # View distance is a cap: each player gets the lower of this and their own
+      # render distance, so 32 (the max) lets everyone pick. Chunks sent are kept
+      # loaded on the server (not ticking), which costs RAM, plus world gen in new areas.
+      VIEW_DISTANCE: "32"
+      # Simulation distance applies to everyone (players' own setting is ignored).
+      # Machines, farms and mobs only run inside it.
+      SIMULATION_DISTANCE: "8"
+      # TODO test once friends are on: watch `free -h`, `/spark tps` and a
+      # `/spark profiler` run with several players, factories running and someone
+      # exploring. If MSPT stays high, try SIMULATION_DISTANCE 6 first; if RAM gets
+      # tight ("available" under ~2 GB), lower VIEW_DISTANCE (e.g. 20-24).
       # Optional, decide later:
       # ENABLE_WHITELIST: "true"
       # WHITELIST: "Name1,Name2"
-      # VIEW_DISTANCE: "10"
-      # SIMULATION_DISTANCE: "8"
     volumes:
       - ./data:/data     # world, server.properties, logs, mods - all on the NVMe
 
