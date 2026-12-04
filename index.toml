@@ -16,6 +16,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "75c836e05e69c9edf17d310999cf5db938566e32a2e35a7c8a6f7c41ebf098a1"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"

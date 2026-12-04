@@ -101,6 +101,21 @@ if errorlevel 1 (
   %POPUP% -Kind cancelled
   exit /b 1
 )
+rem ---- 5) Post-sync: download scripts/post-sync.bat from the repo and run
+rem      it, so script changes reach every player without a new .mrpack.
+rem      It runs in its own cmd and its result is ignored, so it can never
+rem      stop the launch. If the download fails, this step is skipped.
+set "POSTSYNC_URL=%PACK_URL:pack.toml=scripts/post-sync.bat%"
+if exist "post-sync.bat" del "post-sync.bat"
+curl -fsSL -o post-sync.bat "%POSTSYNC_URL%"
+if errorlevel 1 (
+  echo [sync] Could not download post-sync.bat - skipping it
+  if exist "post-sync.bat" del "post-sync.bat"
+) else (
+  cmd /d /c post-sync.bat
+  echo [sync] post-sync.bat finished
+)
+
 echo [sync] Done %date% %time%
 exit /b 0
 
