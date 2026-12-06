@@ -2,6 +2,7 @@
 #   -Kind tailscale   Tailscale isn't installed. Exit 0 = launch, 1 = cancel.
 #   -Kind cancelled   Player clicked Quit in packwiz; explains Modrinth's error.
 #   -Kind syncfailed  Sync broke for another reason (download, Java).
+#   -Kind tailscalelogin  Tailscale is installed but not signed in. Exit 0 = launch, 1 = cancel.
 param([string]$Kind = 'tailscale')
 
 Add-Type -AssemblyName System.Windows.Forms
@@ -109,6 +110,27 @@ if ($Kind -eq 'syncfailed') {
     Show-Notice 'Launch canceled: the modpack couldn''t update' ("Check your internet and try again. Details are in sync.log in the instance folder.`r`n`r`n" +
         'An error message is normal.') ([System.Drawing.SystemIcons]::Warning)
     exit 0
+}
+
+# --- Tailscale installed but not signed in ---
+if ($Kind -eq 'tailscalelogin') {
+    $script:result = 0   # 0 = launch, 1 = cancel. Closing with X launches.
+    $d = New-Dialog ("You're NOT signed in to Tailscale.`r`nTailscale is NEEDED to connect to the server.`r`n`r`n" +
+        "1. Click the Tailscale icon in the taskbar, bottom right (it may be hidden under the ^ arrow).`r`n" +
+        "2. Choose Log in and sign in in your browser.`r`n" +
+        "3. Come back here and click Launch game.`r`n`r`n" +
+        "The game won't start until you choose.") `
+        ([System.Drawing.SystemIcons]::Warning)
+    $launch = New-Button 'Launch game'
+    $cancel = New-Button 'Cancel launch'
+    $launch.Add_Click({ $script:result = 0; $d.Form.Close() })
+    $cancel.Add_Click({ $script:result = 1; $d.Form.Close() })
+    $d.Buttons.Controls.Add($launch)
+    $d.Buttons.Controls.Add($cancel)
+    $d.Form.AcceptButton = $launch
+    $d.Form.Add_Shown({ $d.Form.Activate(); $launch.Focus() })
+    [void]$d.Form.ShowDialog()
+    exit $script:result
 }
 
 # --- Tailscale missing ---

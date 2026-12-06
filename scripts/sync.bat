@@ -26,7 +26,9 @@ if exist "mods\micro-modpack-hook-check.jar" (
 )
 
 rem ---- 1) Tailscale. Missing: popup (download / continue / cancel).
-rem      Installed but off: tailscale up. Never fails the launch by itself.
+rem      Installed: start the tray app if it isn't open. Not signed in:
+rem      sign-in popup (launch / cancel). Signed in but off: tailscale up,
+rem      giving up after 20 s. Never blocks the launch by itself.
 call :find_tailscale
 if not defined TS (
   echo [sync] Tailscale not installed - showing the popup
@@ -41,12 +43,11 @@ if not defined TS (
 if not defined TS (
   echo [sync] Continuing without Tailscale
 ) else (
-  "%TS%" status >nul 2>nul
+  call :tailscale_connect
   if errorlevel 1 (
-    echo [sync] Tailscale is off - running tailscale up
-    "%TS%" up || echo [sync] tailscale up failed - continuing anyway
-  ) else (
-    echo [sync] Tailscale already connected
+    echo [sync] Player canceled the launch from the sign-in popup
+    %POPUP% -Kind cancelled
+    exit /b 1
   )
 )
 
@@ -124,6 +125,44 @@ rem Explain the launch stop before Modrinth shows its own error.
 echo [sync] Launch cancelled %time%
 %POPUP% -Kind syncfailed
 exit /b 1
+
+:tailscale_connect
+rem Exit 1 only if the player clicked Cancel launch in the sign-in popup.
+call :start_tailscale_app
+"%TS%" status >nul 2>nul
+if not errorlevel 1 (
+  echo [sync] Tailscale already connected
+  exit /b 0
+)
+set "TS_LOGGEDOUT="
+"%TS%" status 2>&1 | findstr /i /c:"Logged out" >nul && set "TS_LOGGEDOUT=1"
+if defined TS_LOGGEDOUT (
+  echo [sync] Tailscale is not signed in - showing the sign-in popup
+  %POPUP% -Kind tailscalelogin
+  if errorlevel 1 exit /b 1
+  echo [sync] Player clicked Launch game in the sign-in popup
+  exit /b 0
+)
+echo [sync] Tailscale is off - running tailscale up (gives up after 20 s)
+"%TS%" up --timeout=20s
+if errorlevel 1 (
+  echo [sync] tailscale up failed or timed out - continuing anyway
+) else (
+  echo [sync] Tailscale connected
+)
+exit /b 0
+
+:start_tailscale_app
+rem Open the Tailscale tray app if it isn't running, so players can see it
+rem (and sign in from it). The redirects keep it from holding sync.log open.
+set "TS_APP=%ProgramFiles%\Tailscale\tailscale-ipn.exe"
+if not exist "%TS_APP%" exit /b 0
+tasklist /fi "imagename eq tailscale-ipn.exe" 2>nul | find /i "tailscale-ipn.exe" >nul
+if errorlevel 1 (
+  echo [sync] Opening the Tailscale app
+  start "" "%TS_APP%" <nul >nul 2>nul
+)
+exit /b 0
 
 :find_tailscale
 set "TS="
