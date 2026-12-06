@@ -3,6 +3,7 @@
 #   -Kind cancelled   Player clicked Quit in packwiz; explains Modrinth's error.
 #   -Kind syncfailed  Sync broke for another reason (download, Java).
 #   -Kind tailscalelogin  Tailscale is installed but not signed in. Exit 0 = launch, 1 = cancel.
+#   -Kind tailscaleservice  Tailscale's Windows service is stopped. Exit 0 = turn it on, 1 = skip.
 param([string]$Kind = 'tailscale')
 
 Add-Type -AssemblyName System.Windows.Forms
@@ -110,6 +111,26 @@ if ($Kind -eq 'syncfailed') {
     Show-Notice 'Launch canceled: the modpack couldn''t update' ("Check your internet and try again. Details are in sync.log in the instance folder.`r`n`r`n" +
         'An error message is normal.') ([System.Drawing.SystemIcons]::Warning)
     exit 0
+}
+
+# --- Tailscale's Windows service is stopped ---
+if ($Kind -eq 'tailscaleservice') {
+    $script:result = 1   # 0 = turn it on, 1 = skip. Closing with X skips.
+    $d = New-Dialog ("Tailscale is turned off on this PC.`r`nTailscale is NEEDED to connect to the server.`r`n`r`n" +
+        "Click Turn on Tailscale, then click Yes when Windows asks for permission. " +
+        "The Windows window will say ""Windows Command Processor"": that's the Micro Modpack turning Tailscale back on.`r`n`r`n" +
+        "It also makes Tailscale start with Windows again, so you shouldn't see this again.") `
+        ([System.Drawing.SystemIcons]::Warning)
+    $on = New-Button 'Turn on Tailscale'
+    $skip = New-Button 'Skip (launch without Tailscale)'
+    $on.Add_Click({ $script:result = 0; $d.Form.Close() })
+    $skip.Add_Click({ $script:result = 1; $d.Form.Close() })
+    $d.Buttons.Controls.Add($on)
+    $d.Buttons.Controls.Add($skip)
+    $d.Form.AcceptButton = $on
+    $d.Form.Add_Shown({ $d.Form.Activate(); $on.Focus() })
+    [void]$d.Form.ShowDialog()
+    exit $script:result
 }
 
 # --- Tailscale installed but not signed in ---

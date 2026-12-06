@@ -26,8 +26,10 @@ if exist "mods\micro-modpack-hook-check.jar" (
 )
 
 rem ---- 1) Tailscale. Missing: popup (download / continue / cancel).
+rem      Service stopped: popup, then one Windows admin prompt to start it
+rem      (and set it to start with Windows again); No = launch without it.
 rem      Not signed in: sign-in popup (launch / cancel). Signed in but off:
-rem      tailscale up, giving up after 20 s. Once connected: unattended mode
+rem      tailscale up, giving up after 15 s. Once connected: unattended mode
 rem      on, so it stays connected without the tray app. Never blocks the
 rem      launch by itself.
 call :find_tailscale
@@ -129,6 +131,7 @@ exit /b 1
 
 :tailscale_connect
 rem Exit 1 only if the player clicked Cancel launch in the sign-in popup.
+call :tailscale_service
 "%TS%" status >nul 2>nul
 if not errorlevel 1 (
   echo [sync] Tailscale already connected
@@ -148,13 +151,15 @@ if defined TS_LOGGEDOUT (
   )
   goto :tailscale_unattended
 )
-echo [sync] Tailscale is off - running tailscale up (gives up after 20 s)
-"%TS%" up --timeout=20s
+echo [sync] Tailscale is off - running tailscale up (gives up after 15 s)
+"%TS%" up --timeout=15s
 if errorlevel 1 (
   echo [sync] tailscale up failed or timed out - continuing anyway
-  exit /b 0
+) else (
+  echo [sync] Tailscale connected
 )
-echo [sync] Tailscale connected
+rem Even after a timeout Tailscale keeps connecting in the background,
+rem so still turn on unattended mode.
 
 :tailscale_unattended
 rem Windows only keeps Tailscale connected while its tray app is open,
@@ -166,6 +171,34 @@ if errorlevel 1 (
 ) else (
   echo [sync] Tailscale unattended mode is on
 )
+exit /b 0
+
+:tailscale_service
+rem The Tailscale Windows service normally starts with Windows. If it was
+rem stopped, starting it needs admin rights: explain with our popup, then
+rem one Windows prompt (it shows "Windows Command Processor"). Also sets
+rem the service back to start with Windows. Never stops the launch.
+sc query Tailscale >nul 2>nul
+if errorlevel 1 exit /b 0
+sc query Tailscale | find "RUNNING" >nul
+if not errorlevel 1 exit /b 0
+echo [sync] The Tailscale service is stopped - asking to turn it on
+%POPUP% -Kind tailscaleservice
+if errorlevel 1 (
+  echo [sync] Player skipped turning on the Tailscale service
+  exit /b 0
+)
+powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "try { Start-Process -FilePath cmd.exe -ArgumentList '/c sc config Tailscale start= auto & sc start Tailscale' -Verb RunAs -WindowStyle Hidden -Wait -ErrorAction Stop; exit 0 } catch { exit 1 }"
+if errorlevel 1 (
+  echo [sync] Windows permission was declined - continuing without Tailscale
+  exit /b 0
+)
+echo [sync] Started the Tailscale service - waiting for it (up to 10 s)
+for /l %%i in (1,1,10) do (
+  "%TS%" status 2>&1 | findstr /i /c:"failed to connect" >nul || exit /b 0
+  ping -n 2 127.0.0.1 >nul
+)
+echo [sync] The Tailscale service is still not answering - continuing anyway
 exit /b 0
 
 :find_tailscale
