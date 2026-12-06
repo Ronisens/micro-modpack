@@ -116,7 +116,7 @@ if ($Kind -eq 'syncfailed') {
 if ($Kind -eq 'tailscalelogin') {
     $script:result = 0   # 0 = launch, 1 = cancel. Closing with X launches.
     $d = New-Dialog ("You're NOT signed in to Tailscale.`r`nTailscale is NEEDED to connect to the server.`r`n`r`n" +
-        "1. Click the Tailscale icon in the taskbar, bottom right (it may be hidden under the ^ arrow).`r`n" +
+        "1. Open Tailscale from the Start menu, or click its icon in the taskbar, bottom right (it may be hidden under the ^ arrow).`r`n" +
         "2. Choose Log in and sign in in your browser.`r`n" +
         "3. Come back here and click Launch game.`r`n`r`n" +
         "The game won't start until you choose.") `

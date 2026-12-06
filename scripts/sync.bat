@@ -26,9 +26,10 @@ if exist "mods\micro-modpack-hook-check.jar" (
 )
 
 rem ---- 1) Tailscale. Missing: popup (download / continue / cancel).
-rem      Installed: start the tray app if it isn't open. Not signed in:
-rem      sign-in popup (launch / cancel). Signed in but off: tailscale up,
-rem      giving up after 20 s. Never blocks the launch by itself.
+rem      Not signed in: sign-in popup (launch / cancel). Signed in but off:
+rem      tailscale up, giving up after 20 s. Once connected: unattended mode
+rem      on, so it stays connected without the tray app. Never blocks the
+rem      launch by itself.
 call :find_tailscale
 if not defined TS (
   echo [sync] Tailscale not installed - showing the popup
@@ -128,11 +129,10 @@ exit /b 1
 
 :tailscale_connect
 rem Exit 1 only if the player clicked Cancel launch in the sign-in popup.
-call :start_tailscale_app
 "%TS%" status >nul 2>nul
 if not errorlevel 1 (
   echo [sync] Tailscale already connected
-  exit /b 0
+  goto :tailscale_unattended
 )
 set "TS_LOGGEDOUT="
 "%TS%" status 2>&1 | findstr /i /c:"Logged out" >nul && set "TS_LOGGEDOUT=1"
@@ -141,26 +141,30 @@ if defined TS_LOGGEDOUT (
   %POPUP% -Kind tailscalelogin
   if errorlevel 1 exit /b 1
   echo [sync] Player clicked Launch game in the sign-in popup
-  exit /b 0
+  "%TS%" status >nul 2>nul
+  if errorlevel 1 (
+    echo [sync] Still not connected to Tailscale - continuing anyway
+    exit /b 0
+  )
+  goto :tailscale_unattended
 )
 echo [sync] Tailscale is off - running tailscale up (gives up after 20 s)
 "%TS%" up --timeout=20s
 if errorlevel 1 (
   echo [sync] tailscale up failed or timed out - continuing anyway
-) else (
-  echo [sync] Tailscale connected
+  exit /b 0
 )
-exit /b 0
+echo [sync] Tailscale connected
 
-:start_tailscale_app
-rem Open the Tailscale tray app if it isn't running, so players can see it
-rem (and sign in from it). The redirects keep it from holding sync.log open.
-set "TS_APP=%ProgramFiles%\Tailscale\tailscale-ipn.exe"
-if not exist "%TS_APP%" exit /b 0
-tasklist /fi "imagename eq tailscale-ipn.exe" 2>nul | find /i "tailscale-ipn.exe" >nul
+:tailscale_unattended
+rem Windows only keeps Tailscale connected while its tray app is open,
+rem unless unattended mode is on. Turn it on every launch (harmless if it
+rem already is), so the background service alone keeps players connected.
+"%TS%" set --unattended=true >nul 2>nul
 if errorlevel 1 (
-  echo [sync] Opening the Tailscale app
-  start "" "%TS_APP%" <nul >nul 2>nul
+  echo [sync] Could not turn on Tailscale unattended mode - continuing anyway
+) else (
+  echo [sync] Tailscale unattended mode is on
 )
 exit /b 0
 
