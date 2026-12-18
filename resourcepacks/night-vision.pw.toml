@@ -1,6 +1,6 @@
 name = "Night Vision"
 filename = "Night Vision v1.13.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/sA6eDnQN/versions/dsnQoQt5/Night%20Vision%20v1.13.zip"

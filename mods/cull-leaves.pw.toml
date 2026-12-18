@@ -1,13 +1,13 @@
 name = "Cull Leaves"
-filename = "cullleaves-neoforge-4.0.1.jar"
+filename = "cullleaves-neoforge-4.1.0+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/GNxdLCoP/versions/W9HrxM8v/cullleaves-neoforge-4.0.1.jar"
+url = "https://cdn.modrinth.com/data/GNxdLCoP/versions/5mQ5ww6I/cullleaves-neoforge-4.1.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "5bbe92772ffc697055a68bf1221f9e5e2072b0b72870966d3bff58c2ec4bfa2e7434adc6a348332bf26bed84562e962a2e6b78a036d45ffb19811a9640a4082c"
+hash = "7a4334f6a174caf2ebfd07a6b464d6aff94f1c603e09fac5a84373c96bd99d4ba31915d9a7d2d2c8489b69dd6f786a62fe076c6c55813ff6d068e7941bd753d7"
 
 [update]
 [update.modrinth]
 mod-id = "GNxdLCoP"
-version = "W9HrxM8v"
+version = "5mQ5ww6I"

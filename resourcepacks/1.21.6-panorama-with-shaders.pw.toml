@@ -1,6 +1,6 @@
 name = "1.21.6 Panorama with Shaders"
 filename = "1.21.6 PwS [1.21.x].zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/YMkHXwcC/versions/x21IoEN0/1.21.6%20PwS%20%5B1.21.x%5D.zip"

@@ -1,0 +1,6 @@
+#Whether spears have a charge attack
+spear_charge_attacks = true
+#Whether spears have a stabbing animation
+spear_stabbing_animation = true
+#Whether tridents attack like spears
+tridents_use_spear_attack_animation = true

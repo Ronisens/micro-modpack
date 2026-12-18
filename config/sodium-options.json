@@ -1,16 +1,16 @@
 {
   "quality": {
-    "weather_quality": "FAST",
-    "leaves_quality": "FANCY",
-    "enable_vignette": false
+    "weather_quality": "DEFAULT",
+    "leaves_quality": "DEFAULT",
+    "enable_vignette": true
   },
   "advanced": {
     "enable_memory_tracing": false,
     "use_advanced_staging_buffers": true,
-    "cpu_render_ahead_limit": 3
+    "cpu_render_ahead_limit": 4
   },
   "performance": {
-    "chunk_builder_threads": 7,
+    "chunk_builder_threads": 8,
     "always_defer_chunk_updates_v2": true,
     "animate_only_visible_textures": true,
     "use_entity_culling": true,
@@ -19,8 +19,8 @@
     "use_no_error_g_l_context": true
   },
   "notifications": {
-    "has_cleared_donation_button": false,
-    "has_seen_donation_prompt": false
+    "has_cleared_donation_button": true,
+    "has_seen_donation_prompt": true
   },
   "debug": {
     "terrain_sorting_enabled": true

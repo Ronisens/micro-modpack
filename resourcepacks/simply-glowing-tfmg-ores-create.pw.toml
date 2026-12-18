@@ -1,6 +1,6 @@
 name = "Simply Glowing TFMG ores [Create]"
 filename = "Simply glowing TFMG ores [Create].zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/Xy1oICWV/versions/WwXAxyzu/Simply%20glowing%20TFMG%20ores%20%5BCreate%5D.zip"

@@ -73,7 +73,7 @@
 	#Maximum length in blocks of chain conveyor connections.
 	# Default: 32
 	# Range: > 5
-	maxChainConveyorLength = 32
+	maxChainConveyorLength = 64
 	#.
 	#Maximum amount of connections each chain conveyor can have.
 	# Default: 4
@@ -89,7 +89,7 @@
 	#Maximum allowed rotation speed for any Kinetic Block.
 	# Default: 256
 	# Range: > 64
-	maxRotationSpeed = 65538
+	maxRotationSpeed = 256
 	#.
 	#Select what mobs should ignore Deployers when attacked by them.
 	#Allowed Values: ALL, CREEPERS, NONE
@@ -227,6 +227,9 @@
 		#Whether the players hitbox should be expanded to the size of the contraption hitbox.
 		#[Technical]
 		syncPlayerPickupHitboxWithContraptionHitbox = false
+		#.
+		#Whether to prevent block dropping when contraption is placed inside in-world blocks.
+		noDropWhenContraptionReplaceBlocks = false
 
 	#.
 	#Configure speed/capacity levels for requirements and indicators.
@@ -358,7 +361,7 @@
 	#The maximum distance a mechanical pump can push or pull liquids on either side.
 	# Default: 16
 	# Range: > 1
-	mechanicalPumpRange = 128
+	mechanicalPumpRange = 64
 	#.
 	#[in Blocks]
 	#The maximum distance a hose pulley can draw fluid blocks from.
@@ -371,7 +374,7 @@
 	#The minimum amount of fluid blocks the hose pulley needs to find before deeming it an infinite source.
 	# Default: 10000
 	# Range: > -1
-	hosePulleyBlockThreshold = 1000
+	hosePulleyBlockThreshold = 10000
 	#.
 	#Whether hose pulleys should continue filling up above-threshold sources.
 	fillInfinite = true
@@ -429,7 +432,7 @@
 	#The amount of packages a chain conveyor can carry at a time.
 	# Default: 20
 	# Range: > 1
-	chainConveyorCapacity = 20
+	chainConveyorCapacity = 50
 	#.
 	#The amount of ticks a brass tunnel waits between distributions.
 	# Default: 10
@@ -564,13 +567,13 @@
 		#The top speed of any assembled Train.
 		# Default: 28.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		trainTopSpeed = 36.0
+		trainTopSpeed = 28.0
 		#.
 		#[in Blocks/Second]
 		#The top speed of Trains during a turn.
 		# Default: 14.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		trainTurningTopSpeed = 24.0
+		trainTurningTopSpeed = 14.0
 		#.
 		#[in Blocks/Second²]
 		#The acceleration of any assembled Train.

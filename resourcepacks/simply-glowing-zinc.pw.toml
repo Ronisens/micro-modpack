@@ -1,6 +1,6 @@
 name = "Simply Glowing Zinc [Create]"
 filename = "Simply Glowing Zinc [Create].zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/HMu5tLuQ/versions/lG9ooQW5/Simply%20Glowing%20Zinc%20%5BCreate%5D.zip"

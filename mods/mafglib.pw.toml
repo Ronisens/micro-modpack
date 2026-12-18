@@ -1,0 +1,13 @@
+name = "MaFgLib"
+filename = "mafglib-0.4.2+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SKI34J7B/versions/YcfOKxBv/mafglib-0.4.2%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "43c24f8ebd2f27b3f8be33df224d59baf3c901fcaa7c01ce42e5bcf8891c4cad0a7406e0374f66107474a8b627c55cf81f7805cc15d7da2f8f1bbe052892b856"
+
+[update]
+[update.modrinth]
+mod-id = "SKI34J7B"
+version = "YcfOKxBv"

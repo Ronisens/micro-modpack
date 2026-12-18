@@ -1,6 +1,6 @@
 name = "MC: The Glowing Ores"
 filename = "CreateGlowingOres.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/X9D0qBAi/versions/QG7FANe4/CreateGlowingOres.zip"

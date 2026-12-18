@@ -2,10 +2,16 @@
 #Config options for TFMG's machinery
 [machines]
 	#.
+	#.
+	#Changes the radius fire extinguishers can remove fire in.
+	# Default: 1
+	# Range: > 0
+	fireExtinguisherClearRadius = 1
+	#.
 	#Sets the internal resistance of the electric motor.
-	# Default: 15.0
+	# Default: 30.0
 	# Range: 0.0 ~ 3.4028234663852886E38
-	electricMotorInternalResistance = 100.0
+	electricMotorInternalResistance = 30.0
 	#.
 	#Determines the maximum size of coke ovens.
 	# Default: 5
@@ -36,12 +42,6 @@
 	# Default: 1000
 	# Range: > 1
 	polarizerItemChargingRate = 1000
-	#.
-	#.
-	#Changes the radius fire extinguishers can remove fire in.
-	# Default: 1
-	# Range: > 0
-	fireExtinguisherClearRadius = 1
 
 	#.
 	#Accumulator
@@ -142,4 +142,4 @@
 	depositMaxReserves = 10000
 	#.
 	#Makes deposits bottomless.
-	infiniteDeposits = true
+	infiniteDeposits = false

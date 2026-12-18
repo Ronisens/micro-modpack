@@ -91,6 +91,10 @@
 		#[@cui:RequiresReload:server]
 		enableCustomNamePrinting = true
 		#.
+		#If the printing banner patterns function of Printers should be enabled.
+		#[@cui:RequiresReload:server]
+		enableBannerPatternPrinting = true
+		#.
 		#Whether printing custom names (displayed in italics) should instead print as as item names (displayed in non-italics).
 		printingCustomNameAsItemName = false
 		#.
@@ -126,7 +130,6 @@
 		experienceLanternFluidCapacity = 1000
 		#.
 		#The amount of experience an Experience Lantern can drain from player per 0.5 ticks (mB).
-		#[@cui:RequiresReload:server]
 		# Default: 50
 		# Range: > 1
 		experienceLanternDrainRate = 50
@@ -143,10 +146,6 @@
 		# Default: 0.07500000298023224
 		# Range: 0.0 ~ 0.5
 		experienceLanternPullForceMultiplier = 0.07500000298023224
-		#.
-		#If the printing banner patterns function of Printers should be enabled.
-		#[@cui:RequiresReload:server]
-		enableBannerPatternPrinting = true
 		#.
 		#The amount of liquid a Grindstone Drain can hold (mB).
 		#[@cui:RequiresReload:server]

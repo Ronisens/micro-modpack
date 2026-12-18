@@ -1,13 +1,13 @@
 name = "Micro Modpack"
 author = "Ronisens"
-version = "1.0.0"
+version = "2.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8ab45a8a81cb8b7bfd3699eeec7b422825fbe74ac03f175826b1500cb4374eaa"
+hash = "9d156b0cefdfa06bdc4cf452afecd8dd9f2c146e6c88110826710a1956900ba2"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.200"
+neoforge = "21.1.233"

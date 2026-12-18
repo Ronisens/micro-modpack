@@ -1,6 +1,6 @@
 name = "Create: McDonalds Stock Keeper Cap"
 filename = "Create.McDonaldsStockKeeper.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/VyL7yEPM/versions/IDqCKIhV/Create.McDonaldsStockKeeper.zip"

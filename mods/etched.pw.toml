@@ -1,5 +1,5 @@
 name = "Etched"
-filename = "etched-5.0.0.jar.disabled"
+filename = "etched-5.0.0.jar"
 side = "both"
 
 [download]

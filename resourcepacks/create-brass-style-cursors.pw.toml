@@ -1,6 +1,6 @@
 name = "Create Brass Cursors"
 filename = "Create brass cursor.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/M1lkKD8r/versions/xEI9fLTj/Create%20brass%20cursor.zip"

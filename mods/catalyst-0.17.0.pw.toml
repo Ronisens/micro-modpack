@@ -1,0 +1,8 @@
+name = "Create: Catalyst"
+filename = "catalyst-0.17.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Ronisens/micro-modpack/main/mods/client-only/catalyst-0.17.0.jar"
+hash-format = "sha512"
+hash = "a1c5ee6e13146413769faf69758ea48b1b67e67fcae04fbb93bb883a8404584e3365676f1772389a1436fd05ff9d1db06517fdc067b5939b6f6138f551c6d21a"

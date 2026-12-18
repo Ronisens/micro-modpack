@@ -19,7 +19,7 @@
 	#Slowness multiplier for entities
 	# Default: 1.0
 	# Range: 0.0 ~ 1.7976931348623157E308
-	entitySlownessMultiplier = 0.0
+	entitySlownessMultiplier = 1.0
 	#Maximum stack limit for entities
 	# Default: 10
 	# Range: > 1
@@ -35,7 +35,7 @@
 	#Larger Entities slow down the player more
 	heavyEntities = true
 	#Allow babies to be carried even when adult mob is blacklisted (or not whitelisted)
-	allowBabies = true
+	allowBabies = false
 	#Use Whitelist instead of Blacklist for Blocks
 	useWhitelistBlocks = false
 	#Use Whitelist instead of Blacklist for Entities
@@ -57,7 +57,7 @@
 	#Whether Players can be picked up. Creative players can't be picked up in Survival Mode
 	pickupPlayers = true
 	#Whether players in Survival Mode can pick up unbreakable blocks. Creative players always can.
-	pickupUnbreakableBlocks = true
+	pickupUnbreakableBlocks = false
 
 [whitelist]
 	#Whitelist. Read about the format here: https://github.com/Tschipp/CarryOn/wiki/Black---and-Whitelist-Config

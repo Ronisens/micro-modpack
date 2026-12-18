@@ -1,13 +1,13 @@
 name = "Essential Mod"
-filename = "Essential_1-3-9_neoforge_1-21-1.jar"
+filename = "Essential_1-3-10-1_neoforge_1-21-1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/mpTbhsOc/Essential_1-3-9_neoforge_1-21-1.jar"
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/WAT9HUNv/Essential_1-3-10-1_neoforge_1-21-1.jar"
 hash-format = "sha512"
-hash = "1a93496a0f9b4106cfbe3c81ca8cae28efab6d7116246c2aad29e2e833042b1aea87d272914145e16044c65c628f68cab5e5b70f65af201492bc1bdc85898e20"
+hash = "55ee0be339c28c8957c0c3232237911ee6646ee695e9f021f7d29330643bce3dee641b6216c594061da5a2908b4dd116fe12c641d7bbf837cdf1f662314637c3"
 
 [update]
 [update.modrinth]
 mod-id = "k2ZPuTBm"
-version = "mpTbhsOc"
+version = "WAT9HUNv"

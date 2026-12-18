@@ -4,5 +4,8 @@
 	"senderDetection": "UUID_AND_HEURISTIC",
 	"smartHeuristics": true,
 	"handleSystemMessages": true,
-	"nameAliases": { }
+	"drawShadow": true,
+	"nameAliases": {
+		"<JorkMasterKirk>": "online"
+	}
 }

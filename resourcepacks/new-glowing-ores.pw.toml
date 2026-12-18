@@ -1,6 +1,6 @@
 name = "New Glowing Ores"
 filename = "NewGlowingOres-§6[Border]§r.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/oL18adaQ/versions/BG46xXmQ/NewGlowingOres-%C2%A76%5BBorder%5D%C2%A7r.zip"

@@ -9,4 +9,4 @@ Managed with [packwiz](https://packwiz.infra.link/); the server and every client
 3. Connect over Tailscale.
 
 ## Status
-NeoForge 21.1.200 for Minecraft 1.21.1. 204 mods and resource packs from Modrinth plus 11 jars that aren't on Modrinth, and the configs. Shaders aren't included; add your own.
+NeoForge 21.1.233 for Minecraft 1.21.1, based on Mechanical Mayhem Season 4 (4.5) plus performance mods (AllTheLeaks, Create: Tick Control, Create: Catalyst, Arcadia Patch Create, ServerCore, Spark, Async). 136 mods and resource packs from Modrinth (some kept turned off as .disabled), plus jars that aren't on Modrinth, and the configs. Shaders aren't included; add your own.

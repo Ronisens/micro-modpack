@@ -20,7 +20,7 @@ services:
       EULA: "TRUE"
       TYPE: NEOFORGE
       VERSION: "1.21.1"
-      NEOFORGE_VERSION: "21.1.200"     # keep in step with pack.toml
+      NEOFORGE_VERSION: "21.1.233"     # keep in step with pack.toml
       # Pulls the server side of the pack (skips client-only mods) on every start.
       PACKWIZ_URL: "https://raw.githubusercontent.com/Ronisens/micro-modpack/main/pack.toml"
       # 12G with 16 GB of RAM in the Micro. Use about 5G if it ever runs on 8 GB.

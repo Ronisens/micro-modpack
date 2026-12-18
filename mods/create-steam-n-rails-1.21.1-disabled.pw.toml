@@ -1,0 +1,13 @@
+name = "Steam 'n' Rails Neoforge"
+filename = "railways-0.1.0-rc+neoforge-mc1.21.1.jar.disabled"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L3Jv0QZI/versions/wnMmj63N/railways-0.1.0-rc%2Bneoforge-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "82202f6e9ca567f4a6301c32d378e88453ce4b6c4c87c7d5355e259e97dba409e2da4e208efa462c3993153eefa5d7969ab355d42dcd138a6d198d0fd993375e"
+
+[update]
+[update.modrinth]
+mod-id = "L3Jv0QZI"
+version = "wnMmj63N"

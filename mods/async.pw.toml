@@ -1,13 +1,13 @@
 name = "Async"
-filename = "async-neoforge-0.1.7+alpha.7-1.21.1.jar"
+filename = "async-neoforge-0.1.8+alpha.1-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vEC2jm6I/versions/hX43jh1w/async-neoforge-0.1.7%2Balpha.7-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/vEC2jm6I/versions/jwAM414H/async-neoforge-0.1.8%2Balpha.1-1.21.1.jar"
 hash-format = "sha512"
-hash = "fa05c2541b62e7490271b4c6af3ac97d7038a97159a7e5e778fe4a94f64de17e6210c615880fa329fec26d4b9b07904dfaf9fec482910dfec0dea645470ce9c2"
+hash = "bdbb01f56ec16255f3999180f63e9b84deb54f53977251f436f70a811aca983e437a97ff3bdfe9315c01077958a986da0f98088363d107c7e48a6ee0893dad4c"
 
 [update]
 [update.modrinth]
 mod-id = "vEC2jm6I"
-version = "hX43jh1w"
+version = "jwAM414H"

@@ -18,11 +18,11 @@
 	#Play sounds for active machines.
 	enableMachine = true
 
-#Settings for adjusting how Mekanism render's certain blocks and how many particles Mekanism adds.
+#Settings for adjusting how Mekanism renders certain blocks and how many particles Mekanism adds.
 [rendering]
 	#The color of energy when displayed as the durability bar on items.
 	energyColor = 3997338
-	#Range at which Block Entity Renderer's added by Mekanism can render at, for example the contents of multiblocks. Vanilla defaults the rendering range for BERs to 64 for most blocks (for example chests), but uses a range of 256 for blocks like beacons and end gateways. Lowering this will likely increase your performance, at the cost of multiblock contents and wind generators 'popping' in
+	#Range at which Block Entity Renderers added by Mekanism can render at, for example the contents of multiblocks. Vanilla defaults the rendering range for BERs to 64 for most blocks (for example chests), but uses a range of 256 for blocks like beacons and end gateways. Lowering this will likely increase your performance, at the cost of multiblock contents and wind generators 'popping' in
 	# Default: 256
 	# Range: 1 ~ 1024
 	berRange = 256
@@ -78,6 +78,10 @@
 	jitter = 6.0
 	#Display a fancy compass when the MekaSuit Helmet is worn.
 	mekaSuitHelmetCompass = true
+	#Shift the HUD elements when sound subtitles are being displayed to avoid overlap
+	avoidSoundSubtitleOverlap = true
+	#Enables rendering an energy bar above the armor bar that displays the total energy of the currently equipped MekaSuit.
+	renderMekaSuitEnergyBar = true
 
 #Settings for configuring Mekanism's QIO
 [qio]
@@ -94,9 +98,9 @@
 	#Number of slots to view vertically on a QIO Dashboard.
 	# Default: 4
 	# Range: 2 ~ 48
-	slotsTall = 8
+	slotsTall = 4
 	#Determines whether the search bar is automatically focused when a QIO Dashboard is opened.
-	autoFocusSearchBar = false
+	autoFocusSearchBar = true
 	#Determines if items in a QIO crafting window should be moved to the player's inventory or the frequency first when replacing the items in the crafting grid using a recipe viewer.
 	rejectsToInventory = false
 
@@ -113,16 +117,16 @@
 	#The last position the Confirmation window was in when it was closed.
 	[window.confirmation]
 		#The x component of this window's last position.
-		x = 18
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 90
+		y = 2147483647
 
 	#The last position the Crafting window was in when it was closed, and whether it was pinned.
 	[window.crafting0]
 		#The x component of this window's last position.
-		x = 38
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 90
+		y = 2147483647
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
@@ -147,16 +151,16 @@
 	#The last position the Mekasuit Helmet window was in when it was closed.
 	[window.mekasuit_helmet]
 		#The x component of this window's last position.
-		x = 63
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 23
+		y = 2147483647
 
 	#The last position the Rename window was in when it was closed.
 	[window.rename]
 		#The x component of this window's last position.
-		x = 27
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 16
+		y = 2147483647
 
 	#The last position the Skin Select window was in when it was closed.
 	[window.skin_select]
@@ -168,26 +172,26 @@
 	#The last position the Side Config window was in when it was closed, and whether it was pinned.
 	[window.side_config]
 		#The x component of this window's last position.
-		x = 11
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 17
+		y = 2147483647
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
 	#The last position the Transporter Config window was in when it was closed, and whether it was pinned.
 	[window.transporter_config]
 		#The x component of this window's last position.
-		x = 9
+		x = 2147483647
 		#The y component of this window's last position.
-		y = 17
+		y = 2147483647
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
 	#The last position the Upgrade window was in when it was closed, and whether it was pinned.
 	[window.upgrade]
 		#The x component of this window's last position.
-		x = -16
+		x = 2147483647
 		#The y component of this window's last position.
-		y = -19
+		y = 2147483647
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false

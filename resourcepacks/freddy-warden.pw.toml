@@ -1,6 +1,6 @@
-name = "Freddy Fazbear | Warden Replacement"
+name = "Freddy Fazbear / Warden Replacement"
 filename = "FreddyWarden.zip"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/cTIoyyHO/versions/PK3FccsR/FreddyWarden.zip"

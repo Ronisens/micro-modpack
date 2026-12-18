@@ -2,14 +2,14 @@
 	brassJetpackMaxHeight = 28.0
 	andesiteJetpackMaxHeight = 18.0
 	copperJetpackMaxHeight = 18.0
-	netheriteJetpackMaxHeight = 1.0E25
-	enableAboveCloudEnchant = true
+	netheriteJetpackMaxHeight = 28.0
+	enableAboveCloudEnchant = false
 
 ["Jetpack/Grapplin Speed"]
-	brassJetpackSpeed = 80.0
-	andesiteJetpackSpeed = 60.0
-	copperJetpackSpeed = 20.0
-	netheriteJetpackSpeed = 100.0
+	brassJetpackSpeed = 0.06
+	andesiteJetpackSpeed = 0.08
+	copperJetpackSpeed = 0.02
+	netheriteJetpackSpeed = 0.08
 	grapplinWhiskSpeed = 0.2
 
 ["Fuel/Water Capacity"]
@@ -23,6 +23,7 @@
 	enableImpactEnchant = true
 	enableGravityGunEnchant = true
 	enableHellfireEnchant = true
+	enableChunkEaterEnchant = true
 
 ["Drone Module"]
 	enableDrillDroneModule = true
