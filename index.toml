@@ -1541,10 +1541,6 @@ hash = "705c7b9e142413dfa74afc7ee53ddcfff84169b053bbfc63e71eddeab87faff0"
 metafile = true
 
 [[files]]
-file = "resourcepacks/muslim 1.21.5.zip"
-hash = "1c9acd3fef734e1ca3dcf2b7548a935428feabd4bbd6ed90a203a0317fa0ac8d"
-
-[[files]]
 file = "resourcepacks/new-glowing-ores.pw.toml"
 hash = "e2142f381a0d138f293047714ab15355dea2a1218836227b29a79f7f00b02ec6"
 metafile = true
