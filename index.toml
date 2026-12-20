@@ -411,7 +411,7 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "cbb187697a069c8db6ffd451110ccdfd37e42064291402f56adcec816ac6462b"
+hash = "11f66b10eb37d8c3e2e23d04b59e9c1b2ebc78245c3ad7e632b6a7bb6b6ec1ea"
 
 [[files]]
 file = "config/molten_vents-common.toml"
