@@ -53,6 +53,10 @@ def current_status() -> dict:
     if code != 0 or running != "true":
         return {"state": "offline", "players": [], "max": 0}
     code, out = run("docker", "exec", CONTAINER, "rcon-cli", "list")
+    # rcon-cli adds terminal color codes (e.g. a trailing "\x1b[0m"), and the
+    # server may send Minecraft "§" codes; strip both so they aren't read as
+    # player names.
+    out = re.sub(r"\x1b\[[0-9;]*m|§.", "", out)
     # "There are 2 of a max of 20 players online: Alex, Steve"
     m = re.search(r"There are (\d+) of a max of (\d+) players online:?\s*(.*)", out)
     if code != 0 or not m:
