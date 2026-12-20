@@ -971,7 +971,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "30a1cd05e50935756ef9a1aaf7c032242354587c9032fa69e7cb190ff38eff7b"
+hash = "e7c3b17b228879438c0764720ce082898192468124458b76d1a6519ea54fd30b"
 metafile = true
 
 [[files]]
@@ -1176,7 +1176,7 @@ metafile = true
 
 [[files]]
 file = "mods/fog.pw.toml"
-hash = "ce8b4c6596fac67fd0d8ba6193a4a868699d9447c7eefb5a830ec23d211a04e6"
+hash = "3a90f022d0ac776053cfb3a74de2f5df7b1a1388c1fb223ea7396a052843989f"
 metafile = true
 
 [[files]]
