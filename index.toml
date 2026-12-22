@@ -880,8 +880,8 @@ hash = "9369292bea18bb65ba56285a1da5929527b76deb11347ad062b9d82ac1a3b7e0"
 metafile = true
 
 [[files]]
-file = "mods/async.pw.toml"
-hash = "b7e0bf81cd96ca0ef1f8fdfb0fb10580990b4b9a6bbcb5664e2cea5371f3661d"
+file = "mods/async-disabled.pw.toml"
+hash = "485cfc0e3a6b71463d9f587ccfeb6a0bba25a4172d037251eee5059591c15c66"
 metafile = true
 
 [[files]]
