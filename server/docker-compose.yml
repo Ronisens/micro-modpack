@@ -10,6 +10,10 @@ services:
     image: itzg/minecraft-server:java21
     container_name: mc
     restart: unless-stopped
+    # Docker kills the container 10 s after "stop" by default. Distant Horizons
+    # alone takes ~10 s to close, so the world save never ran (exit 137 on
+    # 2026-12-22). Give the shutdown room; STOP_DURATION is the runner's own wait.
+    stop_grace_period: 3m
     tty: true
     stdin_open: true
     ports:
@@ -18,6 +22,7 @@ services:
       # RCON (25575) stays inside Docker on purpose: only scripts on the Micro use it.
     environment:
       EULA: "TRUE"
+      STOP_DURATION: "170"
       TYPE: NEOFORGE
       VERSION: "1.21.1"
       NEOFORGE_VERSION: "21.1.233"     # keep in step with pack.toml
