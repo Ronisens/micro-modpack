@@ -16,9 +16,13 @@ services:
     stop_grace_period: 3m
     tty: true
     stdin_open: true
+    # Bound to the Micro's Tailscale IP only: friends join through Tailscale
+    # (micro 100.116.159.59, share the machine with them), not from the LAN or the
+    # internet, even if the router ever forwards the port. Needs the IP to exist
+    # when Docker starts: see net.ipv4.ip_nonlocal_bind in README.md.
     ports:
-      - "25565:25565"        # Minecraft
-      - "24454:24454/udp"    # Simple Voice Chat
+      - "100.116.159.59:25565:25565"        # Minecraft
+      - "100.116.159.59:24454:24454/udp"    # Simple Voice Chat
       # RCON (25575) stays inside Docker on purpose: only scripts on the Micro use it.
     environment:
       EULA: "TRUE"
@@ -47,9 +51,9 @@ services:
       # `/spark profiler` run with several players, factories running and someone
       # exploring. If MSPT stays high, try SIMULATION_DISTANCE 6 first; if RAM gets
       # tight ("available" under ~2 GB), lower VIEW_DISTANCE (e.g. 20-24).
-      # Optional, decide later:
-      # ENABLE_WHITELIST: "true"
-      # WHITELIST: "Name1,Name2"
+      # No whitelist: Tailscale decides who can reach the server. Keep bad actors
+      # out with the ban list instead (rcon-cli "ban <name>").
+      ENABLE_WHITELIST: "false"
     volumes:
       - ./data:/data     # world, server.properties, logs, mods - all on the NVMe
 

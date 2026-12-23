@@ -24,6 +24,15 @@ sudo tailscale up                 # sign in with the hampterlegod@gmail.com tail
 ```
 Don't tag the Micro in Tailscale: tagged machines can't be shared.
 
+The compose file binds the game ports to the Micro's Tailscale IP
+(100.116.159.59). Let Docker bind it even before Tailscale is up at boot:
+```
+echo 'net.ipv4.ip_nonlocal_bind = 1' | sudo tee /etc/sysctl.d/90-nonlocal-bind.conf
+sudo sysctl --system
+```
+If the Micro is ever re-added to Tailscale and gets a new IP, change it in
+docker-compose.yml (`tailscale ip -4`).
+
 ## 2. Get the files
 ```
 sudo git clone https://github.com/Ronisens/micro-modpack /opt/micro-modpack
@@ -78,3 +87,7 @@ again right away, which also pulls the latest pack from GitHub.
 Tailscale admin console > Machines > the Micro > Share > invite each friend.
 The tailnet policy only lets shared friends reach TCP 25565 (Minecraft) and
 UDP 24454 (Simple Voice Chat). Friends connect to the Micro's Tailscale name.
+
+There's no whitelist: anyone the Micro is shared with can join, and nobody
+else can reach the ports. To keep someone out, `ban <name>` in the console
+(and unshare the Micro in Tailscale). Don't forward 25565 on the router.
