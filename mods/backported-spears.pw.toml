@@ -1,5 +1,5 @@
 name = "Backported Spears"
-filename = "spear-backport-neoforge-1.5.0-1.21.1.jar.disabled"
+filename = "spear-backport-neoforge-1.5.0-1.21.1.jar"
 side = "both"
 
 [download]

@@ -890,8 +890,8 @@ hash = "61854b1ff0419be14d2a4fa1b70b382633e529a95b338c59fbd3f5c47ded96be"
 metafile = true
 
 [[files]]
-file = "mods/backported-spears-disabled.pw.toml"
-hash = "0cd704d391bac90137a9c2eff9fa5980fb1f7340122d7cfcdc8d85e69933dbdf"
+file = "mods/backported-spears.pw.toml"
+hash = "347db3b03249cb20749adfddf5f5c3dc83de21f32418bf705975385060b99e58"
 metafile = true
 
 [[files]]
