@@ -891,7 +891,7 @@ metafile = true
 
 [[files]]
 file = "mods/backported-spears.pw.toml"
-hash = "347db3b03249cb20749adfddf5f5c3dc83de21f32418bf705975385060b99e58"
+hash = "b0865586456ceb8112763fa462dbcaac8ed98ab77196e000ea02c84931e5abf7"
 metafile = true
 
 [[files]]

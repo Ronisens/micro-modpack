@@ -1,13 +1,13 @@
 name = "Backported Spears"
-filename = "spear-backport-neoforge-1.5.0-1.21.1.jar"
+filename = "spear-backport-neoforge-1.8.2-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rVUtrHuM/versions/oEM1kzCE/spear-backport-neoforge-1.5.0-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/rVUtrHuM/versions/2b3BMK4E/spear-backport-neoforge-1.8.2-1.21.1.jar"
 hash-format = "sha512"
-hash = "a356d852d9a875970bf7afc32c46ff8758c7acad3033e695ee84da3f6a8f25aec515228cc4aa96474d8d5c3bbc52e08cf8b4ae18500f3424de41eaebd8eaf44a"
+hash = "ace9fc6512ae27354b3fb596108617f3e74a668eae5fade235cb800462d2e90d6ee947c45ae16f5ea8f381fa1484050871d49e01eaf42d7851c73dd750f7f4ba"
 
 [update]
 [update.modrinth]
 mod-id = "rVUtrHuM"
-version = "oEM1kzCE"
+version = "2b3BMK4E"
