@@ -1625,3 +1625,123 @@ metafile = true
 file = "servers.dat"
 hash = "688b3c2b590f0f3eed5e9af3cb8072c950db4bf8672649b38364a514a0f59377"
 preserve = true
+
+[[files]]
+file = "shaderpacks/BSLClassic_v10.0.zip.txt"
+hash = "1ae429ab0f923b9ba7fa9a1c89b4adaed33cb5692143895c6ef77ebbd15a93b4"
+preserve = true
+
+[[files]]
+file = "shaderpacks/BSL_v8.4.02.2.zip.txt"
+hash = "31013493f48b85b4a6e8154f0e1ac3f188372daf8f9ddfe99a33c8ec0ae5cdc3"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.5.1.zip.txt"
+hash = "b7dd7a36e137f88c9f2a110b5a4678723481f0c9911dabe8a5cbb8eee2a7ee2c"
+preserve = true
+
+[[files]]
+file = "shaderpacks/Kappa_v5.3.zip.txt"
+hash = "89207ed1b95271b26f9518f3388c4a8443985ff5be147c151be4d9b02f6a7667"
+preserve = true
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "39fb167ebfa9d8de02150c261c3f14f775083f8ad2ad4b7225308bc81d6d18e2"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders-classic.pw.toml"
+hash = "12f0f4fb508a6a178b3a725503d0802978b4bebdf678bccc5f81a5655a0db4c4"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "cfb57ffe639b04b5aee53ca280aad97e5c94395059a049a47b24af0660776904"
+metafile = true
+
+[[files]]
+file = "shaderpacks/clarityshader.pw.toml"
+hash = "54dc24e8ef13032754e4a53a8dbada323bbb312d2b15d3f2460dad3f5dbe8f8d"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "3385e33cb8e2cbf402562dcb68669cc2905fec01b4be9fe27a516010c5aaff87"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9025311f42fe8ab581987962c9c6b3ec5a50f5afc803e9d867dc580cb0b66190"
+metafile = true
+
+[[files]]
+file = "shaderpacks/i-like-vanilla.pw.toml"
+hash = "34ce4d81b9e34739bfeff724ce1f7f217a6cf9cb350230808fa498e6e5033e1c"
+metafile = true
+
+[[files]]
+file = "shaderpacks/kappa-shader.pw.toml"
+hash = "a01d824c592eebca3df5b5af6aed07839eb8b544de20a2e4f276cb0622b203c9"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "db3eac9aaadd5d732180a0dd7ae8a322c07386259a971b177f4f2fef50a29c6f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader-2.18.2.zip.txt"
+hash = "eb8f17550a01d3f77394047e621ef406eeec192dcc95e04b9ec68901e49ae235"
+preserve = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+hash = "6c33c49a62784551dcc0d354f2a0ba08650ace5cc14d16d216b8139b9d0c5276"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "c8cf0916fb1562623afbe55df9d8451097fb15e11a09121cdadd714c982a4494"
+metafile = true
+
+[[files]]
+file = "shaderpacks/renderpearl.pw.toml"
+hash = "0b06b6722b1d754cba41b2a6c03416c62e389cb99b9faa8d1b6a113533a13a2e"
+metafile = true
+
+[[files]]
+file = "shaderpacks/rethinking-voxels.pw.toml"
+hash = "499c4f322326004a3fdf592775bd835c684ce3eb802baf7f11d6c40a796cabf9"
+metafile = true
+
+[[files]]
+file = "shaderpacks/simply-upscaled.pw.toml"
+hash = "c1bc528c676ff857e76a5067cd8083460ac022d161c24903a9ce7a2bfe3fbf90"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "16ed8624c29dc4969485db59110445d3ea40192c28ab04e87c16d87220fce097"
+metafile = true
+
+[[files]]
+file = "shaderpacks/somber.pw.toml"
+hash = "84d54de5d1287d70d5f18102f05a3565c8bbd8b2f0b581b3636ede452f4a1dae"
+metafile = true
+
+[[files]]
+file = "shaderpacks/super-duper-vanilla.pw.toml"
+hash = "0c768f542dd2d7422360aa590fb6345864e9382a292550425396629f25bc110e"
+metafile = true
+
+[[files]]
+file = "shaderpacks/superDuperVanilla.zip.txt"
+hash = "9743858e5bd59f5261902dec93cc37bac526b45b3909351cd6a74cb3dbb462d4"
+preserve = true
+
+[[files]]
+file = "shaderpacks/visual-vibrance.pw.toml"
+hash = "821d149bf0e1fd103a668ee7e9891db1f956fc160688b70749b24237d0a3d27d"
+metafile = true

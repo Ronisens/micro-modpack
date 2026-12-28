@@ -1,0 +1,13 @@
+name = "Clarity"
+filename = "FullBright2 V6.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rinvvngy/versions/1Y2BKAYc/FullBright2%20V6.0.zip"
+hash-format = "sha512"
+hash = "3e630423166665d6c676d648af627ca4900f022b07d8763b50c3a2461f040c3a60373804cff56703e6d04e29c4e2baddc75873a2cdeccad63ddff2ad7b174f6a"
+
+[update]
+[update.modrinth]
+mod-id = "rinvvngy"
+version = "1Y2BKAYc"

@@ -1,0 +1,13 @@
+name = "Somber"
+filename = "Somber.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IGWHPfOD/versions/p27O9eEV/Somber.zip"
+hash-format = "sha512"
+hash = "eb78797df86371dd0c5caf86c1e15cc763273ea7cb69f6756c8bdcd143bfc6698a4b2b7e1cb64343b9aac6422ba1e511f848051f361254ba3a2ee058840c2bef"
+
+[update]
+[update.modrinth]
+mod-id = "IGWHPfOD"
+version = "p27O9eEV"

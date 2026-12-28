@@ -1,0 +1,13 @@
+name = "Miniature Shader"
+filename = "miniature-shader-2.18.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UaS8ROxa/versions/NCYmUhOl/miniature-shader-2.18.2.zip"
+hash-format = "sha512"
+hash = "f6ac07c8f008dd5376594d554cf1df6aae660e15d6df9bc61a0af579429ee6c5bf15713cdee11c8ff8549d66032ad8c11dafd76d2fbbca53cc4a850813f92b02"
+
+[update]
+[update.modrinth]
+mod-id = "UaS8ROxa"
+version = "NCYmUhOl"

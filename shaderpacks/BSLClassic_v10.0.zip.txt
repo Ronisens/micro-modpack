@@ -1,0 +1,9 @@
+#Fri Oct 17 18:25:21 BOT 2025
+AO=false
+LIGHT_SHAFT=false
+SHADOW=false
+SHADOW_COLOR=false
+SHADOW_FILTER=false
+TAA=false
+shadowDistance=128.0
+shadowMapResolution=512

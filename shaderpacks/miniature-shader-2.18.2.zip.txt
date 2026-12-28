@@ -1,0 +1,7 @@
+#Sat Oct 11 17:02:35 BOT 2025
+ENABLE_BLOCK_REFLECTIONS=false
+ENABLE_SHADOWS=false
+FLAT_LIGHTING=false
+SHADOW_ENTITY=1
+shadowDistance=384.0
+shadowMapResolution=4096
