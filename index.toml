@@ -1620,3 +1620,8 @@ metafile = true
 file = "resourcepacks/tras-fresh-player.pw.toml"
 hash = "1842144de7d1cab45f4e2a5e28bd87672316b21db24effc1047f0277dd9c0c38"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "688b3c2b590f0f3eed5e9af3cb8072c950db4bf8672649b38364a514a0f59377"
+preserve = true
