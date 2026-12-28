@@ -38,6 +38,15 @@ hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 preserve = true
 
 [[files]]
+file = "config/ad_astra-client.jsonc"
+hash = "ce459db42b101429a6e167de3199b2b19a81ef677548bb9a32dcde44cc63dbf3"
+preserve = true
+
+[[files]]
+file = "config/ad_astra.jsonc"
+hash = "fad4ca69e7da7c29736145c867bbe17eb414cf20cff2bbdd490dd32b78cafb08"
+
+[[files]]
 file = "config/aeronautics-server.toml"
 hash = "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514"
 
@@ -63,7 +72,7 @@ preserve = true
 
 [[files]]
 file = "config/c2me.toml"
-hash = "ce5b11436e3ab0da3f03a83a94d9da5f6973d3409ec8df7b8bfe46987f0cfebe"
+hash = "fc2595484a1d9e4efc5e0fb11034d49d81dd72904d243ce76b3c2c0c6d472d95"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -128,7 +137,7 @@ hash = "687143b4844094f166ff875447d139941970649475924d47ce8982e04ef1cf5d"
 
 [[files]]
 file = "config/create-client.toml"
-hash = "63f0771c2b20a847e7b5d742c961c7ad2f2872300bbdabf48c28b03407c8cf58"
+hash = "1294948463b268551548b987c80e1b1fe63f5974ce1dd7de2a8954fa59d1d7c3"
 preserve = true
 
 [[files]]
@@ -137,11 +146,11 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "a0477767195842e3e063c829dabe71aae052e282d6d822d9bcef368bc537a244"
+hash = "3ae40b929648b529a0375f9ce181e840ee22ec39aa9f8b9ca859f5f5c3929536"
 
 [[files]]
 file = "config/create-stuff-additions.toml"
-hash = "e4a3988ff64923d8e08952951186cc6a67a5a04427766f5322c8e0a67077c5e5"
+hash = "9a255b14d31624b16feb6832da3ad506a320a8ad87520a0c400544bdc50d4eb3"
 
 [[files]]
 file = "config/create_dragons_plus-client.toml"
@@ -183,6 +192,15 @@ file = "config/createaddition-common.toml"
 hash = "0441e89a64a3730006d3dde2e1fe81a25f9af4fcb1fd08c9f956b00e56c50650"
 
 [[files]]
+file = "config/createbigcannons-client.toml"
+hash = "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6"
+preserve = true
+
+[[files]]
+file = "config/createbigcannons-server.toml"
+hash = "f9b43150ae555d8c43f6a65f41a0c3b31dc344eb01c7f6b2608fd0a016294b0c"
+
+[[files]]
 file = "config/createrailwaysnavigator-client.toml"
 hash = "3d427c421a954918192be874fb4c39b373c6c9ec7de24c2a534297e7875acb90"
 preserve = true
@@ -222,6 +240,10 @@ hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
 [[files]]
 file = "config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+
+[[files]]
+file = "config/dndecor-server.toml"
+hash = "c1048c2d0455dbc9510aee18da9ad728cf21ca7307aaea4c3a5490ac90f3bb2d"
 
 [[files]]
 file = "config/dragonlib-common.toml"
@@ -310,6 +332,11 @@ hash = "f20e4eb5dc32cdab0fc9b8bf37b195deda3afb115cf0e4bf1cb91f32572b19a9"
 preserve = true
 
 [[files]]
+file = "config/irisflw-client.toml"
+hash = "d4337f746eae3c32bbb0965992a7db1c3b25b01f104c4a47213a1f1f544f67da"
+preserve = true
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
 preserve = true
@@ -345,7 +372,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "35fdd96e0f1b0818695661895e65cfcb37d30b0e7114d78ba7cfc9c9ba229095"
+hash = "693029b4cb4f7dc8d1a050231e3aac18a21d4ee83397bdc41454ef89ba18d471"
 preserve = true
 
 [[files]]
@@ -375,7 +402,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "ba56d14290a2c7c8d5b710603e29ba51c6b44d8a215058227ccf753016ef0ac3"
+hash = "c4407dc4cb982ece701fd14019cfb10ec076b29346960c0da1dd6a40b69d72de"
 preserve = true
 
 [[files]]
@@ -552,13 +579,21 @@ file = "config/railways-server.toml"
 hash = "01d1370950239d1a78d2b166652e0ad7dce25d9e89e46565edc3021bec71e206"
 
 [[files]]
+file = "config/resourceful-config-web.json"
+hash = "bf9d5a1ab3c3016db589145d5e2fb1161cc96e579cf16b2e00c1073fd06175f6"
+
+[[files]]
+file = "config/ritchiesprojectilelib-server.toml"
+hash = "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013"
+
+[[files]]
 file = "config/sable-client.toml"
-hash = "0abc8a8f2ce730e440521d4d3d2cb45ec475e9d5a0e01e17e74cfbd63a0bd26b"
+hash = "c3d01c66d3b1de25d79cac53b9554865ce55d264dd60b99d4e16a4101738b118"
 preserve = true
 
 [[files]]
 file = "config/sable-common.toml"
-hash = "ff85fe8e0e93691961200fb4c8e910b44a99c6832a17d2ad564ed39ec3073713"
+hash = "2a6e4c1541f83960f510849cc4fdc31e763275aad379318974d4dc46abb2629d"
 
 [[files]]
 file = "config/scholar-client.toml"
@@ -589,12 +624,12 @@ preserve = true
 
 [[files]]
 file = "config/simulated-client.toml"
-hash = "ae2634e6d32c7fb2e3cfe195f0d5c3a4bd2a1e073890d0abcc982065b41e8219"
+hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 preserve = true
 
 [[files]]
 file = "config/simulated-server.toml"
-hash = "43f69b72502cfeb43e4b8584a1a8955120fcd25b31217ce199525127fd76e587"
+hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -603,7 +638,7 @@ preserve = true
 
 [[files]]
 file = "config/sodium-extra-options.json"
-hash = "8b1892c352d79f3db1cb78e273c9186ec103929b493eddae71d168fcb8ab0e6f"
+hash = "b469321d401a41f2d8d451e7288b217f93377e3e9eaccf29db2fc717f30351b4"
 preserve = true
 
 [[files]]
@@ -618,7 +653,7 @@ preserve = true
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "2e124667caea7aa0e95621c292e7e900bb4fb37d5d3d37857494c585a1ccfe96"
+hash = "a976a67ec7cfaf2d4b778dee9db2a39e95b6433f41da9a82132c54cfe8df8cbb"
 preserve = true
 
 [[files]]
@@ -650,7 +685,7 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "8261b12f521c4ef03556dc61c2328c35cfbee9b70f924d667381df64a366511a"
+hash = "c0601a5b9cc4d3737aebbbef5eb0d89ff8c573572c3fc1648b1e7b366c2bf237"
 preserve = true
 
 [[files]]
@@ -660,7 +695,7 @@ preserve = true
 
 [[files]]
 file = "config/spears-common.toml"
-hash = "ff439799644c4b93cdaaa9390ac3b823085f6d9c5e912243fc88ac539e4d963c"
+hash = "d3a62ed050fc04168cc7e06712efcabf882fef8ceb49c15bc41edc6a04f0c01c"
 
 [[files]]
 file = "config/staaaaaaaaaaaack-client.toml"
@@ -706,12 +741,12 @@ hash = "e6bd2099ec769ce7cd27295d907d00943cea191ee6a6370c5f926d84cb1b4162"
 
 [[files]]
 file = "config/vanillabackport-client.toml"
-hash = "021c02aec7ffcc09d811a218f274f47062eaf77d8ae4ac9ac0897839a88161fa"
+hash = "52908e6b607acb0132818d29fd7c2fcaf02dbc8b743c509400db8f65f1e00eb1"
 preserve = true
 
 [[files]]
 file = "config/vanillabackport-common.toml"
-hash = "4bad441e716cd909aea6d6a36788d7ee9f17d3a343420866b9397292d2930a5d"
+hash = "37ba95ed180b1c8d4ff3e1784770862c32eec1f1e30941436b04f518f2eb9657"
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -846,6 +881,11 @@ hash = "14076f5785f89e2c481cc25880bd00f83aa28fdf0508a10a6a31421ac5d901be"
 metafile = true
 
 [[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
+metafile = true
+
+[[files]]
 file = "mods/alltheleaks-1.1.16+1.21.1-neoforge.jar"
 hash = "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5"
 
@@ -866,7 +906,7 @@ metafile = true
 
 [[files]]
 file = "mods/arcadia-patch-create.pw.toml"
-hash = "b202e4755e47daa43b8257b641cc078a9ec0847d210c9b0952e269faa6f17fab"
+hash = "082692306618e448f37b87539afd7007695ec46ca4741b207d1b629d1987375d"
 metafile = true
 
 [[files]]
@@ -886,7 +926,7 @@ metafile = true
 
 [[files]]
 file = "mods/backport-copper-age.pw.toml"
-hash = "61854b1ff0419be14d2a4fa1b70b382633e529a95b338c59fbd3f5c47ded96be"
+hash = "fca9255bf7052d39c4b88811239bf4a8b6408b847ad31723de8ca29ec7898d61"
 metafile = true
 
 [[files]]
@@ -901,12 +941,7 @@ metafile = true
 
 [[files]]
 file = "mods/blocks-bogies.pw.toml"
-hash = "e94f595a5a63fdabe834b84904695ccca3f9bac8856c98b57abd8687555dc213"
-metafile = true
-
-[[files]]
-file = "mods/bobby-disabled.pw.toml"
-hash = "fe4c36c36fda64ad651875e176f3e8aa86acfbff8a990ac5d287fcd07fa87985"
+hash = "feb4efaaeaa4ee270d04de7f06e377ada25e3977649c7d6de227ea6338396634"
 metafile = true
 
 [[files]]
@@ -925,8 +960,8 @@ hash = "8fde54624913d86f1176cd1086fa485f1a872573dac144347c57cab76596b715"
 metafile = true
 
 [[files]]
-file = "mods/carryon-aeronautics-compat-disabled.pw.toml"
-hash = "148914eb5691bbf5de7208ad58deb8e8bee7c46f187539724fcd7323e2e8eaab"
+file = "mods/carryon-aeronautics-compat.pw.toml"
+hash = "5dd4552f1e29c6db54ea43a7c56e298de7f8e467bd5a61a211f9c3362b5528b2"
 metafile = true
 
 [[files]]
@@ -965,6 +1000,11 @@ hash = "cde21d14fcaf9495f0f5b3d8fb298dd60cb12badc21a27414c25ebf11dfb3fe1"
 metafile = true
 
 [[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
+metafile = true
+
+[[files]]
 file = "mods/connector-disabled.pw.toml"
 hash = "ef0d5c23280dd6ce16f2bb757d12a007e5d1d18b9b5cec60f1bf0331d1e57223"
 metafile = true
@@ -989,8 +1029,13 @@ file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
 hash = "6328049755735159c55f5918ac301cff53a8d8790c3fe63e32e7d8a0e37f123f"
 
 [[files]]
-file = "mods/create-aeronautics-disabled.pw.toml"
-hash = "d4b9d7875f18c522b31470385eaf1f4ad243912505d79cda8adc077813927593"
+file = "mods/create-aeronautics.pw.toml"
+hash = "5fab8d2e412683dfd72f08cf6750e51b03cb43192e8eb783e962ba28d20978bc"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "a0e9ff95570cd9af3374ca8b44aa095447baf94e565f46ae99819d52a9b48dc1"
 metafile = true
 
 [[files]]
@@ -1006,6 +1051,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "b6a96c5ca32349b73df3dc7f91083d2b365c0065f8022fee7020f3ae39900888"
+metafile = true
+
+[[files]]
+file = "mods/create-design-n-decor.pw.toml"
+hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
 
 [[files]]
@@ -1074,13 +1124,13 @@ hash = "f802c6f488a0141d9a51624bcce33c80c2c3d4bea731ea3f9301a6ec9d36cf4d"
 metafile = true
 
 [[files]]
-file = "mods/create-tracks-plus-disabled.pw.toml"
-hash = "cc3b0424cebc269850de67e1a89c43d5dc51b91a7100fdde903c203ac7f9f930"
+file = "mods/create-tracks-plus.pw.toml"
+hash = "b5d7bf5c707e49e0ad5f266fc440ad6bdfeb86c2774e9b3574ea17c35d33082d"
 metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "9da22561c3a5e45beb91121518a49f2e8a62bedb332574ce43a9d9b287ebc705"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
@@ -1092,10 +1142,6 @@ metafile = true
 file = "mods/createaddition.pw.toml"
 hash = "61e80b0de7d4991cb6ebae3c826d4b51a3e78e18c35f4730e9741603ab7cb18a"
 metafile = true
-
-[[files]]
-file = "mods/createbigcannons-5.9.1-dev-mc.1.21.1-neoforge-build.217.jar.disabled"
-hash = "a0f559d74a587e34a2015d994980466a33814ea15b8b1189ab2a21f354ccbd5c"
 
 [[files]]
 file = "mods/createtickcontroller-1.21.1-1.7.29.jar"
@@ -1206,12 +1252,12 @@ metafile = true
 
 [[files]]
 file = "mods/iris-flw-compat.pw.toml"
-hash = "a1c9275037a52da023edb1649cf8d766321aad57658d5e8137b3c5a8e31ef6a7"
+hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
 metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "f67aa60c765593a8c70f78296a460349c6aef5f4a16d173eae02e8803b545ad4"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
@@ -1257,11 +1303,6 @@ metafile = true
 [[files]]
 file = "mods/mekanism-additions-disabled.pw.toml"
 hash = "90032c4a8941383b9ce5a2b0635bd413fca9b09939f754dd35d76990b2adeb91"
-metafile = true
-
-[[files]]
-file = "mods/mekanism-disabled.pw.toml"
-hash = "3a61a4ad320aee994ee7269824e315f91e6646cefa5a177dfdef1f8027322061"
 metafile = true
 
 [[files]]
@@ -1336,7 +1377,7 @@ metafile = true
 
 [[files]]
 file = "mods/platform.pw.toml"
-hash = "ce6e210ac63b92f3255c4896d116f35b0af8c57a1f84dab744d939535ea528ce"
+hash = "0ca90a25548289e4149c3d8435d50b75ff28bb83f973bf3e2cdc8a0b4b911acc"
 metafile = true
 
 [[files]]
@@ -1360,13 +1401,28 @@ hash = "e01944336806aded66102e274c9a16b4864a91e2fb6832f2973044203baaa2f9"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
 file = "mods/revault.pw.toml"
 hash = "a1a65bc09b4a93198a124bbfd14f1b045859a925314c1fd37ed331ac5d0c73f5"
 metafile = true
 
 [[files]]
-file = "mods/sable-disabled.pw.toml"
-hash = "63a5b5f9180c1f52268701c69bfe51abd9366333a874c9cd173c790edb0b19f8"
+file = "mods/rpl.pw.toml"
+hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "674aaf0dc67f808f0054cfc7bbe041d6725fcbbe97644a85ffbd946a22d35666"
 metafile = true
 
 [[files]]
@@ -1396,12 +1452,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "a1fb713df668ed21dda0602e99cb23b991c8faff841e130d7aae46258c3d6a45"
+hash = "6ab228a1fa98348b7444c0715e4db592414d2102e441671ac5e79066596a912c"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "0281ed9713f3141bdac363056a791845510e14761ea65b4b2813cf96d664b20a"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
@@ -1445,7 +1501,7 @@ hash = "24b7b23f9584c61bddd54301dac441ae31d177a56b45620ef4845a8f68921f32"
 
 [[files]]
 file = "mods/vanillabackport.pw.toml"
-hash = "b278c479cc1d50ffbcf27e3514bcdb0995471eb11e2335c54255edc459b3462e"
+hash = "f46f1a3a75acb63ca3aaa4b672faedbf3ce69554c76120ed79ed566731e196f6"
 metafile = true
 
 [[files]]

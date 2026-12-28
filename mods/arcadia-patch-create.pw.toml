@@ -1,13 +1,13 @@
 name = "Arcadia Patch Create"
-filename = "arcadia-patch-create-1.4.2.jar"
+filename = "arcadia-patch-create-1.4.5.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/VEknrmqM/versions/kFznZfd0/arcadia-patch-create-1.4.2.jar"
+url = "https://cdn.modrinth.com/data/VEknrmqM/versions/fyqDZqOh/arcadia-patch-create-1.4.5.jar"
 hash-format = "sha512"
-hash = "c77ac453c62058cc012cc9ac2f80c1f286b97d8904b8793971c6660ff46757938a79c2aee3eef7fd0526554c5986cb3b677007315a57fb08fdd1c6d739fda310"
+hash = "01bd58667e96f15bc0937bb4b3f1452051d9722625681d4212bc0416d52c01c5357b6fb7147b6f32ef5e584a176ad32f066706c96adcd9bd028686581201e012"
 
 [update]
 [update.modrinth]
 mod-id = "VEknrmqM"
-version = "kFznZfd0"
+version = "fyqDZqOh"

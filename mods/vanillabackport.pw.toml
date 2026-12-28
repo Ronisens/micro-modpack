@@ -1,13 +1,13 @@
 name = "Vanilla Backport"
-filename = "vanillabackport-neoforge-1.21.1-1.1.5.1.jar"
+filename = "VanillaBackport-neoforge-1.21.1-1.1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/FziQWhG6/vanillabackport-neoforge-1.21.1-1.1.5.1.jar"
+url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/ZMlTiBhG/VanillaBackport-neoforge-1.21.1-1.1.6.jar"
 hash-format = "sha512"
-hash = "d041d6e75e1ee1fb1473c333eb7a3a63ea2209bb370298a1210314eabd0b1a69ddfd2def502418e0f9d27cc65bc7400c155b638c0fbf387af9047d90a2e35f18"
+hash = "b92e8f654253138e6243ae662bf29d57a9661a2a5df394d4fba53a7cc656c7e17668d3b858b7819ab65a16bd08d6e300a619c83a1493ba27fdb39fcee0c5f592"
 
 [update]
 [update.modrinth]
 mod-id = "6xwxDTgf"
-version = "FziQWhG6"
+version = "ZMlTiBhG"

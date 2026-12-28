@@ -1,13 +1,13 @@
 name = "Platform"
-filename = "platform-neoforge-1.21.1-1.2.11.3.jar"
+filename = "Platform-neoforge-1.21.1-1.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/i6fiqm5y/versions/Idu0kQLR/platform-neoforge-1.21.1-1.2.11.3.jar"
+url = "https://cdn.modrinth.com/data/i6fiqm5y/versions/XGtKmpbq/Platform-neoforge-1.21.1-1.3.jar"
 hash-format = "sha512"
-hash = "d82b71d2a44d180509b4eee3bba3a372b81e8a003c5b1da0438f58e90db6b441e6b1abfea9874ae8e459811fee5ce6d8bfe85c807e7091240af050b993862e4e"
+hash = "cb1b54f4f5273eec00d7a08d8c4b8a27523812442cae340191c0ea576868962f63af077ac3da955c24722862d6e3e51610dafa6490ba512ead8c79450fcb76b5"
 
 [update]
 [update.modrinth]
 mod-id = "i6fiqm5y"
-version = "Idu0kQLR"
+version = "XGtKmpbq"

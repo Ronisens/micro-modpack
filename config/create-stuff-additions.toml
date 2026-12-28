@@ -6,7 +6,7 @@
 	enableAboveCloudEnchant = false
 
 ["Jetpack/Grapplin Speed"]
-	brassJetpackSpeed = 0.06
+	brassJetpackSpeed = 0.08
 	andesiteJetpackSpeed = 0.08
 	copperJetpackSpeed = 0.02
 	netheriteJetpackSpeed = 0.08

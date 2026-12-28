@@ -4,3 +4,11 @@ spear_charge_attacks = true
 spear_stabbing_animation = true
 #Whether tridents attack like spears
 tridents_use_spear_attack_animation = true
+#Stops lunge from working if the player is below 3 hunger points
+lunge_hunger_cutoff = true
+#Allows lunging while using an Elytra
+can_use_lunge_while_gliding = false
+#Allows lunging while underwater
+can_use_lunge_while_in_water = false
+#Enables attribute swapping on spears for lunge swapping
+attribute_swap_bypasses_minimum_attack_charge = true
