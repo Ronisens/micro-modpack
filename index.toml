@@ -1487,7 +1487,7 @@ metafile = true
 
 [[files]]
 file = "mods/tacz-1.21.1.pw.toml"
-hash = "1e8ce0b353a3db407d79fa71bbcacbeef2d05d7cf6dbeda7f175b2c7adcfc092"
+hash = "71944dea59c3df21fd71d4ea2d75d3e34ab159c2c39f047269e14b203416afb5"
 metafile = true
 
 [[files]]
