@@ -1084,6 +1084,11 @@ hash = "ee76dbe108ebf5cf68047f60ecabee5aeb029015253dc82c007b941a6d6cfcdf"
 metafile = true
 
 [[files]]
+file = "mods/create-radars.pw.toml"
+hash = "6b4dec337714fc0a642b808627c7d67f183ed48c47229fa7381026d68b78607e"
+metafile = true
+
+[[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "ec69488edd55f31c6fc57cac9bab713a14394d1f63054cc4e2e5efc19a55abb9"
 metafile = true
@@ -1198,7 +1203,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential.pw.toml"
-hash = "0bd5e24b323ef5a38bee9a4ffb93916fa17a2a0893fe83d9d4fb1b24c2caf6c1"
+hash = "d22716ce357af6e0685aadbfc4ecf78a97a7b922eb87fc8a8a9a48aa6408d2d2"
 metafile = true
 
 [[files]]
