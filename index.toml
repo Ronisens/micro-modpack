@@ -1207,6 +1207,11 @@ hash = "c37fe9b4c1acb033ef504782f83b7d6f3df5eb0ca566130360cc2bfd8873cb87"
 metafile = true
 
 [[files]]
+file = "mods/durability-tooltip.pw.toml"
+hash = "41544e8053885aee49fc3ee9136bb7c0b795b0c38bbacc40766e941eba26b95b"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "975f1280c712d2e86dd4ecddf89c516afbf3f1fb684499d3e5c71fc666c4888c"
 metafile = true
@@ -1418,6 +1423,11 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "4735b502110228fe33b9a957794689f309e3a7019fff26390a10f750d074ed32"
+metafile = true
+
+[[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "7aa6bc713e80631e664232b4c026d87ced20eaed915d6d733f22dc96ac22b7ea"
 metafile = true
 
 [[files]]

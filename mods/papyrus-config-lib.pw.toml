@@ -1,0 +1,13 @@
+name = "Papyrus Config Library"
+filename = "papyrus-1.1.0-neoforge-mc1.21.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LN9BxssP/versions/FPHrjOgD/papyrus-1.1.0-neoforge-mc1.21.jar"
+hash-format = "sha512"
+hash = "74e7872acac974e058875b20f119f1e884067429ee5b2b1fa205afc3c5d9774079ede41c3fb39dad946f69ffd75aee2641b4421c10162397a691671208bde40d"
+
+[update]
+[update.modrinth]
+mod-id = "LN9BxssP"
+version = "FPHrjOgD"
