@@ -940,8 +940,18 @@ hash = "8169fa6b9fd786fcff725d88a4a3d344fecadb4abc2b2823c65af099d3a82147"
 metafile = true
 
 [[files]]
+file = "mods/better-ping-display.pw.toml"
+hash = "cc2e6dda94a7a6f5487843cafe569d8044bf9482cbf03f062cf4595f1fb05281"
+metafile = true
+
+[[files]]
 file = "mods/blocks-bogies.pw.toml"
 hash = "feb4efaaeaa4ee270d04de7f06e377ada25e3977649c7d6de227ea6338396634"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
 metafile = true
 
 [[files]]
@@ -972,6 +982,11 @@ metafile = true
 [[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "4d9264c9550ed32948bd6ea78cb53ba80dd01da8e6c10fa8de4fa52c1bff4d8d"
+metafile = true
+
+[[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
 metafile = true
 
 [[files]]
@@ -1027,6 +1042,11 @@ metafile = true
 [[files]]
 file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
 hash = "6328049755735159c55f5918ac301cff53a8d8790c3fe63e32e7d8a0e37f123f"
+
+[[files]]
+file = "mods/craterlib.pw.toml"
+hash = "9db671b7744f4c0ad943dc823c0a77eae593bdaba2dc013c885b8bc40e5f4ad3"
+metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
@@ -1182,6 +1202,11 @@ file = "mods/dragonlib-neoforge-1.21.1-2.2.24.jar"
 hash = "1176e97711ab412a42c3be9152c8129733791ed62c4557fa63862a660a5ab12d"
 
 [[files]]
+file = "mods/dripsounds.pw.toml"
+hash = "c37fe9b4c1acb033ef504782f83b7d6f3df5eb0ca566130360cc2bfd8873cb87"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "975f1280c712d2e86dd4ecddf89c516afbf3f1fb684499d3e5c71fc666c4888c"
 metafile = true
@@ -1251,6 +1276,11 @@ hash = "c23254e855e6e646ad1f774f0d2871b3bebab2a1fe847385d586089baef49347"
 metafile = true
 
 [[files]]
+file = "mods/iceberg.pw.toml"
+hash = "5f27fab820d298710eb9a905086d1a82ad6e53edbd25f9c2be59f7bf3047851b"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "6bdf101d3d5ec8729a8095d5853f80eb925a47c889cd10de6704b20cc7f3c73e"
 metafile = true
@@ -1291,6 +1321,11 @@ hash = "9236940eafe8e97819f093c3c77236ee47de3b7f97a17f3fcf31114034962611"
 metafile = true
 
 [[files]]
+file = "mods/legendary-tooltips.pw.toml"
+hash = "9ca14134538c66b6d8ef74107f6b15ba9487ec632d984427e84ad38aa47afa60"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "b8ce87d9a7164676e68e69e9e6706cd6e9123b1fe740612b1ba39b43ce8675ef"
 metafile = true
@@ -1298,6 +1333,11 @@ metafile = true
 [[files]]
 file = "mods/mafglib.pw.toml"
 hash = "eb345139d2223ce0e5762c2d6b88be54a861ec766cec2d3e178b1825e7379b53"
+metafile = true
+
+[[files]]
+file = "mods/make_bubbles_pop.pw.toml"
+hash = "8c5d6a4e7804c630aee2c3f9555dd2ca809198cfbeac7eb278cee536cad7d6af"
 metafile = true
 
 [[files]]
@@ -1381,6 +1421,11 @@ hash = "4735b502110228fe33b9a957794689f309e3a7019fff26390a10f750d074ed32"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
+metafile = true
+
+[[files]]
 file = "mods/platform.pw.toml"
 hash = "0ca90a25548289e4149c3d8435d50b75ff28bb83f973bf3e2cdc8a0b4b911acc"
 metafile = true
@@ -1398,6 +1443,21 @@ metafile = true
 [[files]]
 file = "mods/presence-footsteps-forge-disabled.pw.toml"
 hash = "27b46e9c4bfce7ca7ba20db3dc5c68fc8683eb47e1e93056d20e9c70a92fa8ff"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "4c3ae8d66598407880f171303e0790d2c30c0cd10804022ea0407059cfd95992"
+metafile = true
+
+[[files]]
+file = "mods/prism-lib.pw.toml"
+hash = "d9b38ba42434eb436d036b1c8add839bee003240dc85cc54ec626aac58c59070"
+metafile = true
+
+[[files]]
+file = "mods/quick-pack.pw.toml"
+hash = "ef76fa776885e31eb3334c39351c34c8c6a5cc463ee1a69e3f07e4684f1ef020"
 metafile = true
 
 [[files]]
@@ -1436,6 +1496,11 @@ hash = "0494bf33dd41c156edd51c50b443926a1c311548fdf74cd73ac1577b02555025"
 metafile = true
 
 [[files]]
+file = "mods/seamless-loading-screen.pw.toml"
+hash = "4c083c0394072c375969651d7bba005577c6ed2c08a536d96e525f0d408d99a8"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
@@ -1448,6 +1513,11 @@ metafile = true
 [[files]]
 file = "mods/shuffle.pw.toml"
 hash = "85c29d10ee7b8456973d1eb3713bf75cdc181f7e39e98f7b7eb5ddde6da378a7"
+metafile = true
+
+[[files]]
+file = "mods/simple-discord-rpc.pw.toml"
+hash = "a5d8e36f4138f75eac6a96eb1e3f2f0de902fa3fce33bcfb0ca205ba46c8ae56"
 metafile = true
 
 [[files]]
@@ -1501,6 +1571,16 @@ hash = "8ad08b7e8faec8a46438e1551f717e4a35bba2e23f44f490a35e4275e5030734"
 metafile = true
 
 [[files]]
+file = "mods/tips.pw.toml"
+hash = "bd655a806614985f8ad7a36ccde31ca70426fc207d4d4b046dd6a377e8814f18"
+metafile = true
+
+[[files]]
+file = "mods/travelers-titles.pw.toml"
+hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
+metafile = true
+
+[[files]]
 file = "mods/valkyrienskies-1-21-1-fabric-2.3.0-beta.8+35e8864bfe-dev-shadow.jar.disabled"
 hash = "24b7b23f9584c61bddd54301dac441ae31d177a56b45620ef4845a8f68921f32"
 
@@ -1532,6 +1612,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "64eaf7478e42d5143f4feeee87c56f779f4c3523f9fb06d8342484d36aa4442b"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "66b946cd250fe7f838a9b53d43c4c9fada7dd125849746afee609e842d0bcfe1"
 metafile = true
 
 [[files]]

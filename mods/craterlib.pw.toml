@@ -1,0 +1,13 @@
+name = "CraterLib"
+filename = "CraterLib-Neoforge-1.21-3.1.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nn8Wasaq/versions/veKEDBQn/CraterLib-Neoforge-1.21-3.1.4.jar"
+hash-format = "sha512"
+hash = "1cc9cb96bf208ebb909630dedaef6a93cf1aabde3a9c5e685e7b7c258400b0acd7798813df7fb5a23c7cacf7f992da193786166e7d6958d4fceb860514814be2"
+
+[update]
+[update.modrinth]
+mod-id = "Nn8Wasaq"
+version = "veKEDBQn"
