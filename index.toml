@@ -623,6 +623,10 @@ hash = "2886a218f9ca1a3eafa04e20e2eaaa7b6211b43da86728e37dbb80cacacef0ea"
 preserve = true
 
 [[files]]
+file = "config/simple-rpc/simple-rpc.toml"
+hash = "2daa980af542fecbf10ed21a4bfc676d7ec75d83631948352ad6e1423d018d28"
+
+[[files]]
 file = "config/simulated-client.toml"
 hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 preserve = true

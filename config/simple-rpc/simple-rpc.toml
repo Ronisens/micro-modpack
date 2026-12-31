@@ -1,0 +1,282 @@
+# MMS Season 4: Discord status for the pack's own Discord app.
+# Edit with care: values in {{ }} are Simple RPC placeholders.
+#General Config Section. See https://srpc.fdd-docs.com/introduction/
+[general]
+	#The Application ID of the Discord App to use
+	applicationID = "1588075392147922998"
+	#Enable/Disable the mod
+	enabled = true
+	#Enable/Disable debugging mode. WARNING: MAY CAUSE LOG SPAM!
+	debugging = false
+	#Enable the detection of certain compatible launchers, allowing you to use their name and icon in your config
+	launcherIntegration = false
+	#Allow using local image files, as RPC icons
+	rpcImageServer = false
+	#The URL of the RPC image server that will be used for local images. Restart required when changed
+	rpcImageServerUrl = "https://rpcavatar.firstdark.dev"
+	#Internal Version Number. NO TOUCHY!
+	version = 27
+
+#Game Loading Event
+[init]
+	#Enable/Disable the Game Loading Event
+	enabled = true
+
+	[[init.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Loading the pack"
+		#The second line of text under the app name
+		state = "Firing up the factories"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Main Menu Event
+[main_menu]
+	#Enable/Disable the Main Menu Event
+	enabled = true
+
+	[[main_menu.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "In the main menu"
+		#The second line of text under the app name
+		state = "Getting ready to build"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Server List Event
+[server_list]
+	#Enable/Disable the Server List Event
+	enabled = true
+
+	[[server_list.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Picking a server"
+		#The second line of text under the app name
+		state = "Looking for friends"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Realms Screen Event
+[realms_list]
+	#Enable/Disable the Realms Screen Event
+	enabled = false
+
+	[[realms_list.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Browsing Realms"
+		#The second line of text under the app name
+		state = ""
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Join Game Event
+[join_game]
+	#Enable/Disable the Join Game Event
+	enabled = true
+
+	[[join_game.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Joining a world"
+		#The second line of text under the app name
+		state = "Loading chunks..."
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Single Player Event
+[single_player]
+	#Enable/Disable the Single Player Event
+	enabled = true
+
+	[[single_player.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Exploring {{world.biome}}"
+		#The second line of text under the app name
+		state = "Singleplayer - Day {{world.time.day}}"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+
+#Multi Player Event
+[multi_player]
+	#Enable/Disable the Multi Player Event
+	enabled = true
+
+	[[multi_player.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Exploring {{world.biome}}"
+		#The second line of text under the app name
+		state = "On {{server.name}} ({{server.players.count}} of {{server.players.max}})"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+
+#Realms Game Event
+[realms]
+	#Enable/Disable the Realms Game Event
+	enabled = false
+
+	[[realms.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Playing on a Realm"
+		#The second line of text under the app name
+		state = ""
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Pause Event
+[paused]
+	#Enable/Disable the Pause Event
+	enabled = true
+
+	[[paused.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Taking a break"
+		#The second line of text under the app name
+		state = "Game paused"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Fallback event for disabled events
+[generic]
+
+	[[generic.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Playing Mechanical Mayhem Season 4"
+		#The second line of text under the app name
+		state = ""
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["mms4_logo2"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Mechanical Mayhem Season 4 - {{game.mods}} mods"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+		buttons = []
+
+#Custom Config Variables that you can use
+[custom]
+	#Must these variables be parsed along with other variables
+	enabled = true
+
+	#Your custom variables to add
+	variables = []
+
+#Dimension Information Overrides
+[dimension_overrides]
+	#Allows you to override the displayed values for dimensions
+	enabled = false
+	dimensions = []
