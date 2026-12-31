@@ -15,6 +15,7 @@ if not defined PACK_URL set "PACK_URL=https://raw.githubusercontent.com/Ronisens
 set "REPO_URL=%PACK_URL:pack.toml=%"
 
 call :dh_settings_reset
+call :essential_rpc_off
 exit /b 0
 
 rem ---- Distant Horizons settings reset -----------------------
@@ -57,4 +58,23 @@ if errorlevel 1 (
 )
 > "%DH_STAMP%" echo %DH_JAR%
 echo [post-sync] DH settings reset to the pack's version
+exit /b 0
+
+rem ---- Essential Discord status off (once) -------------------
+rem  Essential's Discord status covers the pack's MMS4 one from
+rem  Simple Discord RPC. essential-rpc-off.ps1 sets only that one
+rem  option in essential\config.toml, then writes
+rem  essential-rpc-off.txt so it never runs again (a player can
+rem  turn Essential's status back on and it stays on).
+:essential_rpc_off
+if exist "essential-rpc-off.txt" exit /b 0
+curl -fsSL -o "essential-rpc-off.ps1" "%REPO_URL%scripts/essential-rpc-off.ps1"
+if errorlevel 1 (
+  echo [post-sync] Could not download essential-rpc-off.ps1 - will retry next launch
+  if exist "essential-rpc-off.ps1" del "essential-rpc-off.ps1"
+  exit /b 0
+)
+powershell -NoProfile -ExecutionPolicy Bypass -File essential-rpc-off.ps1
+if errorlevel 1 echo [post-sync] Could not change Essential's settings - will retry next launch
+del "essential-rpc-off.ps1"
 exit /b 0
